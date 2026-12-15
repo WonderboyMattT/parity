@@ -2,7 +2,7 @@
 
 Smarkets blocks cloud servers, so this runs on a UK home machine.
 Run: uv run python scripts/smarkets_capture.py
-Writes tests/fixtures/smarkets/{events,markets,contracts,quotes}.json
+Writes tests/fixtures/smarkets/{events,markets,contracts,quotes}.json (over/under markets)
 """
 
 import json
@@ -42,10 +42,9 @@ def main() -> None:
 
 
 def pick_markets(markets: list[dict[str, object]]) -> list[str]:
-    """Keep the full-time result (1X2) markets; fall back to the first few."""
-    wanted = [m for m in markets if m.get("market_type", {}).get("name") == "WINNER_3_WAY"]  # type: ignore[union-attr]
-    chosen = wanted or markets[:N_EVENTS]
-    return [str(m["id"]) for m in chosen[:10]]
+    """Keep the over/under goals markets (binary)."""
+    wanted = [m for m in markets if m.get("market_type", {}).get("name") == "OVER_UNDER"]  # type: ignore[union-attr]
+    return [str(m["id"]) for m in wanted[:20]]
 
 
 def save(name: str, data: object) -> None:
