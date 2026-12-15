@@ -8,7 +8,7 @@ import json
 import sqlite3
 import sys
 
-from parity.core.sizing import max_stake
+from parity.core.sizing import max_stake, outlay
 from parity.runner import MAX_PLAUSIBLE_PCT
 from parity.store import DEFAULT_PATH
 
@@ -50,27 +50,32 @@ def value_summary(db: sqlite3.Connection) -> None:
         """,
         (float(MAX_PLAUSIBLE_PCT),),
     ).fetchall()
-    best: dict[tuple[str, ...], tuple[str, float, float]] = {}  # key -> (day, £ profit, stake)
+    # key -> (day, £ profit, money tied up)
+    best: dict[tuple[str, ...], tuple[str, float, float]] = {}
     for day, home, away, starts_at, line, kind, pct, legs in rows:
-        stake = float(max_stake(kind, json.loads(legs)))
-        pounds = stake * pct / 100
+        parsed = json.loads(legs)
+        stake = max_stake(kind, parsed)
+        tied_up = float(outlay(kind, parsed, stake))
+        pounds = tied_up * pct / 100
         key = (home, away, starts_at, str(line), kind)
         if key not in best or pounds > best[key][1]:
-            best[key] = (day, pounds, stake)
+            best[key] = (day, pounds, tied_up)
     print("\nplausible arbs (0-5%), each game/line/type once at its best size:")
     if not best:
         print("  none yet")
         return
     days: dict[str, list[tuple[float, float]]] = {}
-    for day, pounds, stake in best.values():
-        days.setdefault(day, []).append((pounds, stake))
+    for day, pounds, tied_up in best.values():
+        days.setdefault(day, []).append((pounds, tied_up))
     for day in sorted(days):
         found = days[day]
         total = sum(p for p, _ in found)
-        avg_stake = sum(s for _, s in found) / len(found)
+        staked = sum(t for _, t in found)
+        biggest = max(t for _, t in found)
+        ret = total / staked * 100 if staked else 0.0
         print(
-            f"  {day}: {len(found)} arbs, about £{total:.2f} if every one was caught at full size"
-            f" (average stake £{avg_stake:.0f})"
+            f"  {day}: {len(found)} arbs, about £{total:.2f} profit on £{staked:.0f} staked"
+            f" ({ret:.2f}% return; biggest single arb needed £{biggest:.0f})"
         )
 
 
@@ -87,7 +92,8 @@ def main() -> None:
     rows = db.execute(
         """
         SELECT home, away, starts_at, line, kind, MAX(CAST(profit_pct AS REAL)) AS best,
-               COUNT(DISTINCT scan_id) AS times_seen
+               COUNT(DISTINCT CASE WHEN CAST(profit_pct AS REAL) > 0 THEN scan_id END)
+                   AS times_seen
         FROM opportunities GROUP BY home, away, starts_at, line, kind
         ORDER BY best DESC LIMIT ?
         """,
@@ -97,7 +103,7 @@ def main() -> None:
         flag = "  SUSPECT: likely stale price" if best > float(MAX_PLAUSIBLE_PCT) else ""
         print(
             f"{best:+.2f}%  {starts_at[:16]} {home} v {away} O/U {line} {kind}"
-            f" (in {seen} scans){flag}"
+            f" (an arb in {seen} scans){flag}"
         )
     value_summary(db)
 

@@ -30,3 +30,13 @@ def max_stake(kind: str, legs: list[dict[str, Any]]) -> Decimal:
         book = sum(1 / o for o in odds)
         cap = min(s / ((1 / o) / book) for o, s in zip(odds, sizes, strict=True))
     return cap.quantize(CENT, rounding=ROUND_DOWN)
+
+
+def outlay(kind: str, legs: list[dict[str, Any]], stake: Decimal) -> Decimal:
+    """Money tied up: total stake for back_back; back stake plus lay liability for back_lay."""
+    if kind != "back_lay":
+        return stake.quantize(CENT)
+    back = next(_num(leg["odds"]) for leg in legs if leg["side"] == "back")
+    lay = next(_num(leg["odds"]) for leg in legs if leg["side"] == "lay")
+    lay_stake = stake * back / lay
+    return (stake + lay_stake * (lay - 1)).quantize(CENT)
