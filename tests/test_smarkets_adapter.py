@@ -51,17 +51,19 @@ def test_price_to_odds() -> None:
     assert price_to_odds(3175) == D("3.15")
 
 
-async def test_list_markets_only_full_time_result(adapter: SmarketsAdapter) -> None:
+async def test_list_markets_only_over_under(adapter: SmarketsAdapter) -> None:
     markets = await adapter.list_markets()
-    ids = {m.venue_market_id for m in markets}
-    assert ids == {"185668241", "185669631", "185678496"}  # no half-time, 2nd-half or BTTS
+    assert len(markets) == 20  # 7 + 7 + 6 lines across 3 games, no 1X2 market
+    assert all(m.market_type == "OVER_UNDER" for m in markets)
+    assert "185668241" not in {m.venue_market_id for m in markets}
 
 
-async def test_list_markets_maps_event(adapter: SmarketsAdapter) -> None:
+async def test_list_markets_maps_event_and_line(adapter: SmarketsAdapter) -> None:
     markets = {m.venue_market_id: m for m in await adapter.list_markets()}
-    m = markets["185669631"]
+    m = markets["185669668"]
     assert m.venue == "smarkets"
-    assert m.market_type == "MATCH_ODDS"
+    assert m.line == D("2.5")
+    assert markets["185669666"].line == D("0.5")
     assert m.event.sport == "football"
     assert m.event.home == "Fleetwood Town U21"
     assert m.event.away == "Sheffield United U21"
@@ -81,31 +83,30 @@ async def test_list_markets_filters_upcoming_football(
 
 async def test_get_quotes_converts_prices(adapter: SmarketsAdapter) -> None:
     await adapter.list_markets()
-    quotes = await adapter.get_quotes(["185669631"])
+    quotes = await adapter.get_quotes(["185669668"])
     by_sel = {q.selection: q for q in quotes}
-    assert set(by_sel) == {"home", "draw", "away"}
-    home = by_sel["home"]
-    assert home.venue == "smarkets"
-    assert home.venue_market_id == "185669631"
+    assert set(by_sel) == {"over", "under"}
+    under = by_sel["under"]
+    assert under.venue_market_id == "185669668"
     # back = take the best (lowest) offer; lay = hit the best (highest) bid
-    assert home.back_price == D("3.15")
-    assert home.lay_price == D("3.50")
+    assert under.back_price == D("2.80")
+    assert under.lay_price == D("3.05")
     # sizes are backer's stake in GBP: quantity/10000 payout x probability
-    assert home.back_size == D("280.37")
-    assert home.lay_size == D("10.08")
+    assert under.back_size == D("47.36")
+    assert under.lay_size == D("7.00")
 
 
 async def test_get_quotes_empty_book(adapter: SmarketsAdapter) -> None:
     await adapter.list_markets()
-    quotes = await adapter.get_quotes(["185668241"])
-    assert len(quotes) == 3
+    quotes = await adapter.get_quotes(["185668278"])
+    assert len(quotes) == 2
     assert all(q.back_price is None and q.lay_price is None for q in quotes)
 
 
 async def test_get_quotes_only_requested_markets(adapter: SmarketsAdapter) -> None:
     await adapter.list_markets()
-    quotes = await adapter.get_quotes(["185669631"])
-    assert {q.venue_market_id for q in quotes} == {"185669631"}
+    quotes = await adapter.get_quotes(["185669668"])
+    assert {q.venue_market_id for q in quotes} == {"185669668"}
 
 
 async def test_get_quotes_empty_input(

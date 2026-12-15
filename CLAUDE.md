@@ -13,10 +13,12 @@ Detects sports betting arbitrage across UK exchanges (Betfair, Smarkets, Matchbo
 ## Layout
 - `src/parity/core/models.py` venue-neutral Event / VenueMarket / Quote
 - `src/parity/core/arb.py` arb maths (back-back, back-lay), commission-aware
-- `src/parity/core/matching.py` cross-venue event matching
+- `src/parity/core/matching.py` cross-venue event matching (+ team ALIASES)
+- `src/parity/core/scanner.py` pairs same game + line across venues, ranks arbs
 - `src/parity/venues/` one read-only adapter per venue, all implement `VenueAdapter`
 
 ## Rules
+- Binary markets only for now: over/under goals lines. No 1X2 / match odds.
 - Odds are decimal, money is `Decimal`, never float.
 - Always apply venue commission before declaring an arb.
 - Secrets live in `.env` (see `.env.example`); never commit them or log them.

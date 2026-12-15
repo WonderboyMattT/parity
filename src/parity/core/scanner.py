@@ -1,0 +1,96 @@
+"""Cross-venue scan of binary (over/under) markets for arbitrage."""
+
+from dataclasses import dataclass
+from decimal import Decimal
+from itertools import combinations
+
+from parity.core.arb import back_back_margin, back_lay_margin
+from parity.core.matching import same_event
+from parity.core.models import Event, Quote, VenueMarket
+
+OTHER_SIDE = {"over": "under", "under": "over"}
+
+
+@dataclass(frozen=True)
+class Leg:
+    venue: str
+    venue_market_id: str
+    selection: str  # "over" / "under"
+    side: str  # "back" / "lay"
+    odds: Decimal
+    size: Decimal | None
+
+
+@dataclass(frozen=True)
+class Opportunity:
+    event: Event
+    line: Decimal | None
+    kind: str  # "back_back" / "back_lay"
+    legs: tuple[Leg, ...]
+    profit_pct: Decimal
+
+
+def pair_markets(markets: list[VenueMarket]) -> list[tuple[VenueMarket, VenueMarket]]:
+    """Same game, same line, different venues."""
+    pairs = []
+    for a, b in combinations(markets, 2):
+        if a.venue == b.venue or a.line != b.line or a.market_type != b.market_type:
+            continue
+        if same_event(a.event, b.event):
+            pairs.append((a, b))
+    return pairs
+
+
+def _quotes_by_key(quotes: list[Quote]) -> dict[tuple[str, str, str], Quote]:
+    return {(q.venue, q.venue_market_id, q.selection): q for q in quotes}
+
+
+def _evaluate(
+    a: VenueMarket, b: VenueMarket, book: dict[tuple[str, str, str], Quote]
+) -> list[Opportunity]:
+    out: list[Opportunity] = []
+
+    def q(m: VenueMarket, sel: str) -> Quote | None:
+        return book.get((m.venue, m.venue_market_id, sel))
+
+    for sel in ("over", "under"):
+        # back `sel` on one venue, back the other side on the other venue
+        # (only from "over", or each combination would appear twice)
+        for x, y in ((a, b), (b, a)) if sel == "over" else ():
+            qx, qy = q(x, sel), q(y, OTHER_SIDE[sel])
+            if qx and qy and qx.back_price and qy.back_price:
+                margin = back_back_margin(
+                    [(qx.back_price, x.commission), (qy.back_price, y.commission)]
+                )
+                legs = (
+                    Leg(x.venue, x.venue_market_id, sel, "back", qx.back_price, qx.back_size),
+                    Leg(
+                        y.venue,
+                        y.venue_market_id,
+                        OTHER_SIDE[sel],
+                        "back",
+                        qy.back_price,
+                        qy.back_size,
+                    ),
+                )
+                out.append(Opportunity(a.event, a.line, "back_back", legs, margin))
+        # back `sel` on one venue, lay the same selection on the other
+        for x, y in ((a, b), (b, a)):
+            qx, qy = q(x, sel), q(y, sel)
+            if qx and qy and qx.back_price and qy.lay_price:
+                margin = back_lay_margin(qx.back_price, x.commission, qy.lay_price, y.commission)
+                legs = (
+                    Leg(x.venue, x.venue_market_id, sel, "back", qx.back_price, qx.back_size),
+                    Leg(y.venue, y.venue_market_id, sel, "lay", qy.lay_price, qy.lay_size),
+                )
+                out.append(Opportunity(a.event, a.line, "back_lay", legs, margin))
+    return out
+
+
+def scan(markets: list[VenueMarket], quotes: list[Quote]) -> list[Opportunity]:
+    """Every cross-venue combination, best first. profit_pct > 0 means an arb."""
+    book = _quotes_by_key(quotes)
+    found: list[Opportunity] = []
+    for a, b in pair_markets(markets):
+        found.extend(_evaluate(a, b, book))
+    return sorted(found, key=lambda o: o.profit_pct, reverse=True)

@@ -1,4 +1,4 @@
-"""Smarkets adapter (read-only) over the public REST v3 API with httpx.
+"""Smarkets adapter (read-only) over the public REST v3 API with httpx. Over/under goals.
 
 Market data endpoints need no login. Smarkets blocks most cloud IPs, so run from a UK machine.
 Never add order placement here without Matt's explicit sign-off (see CLAUDE.md).
@@ -18,12 +18,12 @@ from parity.core.models import Event, Quote, VenueMarket
 from parity.venues.base import VenueAdapter
 
 BASE_URL = "https://api.smarkets.com/v3/"
-FULL_TIME_RESULT = "WINNER_3_WAY"
+OVER_UNDER = "OVER_UNDER"
 BATCH_SIZE = 20
 EVENTS_PAGE_LIMIT = 100
 SCALE = Decimal(10000)
 CENT = Decimal("0.01")
-SELECTIONS = {"HOME": "home", "AWAY": "away", "DRAW": "draw"}
+SELECTIONS = {"OVER": "over", "UNDER": "under"}
 
 
 def price_to_odds(price: int) -> Decimal:
@@ -38,6 +38,19 @@ def _parse_time(value: str) -> datetime:
     return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(UTC)
 
 
+def _line(market: dict[str, Any]) -> Decimal | None:
+    param = market.get("market_type", {}).get("param")
+    try:
+        return Decimal(str(param)) if param is not None else None
+    except ArithmeticError:
+        return None
+
+
+def _teams(event: dict[str, Any]) -> tuple[str, str]:
+    home, _, away = event["name"].partition(" vs ")
+    return home.strip(), away.strip()
+
+
 def _chunks(items: list[str], size: int = BATCH_SIZE) -> list[list[str]]:
     return [items[i : i + size] for i in range(0, len(items), size)]
 
@@ -49,7 +62,7 @@ class SmarketsAdapter(VenueAdapter):
     def __init__(self, http: httpx.AsyncClient, lookahead: timedelta = timedelta(days=3)) -> None:
         self._http = http
         self._lookahead = lookahead
-        # contract id -> (market id, "home" / "away" / "draw")
+        # contract id -> (market id, "over" / "under")
         self._contracts: dict[str, tuple[str, str]] = {}
 
     @classmethod
@@ -94,13 +107,13 @@ class SmarketsAdapter(VenueAdapter):
             markets.extend(
                 m
                 for m in page["markets"]
-                if m.get("market_type", {}).get("name") == FULL_TIME_RESULT
+                if m.get("market_type", {}).get("name") == OVER_UNDER
                 and m.get("event_id") in events
             )
         if not markets:
             return []
 
-        teams: dict[str, dict[str, str]] = {}  # market id -> selection -> team name
+        sides: dict[str, set[str]] = {}  # market id -> {"over", "under"}
         for chunk in _chunks([m["id"] for m in markets]):
             page = await self._get(f"markets/{','.join(chunk)}/contracts/")
             for c in page["contracts"]:
@@ -108,24 +121,28 @@ class SmarketsAdapter(VenueAdapter):
                 if selection is None:
                     continue
                 self._contracts[c["id"]] = (c["market_id"], selection)
-                teams.setdefault(c["market_id"], {})[selection] = c["name"]
+                sides.setdefault(c["market_id"], set()).add(selection)
 
         out = []
         for m in markets:
-            names = teams.get(m["id"], {})
-            if "home" not in names or "away" not in names:
+            line = _line(m)
+            if line is None or sides.get(m["id"]) != {"over", "under"}:
                 continue
             event = events[m["event_id"]]
+            home, away = _teams(event)
+            if not home or not away:
+                continue
             out.append(
                 VenueMarket(
                     venue=self.name,
                     venue_market_id=m["id"],
-                    market_type="MATCH_ODDS",
+                    market_type="OVER_UNDER",
+                    line=line,
                     event=Event(
                         sport="football",
                         competition=None,
-                        home=names["home"],
-                        away=names["away"],
+                        home=home,
+                        away=away,
                         starts_at=_parse_time(event["start_datetime"]),
                     ),
                     commission=self.commission,

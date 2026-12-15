@@ -14,9 +14,14 @@ uv run pytest
 ## Venues
 | Venue | Client | Status |
 |---|---|---|
-| Betfair Exchange | betfairlightweight | read-only adapter, fixture-tested |
-| Smarkets | httpx (REST v3) | read-only adapter, tested on real captured data |
+| Betfair Exchange | betfairlightweight | read-only adapter (over/under), fixture-tested |
+| Smarkets | httpx (REST v3) | read-only adapter (over/under), tested on real captured data |
 | Matchbook | httpx | stub |
 | Betdaq | betdaq wrapper / httpx | stub |
 
 Working with Claude Code on this repo: see [docs/USAGE.md](docs/USAGE.md).
+
+## Scan for arbs (over/under goals, Betfair + Smarkets)
+```bash
+uv run python scripts/scan.py
+```

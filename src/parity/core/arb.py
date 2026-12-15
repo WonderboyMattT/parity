@@ -74,3 +74,20 @@ def back_lay(
         profit=profit,
         profit_pct=profit / outlay * 100,
     )
+
+
+def back_back_margin(legs: list[tuple[Decimal, Decimal]]) -> Decimal:
+    """Profit % of backing every outcome, as (odds, commission) pairs. Negative = no arb."""
+    book = sum((ONE / effective_back_odds(o, c) for o, c in legs), Decimal(0))
+    return (ONE / book - ONE) * 100
+
+
+def back_lay_margin(
+    back_odds: Decimal, back_commission: Decimal, lay_odds: Decimal, lay_commission: Decimal
+) -> Decimal:
+    """Profit % of outlay for an equalised back/lay. Negative = no arb."""
+    b_eff = effective_back_odds(back_odds, back_commission)
+    lay_stake = b_eff / (lay_odds - lay_commission)
+    profit = lay_stake * (ONE - lay_commission) - ONE
+    outlay = ONE + lay_stake * (lay_odds - ONE)
+    return profit / outlay * 100
