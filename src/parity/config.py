@@ -4,6 +4,9 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
+    # Comma-separated venues to scan, e.g. "betfair,smarkets" (home) or "betfair" (AWS)
+    venues: str = "betfair,smarkets"
+
     database_url: str = "postgresql://parity:parity@localhost:5432/parity"
 
     betfair_username: str = ""

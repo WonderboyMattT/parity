@@ -91,8 +91,20 @@ def report(result: ScanResult, scanner: Scanner) -> None:
         print(describe(o))
 
 
+def build_venues(settings: Settings) -> list[object]:
+    wanted = [v.strip().lower() for v in settings.venues.split(",") if v.strip()]
+    builders = {
+        "betfair": lambda: BetfairAdapter.from_settings(settings),
+        "smarkets": SmarketsAdapter.create,
+    }
+    unknown = [v for v in wanted if v not in builders]
+    if unknown:
+        raise SystemExit(f"unknown venue(s) in VENUES: {unknown}; known: {sorted(builders)}")
+    return [builders[v]() for v in wanted]
+
+
 def build_scanner(settings: Settings) -> Scanner:
-    venues = [BetfairAdapter.from_settings(settings), SmarketsAdapter.create()]
+    venues = build_venues(settings)
     matcher = ClaudeMatcher.from_api_key(settings.anthropic_api_key, settings.match_model)
     return Scanner(venues, NameBook.load(), matcher)  # type: ignore[arg-type]
 
