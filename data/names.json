@@ -1,4 +1,241 @@
 {
-  "pairs": {},
-  "rejected": []
+  "pairs": {
+    "football": [
+      [
+        "abo qair semads",
+        "abu qair semad"
+      ],
+      [
+        "sheff united u21",
+        "sheffield united u21"
+      ],
+      [
+        "sint truiden",
+        "sinttruidense"
+      ],
+      [
+        "notts co",
+        "notts county"
+      ],
+      [
+        "alfateh alhasa",
+        "alfateh ksa"
+      ],
+      [
+        "as roma w",
+        "roma w"
+      ],
+      [
+        "as monaco",
+        "monaco"
+      ],
+      [
+        "real zaragoza",
+        "zaragoza"
+      ],
+      [
+        "al mokawloon",
+        "almokawloon alarab"
+      ],
+      [
+        "pafos",
+        "paphos"
+      ],
+      [
+        "fk riga",
+        "riga"
+      ],
+      [
+        "sheff wed u21",
+        "sheffield wednesday u21"
+      ],
+      [
+        "ue sant andreu",
+        "unio esportiva sant andreu"
+      ],
+      [
+        "al ittihad egy",
+        "elittihad"
+      ],
+      [
+        "betis",
+        "real betis"
+      ],
+      [
+        "hoek",
+        "hsv hoek"
+      ],
+      [
+        "ce europa",
+        "club esportiu europa"
+      ],
+      [
+        "almasry",
+        "elmasry"
+      ],
+      [
+        "ghazl almehalla",
+        "ghazl el mahallah"
+      ],
+      [
+        "al feiha",
+        "alfeiha"
+      ],
+      [
+        "al nassr",
+        "alnassr riyadh"
+      ],
+      [
+        "paris stg",
+        "psg"
+      ],
+      [
+        "al hazm",
+        "alhazm ksa"
+      ],
+      [
+        "alqadisiyah",
+        "alquadisiya ksa"
+      ],
+      [
+        "kongsvinger",
+        "kongsvinger il"
+      ],
+      [
+        "hamarkameratene",
+        "hamkam"
+      ],
+      [
+        "crvena zvezda",
+        "red star belgrade"
+      ],
+      [
+        "gamba osaka",
+        "gosaka"
+      ],
+      [
+        "kashiwa",
+        "kashiwa reysol"
+      ],
+      [
+        "hyderabad",
+        "sporting club delhi"
+      ],
+      [
+        "iberia 1999",
+        "saburtalo tbilisi"
+      ],
+      [
+        "alshabab ksa",
+        "alshabab riyadh"
+      ],
+      [
+        "neom",
+        "neom sports club"
+      ],
+      [
+        "atletico de kolkata",
+        "mohun bagan super giants"
+      ],
+      [
+        "as roma women",
+        "roma women"
+      ],
+      [
+        "man city women",
+        "manchester city women"
+      ],
+      [
+        "paris saintgermain women",
+        "paris stg women"
+      ],
+      [
+        "hb kge women",
+        "koge women"
+      ],
+      [
+        "benfica women",
+        "sl benfica women"
+      ],
+      [
+        "al diriyah",
+        "al draih"
+      ],
+      [
+        "sint truiden",
+        "sinttruidense vv"
+      ],
+      [
+        "paris saintgermain",
+        "paris stg"
+      ],
+      [
+        "gent",
+        "kaa gent"
+      ],
+      [
+        "levski sofia",
+        "pfc levski sofia"
+      ],
+      [
+        "ludogorets",
+        "ludogorets razgrad"
+      ],
+      [
+        "milton keynes dons",
+        "mk dons"
+      ],
+      [
+        "alaves",
+        "deportivo alaves"
+      ],
+      [
+        "ac omonia nicosia",
+        "omonia"
+      ],
+      [
+        "cs universitatea craiova",
+        "universitatea craiova"
+      ],
+      [
+        "copenhagen",
+        "kbenhavn"
+      ],
+      [
+        "alhazem saudi club",
+        "alhazm ksa"
+      ],
+      [
+        "braga",
+        "sporting de braga"
+      ],
+      [
+        "egnatia rrogozhine",
+        "ks egnatia rrogozhine"
+      ],
+      [
+        "dunfermline",
+        "dunfermline athletic"
+      ],
+      [
+        "greenock morton",
+        "morton"
+      ],
+      [
+        "el qanah",
+        "olympic el qanal"
+      ],
+      [
+        "al hazm",
+        "alhazem saudi club"
+      ],
+      [
+        "paris saintgermain",
+        "psg"
+      ]
+    ]
+  },
+  "rejected": [
+    "matchbook:FK Jablonec|Iberia 1999 Tbilisi|2026-12-17T20:00::smarkets:FK Jablonec|FC Saburtalo Tbilisi|2026-12-17T20:00"
+  ]
 }
