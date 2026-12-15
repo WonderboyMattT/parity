@@ -80,6 +80,13 @@ class BetfairAdapter(VenueAdapter):
         client.login_interactive()
         return cls(client)
 
+    async def keep_alive(self) -> None:
+        """Extend the login session; log in again if it has expired."""
+        try:
+            await asyncio.to_thread(self._client.keep_alive)  # type: ignore[attr-defined]
+        except Exception:
+            await asyncio.to_thread(self._client.login_interactive)  # type: ignore[attr-defined]
+
     async def list_markets(self) -> list[VenueMarket]:
         now = datetime.now(UTC)
         raw: dict[str, dict[str, Any]] = {}

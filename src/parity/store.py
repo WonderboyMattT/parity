@@ -1,0 +1,108 @@
+"""SQLite log of scans and opportunities (zero setup; file at data/parity.db).
+
+Postgres/TimescaleDB (docker-compose.yml) is the target once we run this 24/7.
+"""
+
+import json
+import sqlite3
+from decimal import Decimal
+from pathlib import Path
+from typing import Any
+
+from parity.runner import ScanResult
+
+DEFAULT_PATH = Path("data/parity.db")
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS scans (
+    id INTEGER PRIMARY KEY,
+    ts TEXT NOT NULL,
+    market_counts TEXT NOT NULL,
+    paired_markets INTEGER NOT NULL,
+    paired_games INTEGER NOT NULL,
+    best_profit_pct TEXT,
+    arbs INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS opportunities (
+    id INTEGER PRIMARY KEY,
+    scan_id INTEGER NOT NULL REFERENCES scans(id),
+    ts TEXT NOT NULL,
+    home TEXT NOT NULL,
+    away TEXT NOT NULL,
+    starts_at TEXT NOT NULL,
+    line TEXT,
+    kind TEXT NOT NULL,
+    profit_pct TEXT NOT NULL,
+    legs TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS opp_profit ON opportunities(profit_pct);
+"""
+
+
+class Store:
+    def __init__(self, path: Path = DEFAULT_PATH) -> None:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        self._db = sqlite3.connect(path)
+        self._db.row_factory = sqlite3.Row
+        self._db.executescript(SCHEMA)
+
+    def record(self, result: ScanResult, min_profit_pct: Decimal = Decimal("-3")) -> int:
+        best = result.best
+        with self._db:
+            cur = self._db.execute(
+                "INSERT INTO scans (ts, market_counts, paired_markets, paired_games,"
+                " best_profit_pct, arbs) VALUES (?, ?, ?, ?, ?, ?)",
+                (
+                    result.ts.isoformat(),
+                    json.dumps(result.market_counts),
+                    result.paired_markets,
+                    result.paired_games,
+                    None if best is None else f"{best.profit_pct:.4f}",
+                    len(result.arbs),
+                ),
+            )
+            scan_id = cur.lastrowid
+            assert scan_id is not None
+            rows = [
+                (
+                    scan_id,
+                    result.ts.isoformat(),
+                    o.event.home,
+                    o.event.away,
+                    o.event.starts_at.isoformat(),
+                    None if o.line is None else str(o.line),
+                    o.kind,
+                    f"{o.profit_pct:.4f}",
+                    json.dumps(
+                        [
+                            {
+                                "venue": leg.venue,
+                                "market": leg.venue_market_id,
+                                "selection": leg.selection,
+                                "side": leg.side,
+                                "odds": str(leg.odds),
+                                "size": str(leg.size),
+                            }
+                            for leg in o.legs
+                        ]
+                    ),
+                )
+                for o in result.opportunities
+                if o.profit_pct >= min_profit_pct
+            ]
+            self._db.executemany(
+                "INSERT INTO opportunities (scan_id, ts, home, away, starts_at, line, kind,"
+                " profit_pct, legs) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                rows,
+            )
+        return scan_id
+
+    def opportunities(self, scan_id: int) -> list[dict[str, Any]]:
+        cur = self._db.execute(
+            "SELECT * FROM opportunities WHERE scan_id = ? ORDER BY CAST(profit_pct AS REAL) DESC",
+            (scan_id,),
+        )
+        return [dict(r) for r in cur.fetchall()]
+
+    def scan_count(self) -> int:
+        return int(self._db.execute("SELECT COUNT(*) FROM scans").fetchone()[0])

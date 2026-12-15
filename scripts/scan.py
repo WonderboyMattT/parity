@@ -5,49 +5,19 @@ Needs BETFAIR_* in .env. Read-only: prints opportunities, never places bets.
 """
 
 import asyncio
-from decimal import Decimal
 
 from parity.config import Settings
-from parity.core.ai_match import ClaudeMatcher, resolve_unpaired
+from parity.core.ai_match import ClaudeMatcher
 from parity.core.matching import KICKOFF_TOLERANCE, same_team
-from parity.core.models import Event, VenueMarket
+from parity.core.models import Event
 from parity.core.names import NameBook
-from parity.core.scanner import Opportunity, pair_markets, scan
+from parity.core.scanner import Opportunity, pair_markets
+from parity.runner import Scanner, ScanResult
 from parity.venues.betfair import BetfairAdapter
 from parity.venues.smarkets import SmarketsAdapter
 
 SHOW_NEAR_MISSES = 10
 SHOW_NAME_MISMATCHES = 15
-MIN_SIZE = Decimal("20")  # GBP available on every leg
-MIN_ODDS = Decimal("1.2")
-MAX_ODDS = Decimal("10")
-
-
-def name_mismatches(
-    markets: list[VenueMarket], pairs: list[tuple[VenueMarket, VenueMarket]], book: NameBook
-) -> None:
-    """Unpaired games at the same kick-off that share one team: likely naming differences."""
-    paired = {(m.venue, m.event.home, m.event.away) for p in pairs for m in p}
-    by_venue: dict[str, list[Event]] = {}
-    for m in markets:
-        if (m.venue, m.event.home, m.event.away) not in paired:
-            by_venue.setdefault(m.venue, []).append(m.event)
-    venues = list(by_venue)
-    if len(venues) < 2:
-        return
-    b_events = {(e.home, e.away, e.starts_at): e for e in by_venue[venues[1]]}.values()
-    hits = []
-    for a in {(e.home, e.away, e.starts_at): e for e in by_venue[venues[0]]}.values():
-        for b in b_events:
-            if abs(a.starts_at - b.starts_at) <= KICKOFF_TOLERANCE and (
-                same_team(a.home, b.home, book) or same_team(a.away, b.away, book)
-            ):
-                hits.append(
-                    f"  {venues[0]}: {a.home} v {a.away}  |  {venues[1]}: {b.home} v {b.away}"
-                )
-    print(f"\nstill unpaired, sharing a team at the same kick-off: {len(hits)}")
-    for line in hits[:SHOW_NAME_MISMATCHES]:
-        print(line)
 
 
 def describe(o: Opportunity) -> str:
@@ -60,61 +30,76 @@ def describe(o: Opportunity) -> str:
     return f"{o.profit_pct:+.2f}%  {when} {game}: {legs}"
 
 
-async def main() -> None:
-    settings = Settings()
-    venues = [BetfairAdapter.from_settings(settings), SmarketsAdapter.create()]
-    book = NameBook.load()
-    markets = []
-    for venue in venues:
-        found = await venue.list_markets()
-        print(f"{venue.name}: {len(found)} over/under markets")
-        markets.extend(found)
+def name_mismatches(scanner: Scanner) -> list[str]:
+    """Unpaired games at the same kick-off that share one team: likely naming differences."""
+    markets, book = scanner.markets, scanner.book
+    paired = {(m.venue, m.event.home, m.event.away) for p in pair_markets(markets, book) for m in p}
+    by_venue: dict[str, dict[tuple[str, str], Event]] = {}
+    for m in markets:
+        if (m.venue, m.event.home, m.event.away) not in paired:
+            by_venue.setdefault(m.venue, {})[(m.event.home, m.event.away)] = m.event
+    names = sorted(by_venue)
+    if len(names) < 2:
+        return []
+    hits = []
+    for a in by_venue[names[0]].values():
+        for b in by_venue[names[1]].values():
+            if abs(a.starts_at - b.starts_at) <= KICKOFF_TOLERANCE and (
+                same_team(a.home, b.home, book) or same_team(a.away, b.away, book)
+            ):
+                hits.append(
+                    f"  {names[0]}: {a.home} v {a.away}  |  {names[1]}: {b.home} v {b.away}"
+                )
+    return hits
 
-    try:
-        matcher = ClaudeMatcher.from_api_key(settings.anthropic_api_key, settings.match_model)
-        stats = resolve_unpaired(markets, book, matcher)
+
+def report(result: ScanResult, scanner: Scanner) -> None:
+    for venue, count in result.market_counts.items():
+        print(f"{venue}: {count} over/under markets")
+    if scanner.ai_error:
+        print(f"AI name matching skipped: {scanner.ai_error}")
+    elif result.ai is not None:
+        ai = result.ai
         print(
-            f"AI name matching: asked {stats.asked}, matched {stats.matched}, "
-            f"rejected {stats.rejected}, unsure {stats.unsure} (saved to data/names.json)"
+            f"AI name matching: asked {ai.asked}, matched {ai.matched}, "
+            f"rejected {ai.rejected}, unsure {ai.unsure} (saved to data/names.json)"
         )
-        for game in stats.matched_games:
+        for game in ai.matched_games:
             print(f"  matched: {game}")
-        if matcher.failures:
-            print(f"  warning: {len(matcher.failures)} AI calls gave no answer: {matcher.failures}")
-    except Exception as exc:  # no key / network: carry on with rules only
-        print(f"AI name matching skipped: {type(exc).__name__}: {exc}")
-
-    pairs = pair_markets(markets, book)
-    games = {(a.event.home, a.event.away) for a, _ in pairs}
-    by_rules = {(a.event.home, a.event.away) for a, _ in pair_markets(markets)}
     print(
-        f"paired {len(pairs)} markets across {len(games)} games "
-        f"({len(by_rules)} by name rules, {len(games - by_rules)} via learned names)"
+        f"paired {result.paired_markets} markets across {result.paired_games} games "
+        f"({result.paired_games - result.learned_games} by name rules, "
+        f"{result.learned_games} via learned names)"
     )
+    for venue, skipped in result.skipped_batches.items():
+        print(f"warning: {venue} rate-limited, skipped {skipped} price batches")
 
-    quotes = []
-    for venue in venues:
-        ids = [m.venue_market_id for m in markets if m.venue == venue.name]
-        paired_ids = {m.venue_market_id for p in pairs for m in p if m.venue == venue.name}
-        quotes.extend(await venue.get_quotes([i for i in ids if i in paired_ids]))
+    hits = name_mismatches(scanner)
+    print(f"\nstill unpaired, sharing a team at the same kick-off: {len(hits)}")
+    for line in hits[:SHOW_NAME_MISMATCHES]:
+        print(line)
 
-    name_mismatches(markets, pairs, book)
-
-    for venue in venues:
-        skipped = getattr(venue, "skipped_batches", 0)
-        if skipped:
-            print(f"warning: {venue.name} rate-limited, skipped {skipped} price batches")
-
-    results = scan(
-        markets, quotes, min_size=MIN_SIZE, min_odds=MIN_ODDS, max_odds=MAX_ODDS, known=book
+    s = scanner.settings
+    print(
+        f"\n{len(result.arbs)} arbs after commission "
+        f"(legs >= £{s.min_size}, odds {s.min_odds}-{s.max_odds})"
     )
-    arbs = [o for o in results if o.profit_pct > 0]
-    print(f"\n{len(arbs)} arbs after commission (legs >= £{MIN_SIZE}, odds {MIN_ODDS}-{MAX_ODDS})")
-    for o in arbs:
+    for o in result.arbs:
         print(describe(o))
     print(f"\nclosest {SHOW_NEAR_MISSES} non-arbs")
-    for o in [o for o in results if o.profit_pct <= 0][:SHOW_NEAR_MISSES]:
+    for o in [o for o in result.opportunities if o.profit_pct <= 0][:SHOW_NEAR_MISSES]:
         print(describe(o))
+
+
+def build_scanner(settings: Settings) -> Scanner:
+    venues = [BetfairAdapter.from_settings(settings), SmarketsAdapter.create()]
+    matcher = ClaudeMatcher.from_api_key(settings.anthropic_api_key, settings.match_model)
+    return Scanner(venues, NameBook.load(), matcher)  # type: ignore[arg-type]
+
+
+async def main() -> None:
+    scanner = build_scanner(Settings())
+    report(await scanner.run_once(), scanner)
 
 
 if __name__ == "__main__":
