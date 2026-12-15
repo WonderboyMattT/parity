@@ -18,3 +18,5 @@ uv run pytest
 | Smarkets | httpx (REST v3) | stub |
 | Matchbook | httpx | stub |
 | Betdaq | betdaq wrapper / httpx | stub |
+
+Working with Claude Code on this repo: see [docs/USAGE.md](docs/USAGE.md).

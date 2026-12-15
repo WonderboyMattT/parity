@@ -21,3 +21,12 @@ Detects sports betting arbitrage across UK exchanges (Betfair, Smarkets, Matchbo
 - Always apply venue commission before declaring an arb.
 - Secrets live in `.env` (see `.env.example`); never commit them or log them.
 - Every arb calculation change needs a test.
+
+## Working agreement (keep sessions cheap)
+- Repo is small (~23 files). Read the specific file you need; don't scan the tree.
+- Plan before editing anything that touches `core/arb.py` or `core/matching.py`; show the plan, then implement.
+- Test first for arb maths (superpowers TDD). Run only the relevant test file while iterating, full `uv run pytest` before finishing.
+- Venue adapters are stubs: implement one venue per session, behind `VenueAdapter`, read-only.
+- Verify before claiming done: `uv run ruff check . && uv run mypy && uv run pytest`, and show the output.
+- Don't paste API responses or logs wholesale; save fixtures to `tests/fixtures/` and reference them.
+- Keep this file short. Put long reference material in `docs/` and link it, not inline.
