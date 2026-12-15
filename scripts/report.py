@@ -8,6 +8,7 @@ import json
 import sqlite3
 import sys
 
+from parity.core.sizing import max_stake
 from parity.runner import MAX_PLAUSIBLE_PCT
 from parity.store import DEFAULT_PATH
 
@@ -38,6 +39,41 @@ def detail(db: sqlite3.Connection, name: str, limit: int = 40) -> None:
             )
 
 
+def value_summary(db: sqlite3.Connection) -> None:
+    """What the plausible arbs were worth: each game/line/kind counted once, at its best £."""
+    rows = db.execute(
+        """
+        SELECT substr(ts, 1, 10), home, away, starts_at, line, kind,
+               CAST(profit_pct AS REAL), legs
+        FROM opportunities
+        WHERE CAST(profit_pct AS REAL) > 0 AND CAST(profit_pct AS REAL) <= ?
+        """,
+        (float(MAX_PLAUSIBLE_PCT),),
+    ).fetchall()
+    best: dict[tuple[str, ...], tuple[str, float, float]] = {}  # key -> (day, £ profit, stake)
+    for day, home, away, starts_at, line, kind, pct, legs in rows:
+        stake = float(max_stake(kind, json.loads(legs)))
+        pounds = stake * pct / 100
+        key = (home, away, starts_at, str(line), kind)
+        if key not in best or pounds > best[key][1]:
+            best[key] = (day, pounds, stake)
+    print("\nplausible arbs (0-5%), each game/line/type once at its best size:")
+    if not best:
+        print("  none yet")
+        return
+    days: dict[str, list[tuple[float, float]]] = {}
+    for day, pounds, stake in best.values():
+        days.setdefault(day, []).append((pounds, stake))
+    for day in sorted(days):
+        found = days[day]
+        total = sum(p for p, _ in found)
+        avg_stake = sum(s for _, s in found) / len(found)
+        print(
+            f"  {day}: {len(found)} arbs, about £{total:.2f} if every one was caught at full size"
+            f" (average stake £{avg_stake:.0f})"
+        )
+
+
 def main() -> None:
     db = sqlite3.connect(DEFAULT_PATH)
     if len(sys.argv) > 1:
@@ -63,6 +99,7 @@ def main() -> None:
             f"{best:+.2f}%  {starts_at[:16]} {home} v {away} O/U {line} {kind}"
             f" (in {seen} scans){flag}"
         )
+    value_summary(db)
 
 
 if __name__ == "__main__":
