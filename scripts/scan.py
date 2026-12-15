@@ -72,8 +72,13 @@ async def main() -> None:
 
     try:
         matcher = ClaudeMatcher.from_api_key(settings.anthropic_api_key, settings.match_model)
-        learned = resolve_unpaired(markets, book, matcher)
-        print(f"AI name matching: {learned} new games matched (saved to data/names.json)")
+        stats = resolve_unpaired(markets, book, matcher)
+        print(
+            f"AI name matching: asked {stats.asked}, matched {stats.matched}, "
+            f"rejected {stats.rejected}, unsure {stats.unsure} (saved to data/names.json)"
+        )
+        if matcher.failures:
+            print(f"  warning: {len(matcher.failures)} AI calls gave no answer: {matcher.failures}")
     except Exception as exc:  # no key / network: carry on with rules only
         print(f"AI name matching skipped: {type(exc).__name__}: {exc}")
 

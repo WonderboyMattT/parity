@@ -42,7 +42,7 @@ def adapter(requests: list[httpx.Request]) -> SmarketsAdapter:
     http = httpx.AsyncClient(
         base_url="https://api.smarkets.com/v3/", transport=httpx.MockTransport(handler(requests))
     )
-    return SmarketsAdapter(http)
+    return SmarketsAdapter(http, pause=0)
 
 
 def test_price_to_odds() -> None:
@@ -119,3 +119,41 @@ async def test_get_quotes_empty_input(
 def test_adapter_has_no_order_methods() -> None:
     for name in ("place_order", "place_orders", "cancel_order", "cancel_orders"):
         assert not hasattr(SmarketsAdapter, name)
+
+
+async def test_retries_after_rate_limit(monkeypatch: pytest.MonkeyPatch) -> None:
+    import parity.venues.smarkets as sm
+
+    sleeps: list[float] = []
+
+    async def fake_sleep(seconds: float) -> None:
+        sleeps.append(seconds)
+
+    monkeypatch.setattr(sm.asyncio, "sleep", fake_sleep)
+    calls = {"n": 0}
+
+    def handle(request: httpx.Request) -> httpx.Response:
+        calls["n"] += 1
+        if calls["n"] <= 2:
+            return httpx.Response(429, headers={"Retry-After": "3"})
+        return httpx.Response(200, json=load("quotes.json"))
+
+    http = httpx.AsyncClient(base_url=sm.BASE_URL, transport=httpx.MockTransport(handle))
+    adapter = SmarketsAdapter(http, pause=0)
+    await adapter.get_quotes(["185669668"])
+    assert calls["n"] == 3
+    assert 3.0 in sleeps
+
+
+async def test_gives_up_after_repeated_rate_limits(monkeypatch: pytest.MonkeyPatch) -> None:
+    import parity.venues.smarkets as sm
+
+    async def fake_sleep(seconds: float) -> None:
+        return None
+
+    monkeypatch.setattr(sm.asyncio, "sleep", fake_sleep)
+    http = httpx.AsyncClient(
+        base_url=sm.BASE_URL, transport=httpx.MockTransport(lambda r: httpx.Response(429))
+    )
+    with pytest.raises(httpx.HTTPStatusError):
+        await SmarketsAdapter(http, pause=0).get_quotes(["185669668"])

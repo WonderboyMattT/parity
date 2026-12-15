@@ -24,13 +24,14 @@ def mk(venue: str, mid: str, home: str, away: str, line: str = "2.5") -> VenueMa
 
 
 class FakeMatcher:
-    def __init__(self, answer: bool) -> None:
+    def __init__(self, answer: bool, confident: bool = True) -> None:
         self.answer = answer
+        self.confident = confident
         self.asked: list[tuple[Event, Event]] = []
 
     def decide(self, pairs: list[tuple[Event, Event]]) -> list[Decision]:
         self.asked.extend(pairs)
-        return [Decision(same=self.answer, confident=True) for _ in pairs]
+        return [Decision(same=self.answer, confident=self.confident) for _ in pairs]
 
 
 def test_namebook_roundtrip(tmp_path: Path) -> None:
@@ -61,8 +62,8 @@ def test_resolve_learns_names_and_pairing_uses_them() -> None:
     book = NameBook.memory()
     assert pair_markets(markets, book) == []
     matcher = FakeMatcher(answer=True)
-    learned = resolve_unpaired(markets, book, matcher)
-    assert learned == 1
+    stats = resolve_unpaired(markets, book, matcher)
+    assert (stats.asked, stats.matched) == (1, 1)
     assert len(pair_markets(markets, book)) == 1
 
 
@@ -73,8 +74,9 @@ def test_resolve_remembers_no_and_never_asks_twice() -> None:
     ]
     book = NameBook.memory()
     matcher = FakeMatcher(answer=False)
-    assert resolve_unpaired(markets, book, matcher) == 0
-    assert resolve_unpaired(markets, book, matcher) == 0
+    first = resolve_unpaired(markets, book, matcher)
+    assert (first.asked, first.matched, first.rejected) == (1, 0, 1)
+    assert resolve_unpaired(markets, book, matcher).asked == 0
     assert len(matcher.asked) == 1
     assert pair_markets(markets, book) == []
 
@@ -115,3 +117,26 @@ def test_claude_matcher_refusal_means_no() -> None:
     a = Event(sport="football", home="A", away="B", starts_at=T)
     out = ClaudeMatcher(client, model="claude-opus-5-5").decide([(a, a)])
     assert [x.same for x in out] == [False]
+
+
+def test_unsure_or_failed_answers_are_not_remembered() -> None:
+    markets = [
+        mk("betfair", "b1", "G-Osaka", "Kashiwa"),
+        mk("smarkets", "s1", "Gamba Osaka", "Kashiwa Reysol"),
+    ]
+    book = NameBook.memory()
+    matcher = FakeMatcher(answer=False, confident=False)
+    stats = resolve_unpaired(markets, book, matcher)
+    assert (stats.asked, stats.matched, stats.rejected, stats.unsure) == (1, 0, 0, 1)
+    resolve_unpaired(markets, book, matcher)
+    assert len(matcher.asked) == 2  # asked again next run
+
+
+def test_claude_matcher_counts_failed_batches() -> None:
+    messages = FakeMessages(None)
+    messages.parse = lambda **kw: SimpleNamespace(stop_reason="max_tokens", parsed_output=None)  # type: ignore[method-assign]
+    client = SimpleNamespace(beta=SimpleNamespace(messages=messages))
+    a = Event(sport="football", home="A", away="B", starts_at=T)
+    matcher = ClaudeMatcher(client, model="claude-opus-5-5")
+    matcher.decide([(a, a)])
+    assert matcher.failures == ["max_tokens"]

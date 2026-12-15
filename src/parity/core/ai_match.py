@@ -36,6 +36,14 @@ class Decision:
     confident: bool
 
 
+@dataclass
+class ResolveStats:
+    asked: int = 0
+    matched: int = 0  # confident yes: team names learned
+    rejected: int = 0  # confident no: remembered, never asked again
+    unsure: int = 0  # low confidence or failed call: asked again next run
+
+
 class Matcher(Protocol):
     def decide(self, pairs: list[tuple[Event, Event]]) -> list[Decision]: ...
 
@@ -105,24 +113,28 @@ def candidate_pairs(markets: list[VenueMarket], book: NameBook) -> list[tuple[Ev
     return pairs
 
 
-def resolve_unpaired(markets: list[VenueMarket], book: NameBook, matcher: Matcher) -> int:
-    """Ask about likely pairs, record answers in the book. Returns games newly matched."""
+def resolve_unpaired(markets: list[VenueMarket], book: NameBook, matcher: Matcher) -> ResolveStats:
+    """Ask about likely pairs and record confident answers in the book."""
     venues: dict[int, str] = {}
     for m in markets:
         venues.setdefault(id(m.event), m.venue)
+    stats = ResolveStats()
     pairs = candidate_pairs(markets, book)
     if not pairs:
-        return 0
-    learned = 0
+        return stats
+    stats.asked = len(pairs)
     for (a, b), decision in zip(pairs, matcher.decide(pairs), strict=True):
-        if decision.same and decision.confident:
+        if not decision.confident:
+            stats.unsure += 1
+        elif decision.same:
             book.add_team_pair(a.sport, a.home, b.home)
             book.add_team_pair(a.sport, a.away, b.away)
-            learned += 1
+            stats.matched += 1
         else:
             book.add_rejected(_pair_key(venues[id(a)], a, venues[id(b)], b))
+            stats.rejected += 1
     book.save()
-    return learned
+    return stats
 
 
 class ClaudeMatcher:
@@ -131,6 +143,7 @@ class ClaudeMatcher:
     def __init__(self, client: Any, model: str = MODEL) -> None:
         self._client = client
         self._model = model
+        self.failures: list[str] = []  # stop reasons of batches with no usable answer
 
     @classmethod
     def from_api_key(cls, api_key: str = "", model: str = MODEL) -> "ClaudeMatcher":
@@ -163,6 +176,7 @@ class ClaudeMatcher:
         )
         no = Decision(same=False, confident=False)
         if response.stop_reason == "refusal" or response.parsed_output is None:
+            self.failures.append(str(response.stop_reason))
             return [no] * len(pairs)
         by_id = {a.id: Decision(a.same, a.confident) for a in response.parsed_output.answers}
         return [by_id.get(n, no) for n in range(len(pairs))]

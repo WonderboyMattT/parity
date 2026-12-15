@@ -8,6 +8,7 @@ Quantity: payout in 1/10000 GBP, so backer's stake = quantity / 10000 * price / 
 Bids are resting backers (we lay into them); offers are resting layers (we back into them).
 """
 
+import asyncio
 from datetime import UTC, datetime, timedelta
 from decimal import ROUND_HALF_UP, Decimal
 from typing import Any
@@ -21,6 +22,8 @@ BASE_URL = "https://api.smarkets.com/v3/"
 OVER_UNDER = "OVER_UNDER"
 BATCH_SIZE = 20
 EVENTS_PAGE_LIMIT = 100
+MAX_ATTEMPTS = 5
+PAUSE_BETWEEN_REQUESTS = 0.3  # seconds; Smarkets rate-limits bursts
 SCALE = Decimal(10000)
 CENT = Decimal("0.01")
 SELECTIONS = {"OVER": "over", "UNDER": "under"}
@@ -59,8 +62,14 @@ class SmarketsAdapter(VenueAdapter):
     name = "smarkets"
     commission = Decimal("0.02")
 
-    def __init__(self, http: httpx.AsyncClient, lookahead: timedelta = timedelta(days=3)) -> None:
+    def __init__(
+        self,
+        http: httpx.AsyncClient,
+        lookahead: timedelta = timedelta(days=3),
+        pause: float = PAUSE_BETWEEN_REQUESTS,
+    ) -> None:
         self._http = http
+        self._pause = pause
         self._lookahead = lookahead
         # contract id -> (market id, "over" / "under")
         self._contracts: dict[str, tuple[str, str]] = {}
@@ -73,8 +82,17 @@ class SmarketsAdapter(VenueAdapter):
         return cls(http)
 
     async def _get(self, path: str, params: dict[str, Any] | None = None) -> Any:
-        response = await self._http.get(path, params=params)
+        """GET with backoff on 429 (honours Retry-After), then a short pause."""
+        for attempt in range(MAX_ATTEMPTS):
+            response = await self._http.get(path, params=params)
+            if response.status_code != 429 or attempt == MAX_ATTEMPTS - 1:
+                break
+            retry_after = response.headers.get("Retry-After", "")
+            delay = float(retry_after) if retry_after.isdigit() else 2.0 * 2**attempt
+            await asyncio.sleep(delay)
         response.raise_for_status()
+        if self._pause:
+            await asyncio.sleep(self._pause)
         return response.json()
 
     async def _events(self) -> list[dict[str, Any]]:
