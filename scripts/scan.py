@@ -1,10 +1,11 @@
-"""One-off cross-venue scan of over/under goals markets (Betfair + Smarkets).
+"""One-off cross-venue scan of over/under goals markets (venues from VENUES in .env).
 
 Run: uv run python scripts/scan.py
-Needs BETFAIR_* in .env. Read-only: prints opportunities, never places bets.
+Needs credentials in .env for each venue in VENUES. Read-only: never places bets.
 """
 
 import asyncio
+from itertools import combinations
 
 from parity.config import Settings
 from parity.core.ai_match import ClaudeMatcher
@@ -14,6 +15,7 @@ from parity.core.names import NameBook
 from parity.core.scanner import Opportunity, pair_markets
 from parity.runner import Scanner, ScanResult
 from parity.venues.betfair import BetfairAdapter
+from parity.venues.matchbook import MatchbookAdapter
 from parity.venues.smarkets import SmarketsAdapter
 
 SHOW_NEAR_MISSES = 10
@@ -38,18 +40,14 @@ def name_mismatches(scanner: Scanner) -> list[str]:
     for m in markets:
         if (m.venue, m.event.home, m.event.away) not in paired:
             by_venue.setdefault(m.venue, {})[(m.event.home, m.event.away)] = m.event
-    names = sorted(by_venue)
-    if len(names) < 2:
-        return []
     hits = []
-    for a in by_venue[names[0]].values():
-        for b in by_venue[names[1]].values():
-            if abs(a.starts_at - b.starts_at) <= KICKOFF_TOLERANCE and (
-                same_team(a.home, b.home, book) or same_team(a.away, b.away, book)
-            ):
-                hits.append(
-                    f"  {names[0]}: {a.home} v {a.away}  |  {names[1]}: {b.home} v {b.away}"
-                )
+    for va, vb in combinations(sorted(by_venue), 2):
+        for a in by_venue[va].values():
+            for b in by_venue[vb].values():
+                if abs(a.starts_at - b.starts_at) <= KICKOFF_TOLERANCE and (
+                    same_team(a.home, b.home, book) or same_team(a.away, b.away, book)
+                ):
+                    hits.append(f"  {va}: {a.home} v {a.away}  |  {vb}: {b.home} v {b.away}")
     return hits
 
 
@@ -96,6 +94,7 @@ def build_venues(settings: Settings) -> list[object]:
     builders = {
         "betfair": lambda: BetfairAdapter.from_settings(settings),
         "smarkets": SmarketsAdapter.create,
+        "matchbook": lambda: MatchbookAdapter.from_settings(settings),
     }
     unknown = [v for v in wanted if v not in builders]
     if unknown:

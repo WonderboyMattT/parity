@@ -16,7 +16,7 @@ uv run pytest
 |---|---|---|
 | Betfair Exchange | betfairlightweight | read-only adapter (over/under), fixture-tested |
 | Smarkets | httpx (REST v3) | read-only adapter (over/under), tested on real captured data |
-| Matchbook | httpx | stub |
+| Matchbook | httpx (REST) | read-only adapter (over/under), tested on real captured data |
 | Betdaq | betdaq wrapper / httpx | stub |
 
 Working with Claude Code on this repo: see [docs/USAGE.md](docs/USAGE.md).

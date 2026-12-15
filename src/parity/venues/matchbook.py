@@ -1,20 +1,234 @@
-"""Matchbook adapter. Plan: REST API via httpx (or the 'matchbook' package).
+"""Matchbook adapter (read-only) over the REST API with httpx. Over/under goals.
 
-Commission below is a placeholder: confirm the venue's current rate for our account.
+Login: POST bpapi/rest/security/session, then send the token in a `session-token` header.
+Data: GET edge/rest/events. Matchbook bills GET requests (about £100 per million), so prices
+come in one call per batch of events rather than one call per market.
+Never add order placement here without Matt's explicit sign-off (see CLAUDE.md).
+
+Commission below is a placeholder: confirm the rate on Matt's account.
 """
 
-from decimal import Decimal
+import asyncio
+from datetime import UTC, datetime, timedelta
+from decimal import ROUND_HALF_UP, Decimal
+from typing import Any
 
-from parity.core.models import Quote, VenueMarket
+import httpx
+
+from parity.config import Settings
+from parity.core.models import Event, Quote, VenueMarket
 from parity.venues.base import VenueAdapter
+
+BASE_URL = "https://api.matchbook.com/"
+LOGIN_PATH = "bpapi/rest/security/session"
+EVENTS_PATH = "edge/rest/events"
+SOCCER = 15
+PAGE_SIZE = 100
+EVENT_BATCH = 20
+MAX_ATTEMPTS = 4
+PAUSE_BETWEEN_REQUESTS = 0.2
+CENT = Decimal("0.01")
+SELECTIONS = {"OVER": "over", "UNDER": "under"}
+PRICE_PARAMS = {
+    "include-prices": "true",
+    "price-depth": 1,
+    "odds-type": "DECIMAL",
+    "exchange-type": "back-lay",
+    "currency": "GBP",
+}
+
+
+def _parse_time(value: str) -> datetime:
+    return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(UTC)
+
+
+def _teams(event: dict[str, Any]) -> tuple[str, str]:
+    home, _, away = event.get("name", "").partition(" vs ")
+    return home.strip(), away.strip()
+
+
+def _is_full_time_total(market: dict[str, Any]) -> bool:
+    return market.get("market-type") == "total" and market.get("name", "").strip() == "Total"
+
+
+def _selection(runner: dict[str, Any]) -> str | None:
+    return SELECTIONS.get(runner.get("name", "").split(" ")[0].upper())
+
+
+def _chunks(items: list[str], size: int) -> list[list[str]]:
+    return [items[i : i + size] for i in range(0, len(items), size)]
+
+
+def _best(prices: list[dict[str, Any]], side: str) -> tuple[Decimal | None, Decimal | None]:
+    """Best price on one side: highest odds to back into, lowest odds to lay into."""
+    offers = [p for p in prices if p.get("side") == side and p.get("decimal-odds")]
+    if not offers:
+        return None, None
+    pick = max if side == "back" else min
+    best = pick(offers, key=lambda p: p["decimal-odds"])
+    size = Decimal(str(best.get("available-amount", 0))).quantize(CENT, ROUND_HALF_UP)
+    return Decimal(str(best["decimal-odds"])), size
 
 
 class MatchbookAdapter(VenueAdapter):
     name = "matchbook"
     commission = Decimal("0.02")
 
+    def __init__(
+        self,
+        http: httpx.AsyncClient,
+        username: str,
+        password: str,
+        lookahead: timedelta = timedelta(days=3),
+        pause: float = PAUSE_BETWEEN_REQUESTS,
+    ) -> None:
+        self._http = http
+        self._username = username
+        self._password = password
+        self._lookahead = lookahead
+        self._pause = pause
+        self._token: str | None = None
+        self._event_of: dict[str, str] = {}  # market id -> event id
+        self._sides: dict[str, dict[str, str]] = {}  # market id -> runner id -> over/under
+
+    @classmethod
+    def from_settings(cls, settings: Settings) -> "MatchbookAdapter":
+        if not settings.matchbook_username or not settings.matchbook_password:
+            raise SystemExit("MATCHBOOK_USERNAME / MATCHBOOK_PASSWORD missing from .env")
+        http = httpx.AsyncClient(
+            base_url=BASE_URL, timeout=30, headers={"User-Agent": "parity/0.1"}
+        )
+        return cls(http, settings.matchbook_username, settings.matchbook_password)
+
+    async def _login(self) -> None:
+        response = await self._http.post(
+            LOGIN_PATH, json={"username": self._username, "password": self._password}
+        )
+        response.raise_for_status()
+        body = response.json()
+        token = body.get("session-token") or body.get("sessionToken")
+        if not token:
+            raise RuntimeError(f"Matchbook login gave no session token (keys: {sorted(body)})")
+        self._token = token
+
+    async def keep_alive(self) -> None:
+        if self._token is None:
+            await self._login()
+
+    async def _get(self, path: str, params: dict[str, Any]) -> Any:
+        """GET with the session token; logs in again once on 401, retries network errors."""
+        relogged = False
+        for attempt in range(MAX_ATTEMPTS):
+            if self._token is None:
+                await self._login()
+            try:
+                response = await self._http.get(
+                    path, params=params, headers={"session-token": self._token or ""}
+                )
+            except httpx.TransportError:
+                if attempt == MAX_ATTEMPTS - 1:
+                    raise
+                await asyncio.sleep(2.0 * 2**attempt)
+                continue
+            if response.status_code == 401 and not relogged:
+                self._token, relogged = None, True
+                continue
+            break
+        response.raise_for_status()
+        if self._pause:
+            await asyncio.sleep(self._pause)
+        return response.json()
+
+    async def _events(self, params: dict[str, Any]) -> list[dict[str, Any]]:
+        events: list[dict[str, Any]] = []
+        offset = 0
+        while True:
+            page = await self._get(EVENTS_PATH, {**params, "offset": offset, "per-page": PAGE_SIZE})
+            batch = page.get("events") or []
+            events.extend(batch)
+            offset += len(batch)
+            if not batch or offset >= int(page.get("total", 0)):
+                return events
+
     async def list_markets(self) -> list[VenueMarket]:
-        raise NotImplementedError
+        latest = datetime.now(UTC) + self._lookahead
+        events = await self._events(
+            {
+                "sport-ids": SOCCER,
+                "states": "open",
+                "before": int(latest.timestamp()),
+                "include-prices": "false",
+            }
+        )
+        out: list[VenueMarket] = []
+        for event in events:
+            home, away = _teams(event)
+            if not home or not away or "start" not in event:
+                continue
+            starts_at = _parse_time(event["start"])
+            if starts_at > latest:
+                continue
+            for market in event.get("markets") or []:
+                if not _is_full_time_total(market) or market.get("handicap") is None:
+                    continue
+                sides = {
+                    str(r["id"]): sel
+                    for r in market.get("runners") or []
+                    if (sel := _selection(r)) is not None
+                }
+                if set(sides.values()) != {"over", "under"}:
+                    continue
+                market_id = str(market["id"])
+                self._event_of[market_id] = str(event["id"])
+                self._sides[market_id] = sides
+                out.append(
+                    VenueMarket(
+                        venue=self.name,
+                        venue_market_id=market_id,
+                        market_type="OVER_UNDER",
+                        line=Decimal(str(market["handicap"])),
+                        event=Event(
+                            sport="football",
+                            competition=event.get("season"),
+                            home=home,
+                            away=away,
+                            starts_at=starts_at,
+                        ),
+                        commission=self.commission,
+                    )
+                )
+        return out
 
     async def get_quotes(self, venue_market_ids: list[str]) -> list[Quote]:
-        raise NotImplementedError
+        wanted = {m for m in venue_market_ids if m in self._event_of}
+        event_ids = sorted({self._event_of[m] for m in wanted})
+        quotes: list[Quote] = []
+        for chunk in _chunks(event_ids, EVENT_BATCH):
+            events = await self._events({"ids": ",".join(chunk), **PRICE_PARAMS})
+            ts = datetime.now(UTC)
+            for event in events:
+                for market in event.get("markets") or []:
+                    market_id = str(market.get("id"))
+                    if market_id not in wanted:
+                        continue
+                    sides = self._sides[market_id]
+                    for runner in market.get("runners") or []:
+                        selection = sides.get(str(runner.get("id")))
+                        if selection is None:
+                            continue
+                        prices = runner.get("prices") or []
+                        back_price, back_size = _best(prices, "back")
+                        lay_price, lay_size = _best(prices, "lay")
+                        quotes.append(
+                            Quote(
+                                venue=self.name,
+                                venue_market_id=market_id,
+                                selection=selection,
+                                back_price=back_price,
+                                back_size=back_size,
+                                lay_price=lay_price,
+                                lay_size=lay_size,
+                                ts=ts,
+                            )
+                        )
+        return quotes

@@ -54,6 +54,17 @@ def test_candidates_pick_best_unpaired_game_at_same_kickoff() -> None:
     assert [(a.home, b.home) for a, b in pairs] == [("G-Osaka", "Gamba Osaka")]
 
 
+def test_candidates_with_three_venues_check_each_venue_pair() -> None:
+    # Betfair and Matchbook agree on the name; Smarkets spells it differently.
+    bf = [mk("betfair", "b1", "G-Osaka", "Kashiwa")]
+    mb = [mk("matchbook", "m1", "G-Osaka", "Kashiwa")]
+    sm = [mk("smarkets", "s1", "Gamba Osaka", "Kashiwa Reysol")]
+    pairs = candidate_pairs(bf + mb + sm, NameBook.memory())
+    venue_pairs = sorted(tuple(sorted((x.home, y.home))) for x, y in pairs)
+    assert len(pairs) == 2  # betfair-smarkets and matchbook-smarkets, not betfair-matchbook
+    assert venue_pairs == [("G-Osaka", "Gamba Osaka"), ("G-Osaka", "Gamba Osaka")]
+
+
 def test_resolve_learns_names_and_pairing_uses_them() -> None:
     markets = [
         mk("betfair", "b1", "Paris St-G", "Mamelodi Sundowns"),

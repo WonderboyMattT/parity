@@ -79,25 +79,23 @@ def _similarity(a: Event, b: Event) -> float:
     return (home + away) / 2
 
 
-def _unpaired_games(markets: list[VenueMarket], book: NameBook) -> dict[str, list[Event]]:
+def _games_by_venue(markets: list[VenueMarket]) -> dict[str, list[Event]]:
     games: dict[str, dict[str, Event]] = {}
     for m in markets:
         games.setdefault(m.venue, {})[_game_key(m.venue, m.event)] = m.event
-    out: dict[str, list[Event]] = {}
-    for venue, events in games.items():
-        others = [e for v, es in games.items() if v != venue for e in es.values()]
-        out[venue] = [e for e in events.values() if not any(same_event(e, o, book) for o in others)]
-    return out
+    return {venue: list(events.values()) for venue, events in games.items()}
 
 
 def candidate_pairs(markets: list[VenueMarket], book: NameBook) -> list[tuple[Event, Event]]:
-    """Best-matching unpaired game on the other venue at the same kick-off, one each."""
-    unpaired = _unpaired_games(markets, book)
+    """For each pair of venues: best-matching unpaired game on the other side, one each."""
+    games = _games_by_venue(markets)
     pairs: list[tuple[Event, Event]] = []
-    for va, vb in combinations(sorted(unpaired), 2):
+    for va, vb in combinations(sorted(games), 2):
+        unpaired_a = [a for a in games[va] if not any(same_event(a, b, book) for b in games[vb])]
+        unpaired_b = [b for b in games[vb] if not any(same_event(b, a, book) for a in games[va])]
         scored = []
-        for a in unpaired[va]:
-            for b in unpaired[vb]:
+        for a in unpaired_a:
+            for b in unpaired_b:
                 if abs(a.starts_at - b.starts_at) > KICKOFF_TOLERANCE:
                     continue
                 if book.is_rejected(_pair_key(va, a, vb, b)):
