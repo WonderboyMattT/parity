@@ -1,0 +1,259 @@
+{
+  "contracts": [
+    {
+      "competitor_id": 38052155,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T12:54:04.817Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510971195",
+      "info": {},
+      "market_id": "185668241",
+      "modified": "2026-12-14T12:54:04.817Z",
+      "name": "Udon Banjan United FC",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW"
+      },
+      "created": "2026-12-14T12:54:04.817Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "510971197",
+      "info": {},
+      "market_id": "185668241",
+      "modified": "2026-12-14T12:54:04.817Z",
+      "name": "Draw",
+      "outcome_timestamp": null,
+      "slug": "draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 38155524,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T12:54:04.817Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510971196",
+      "info": {},
+      "market_id": "185668241",
+      "modified": "2026-12-14T12:54:04.817Z",
+      "name": "Phitsanulok FC",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 18204381,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T13:00:02.697Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510974574",
+      "info": {},
+      "market_id": "185669631",
+      "modified": "2026-12-14T13:00:02.697Z",
+      "name": "Fleetwood Town U21",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW"
+      },
+      "created": "2026-12-14T13:00:02.697Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "510974576",
+      "info": {},
+      "market_id": "185669631",
+      "modified": "2026-12-14T13:00:02.697Z",
+      "name": "Draw",
+      "outcome_timestamp": null,
+      "slug": "draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 13068259,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T13:00:02.697Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510974575",
+      "info": {},
+      "market_id": "185669631",
+      "modified": "2026-12-14T13:00:02.697Z",
+      "name": "Sheffield United U21",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 18204381,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T13:00:02.697Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510974612",
+      "info": {},
+      "market_id": "185669637",
+      "modified": "2026-12-14T13:00:02.697Z",
+      "name": "Fleetwood Town U21",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW"
+      },
+      "created": "2026-12-14T13:00:02.697Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "510974614",
+      "info": {},
+      "market_id": "185669637",
+      "modified": "2026-12-14T13:00:02.697Z",
+      "name": "Draw",
+      "outcome_timestamp": null,
+      "slug": "draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 13068259,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T13:00:02.697Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510974613",
+      "info": {},
+      "market_id": "185669637",
+      "modified": "2026-12-14T13:00:02.697Z",
+      "name": "Sheffield United U21",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 18204381,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T13:00:02.697Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510974615",
+      "info": {},
+      "market_id": "185669638",
+      "modified": "2026-12-14T13:00:02.697Z",
+      "name": "Fleetwood Town U21",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW"
+      },
+      "created": "2026-12-14T13:00:02.697Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "510974617",
+      "info": {},
+      "market_id": "185669638",
+      "modified": "2026-12-14T13:00:02.697Z",
+      "name": "Draw",
+      "outcome_timestamp": null,
+      "slug": "draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 13068259,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T13:00:02.697Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510974616",
+      "info": {},
+      "market_id": "185669638",
+      "modified": "2026-12-14T13:00:02.697Z",
+      "name": "Sheffield United U21",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 24966029,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T13:59:57.399Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510996826",
+      "info": {},
+      "market_id": "185678496",
+      "modified": "2026-12-14T13:59:57.399Z",
+      "name": "Ayutthaya United FC",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW"
+      },
+      "created": "2026-12-14T13:59:57.399Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "510996828",
+      "info": {},
+      "market_id": "185678496",
+      "modified": "2026-12-14T13:59:57.399Z",
+      "name": "Draw",
+      "outcome_timestamp": null,
+      "slug": "draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 38155769,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T13:59:57.399Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510996827",
+      "info": {},
+      "market_id": "185678496",
+      "modified": "2026-12-14T13:59:57.399Z",
+      "name": "Bangkapi Leon Spirit Sport",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    }
+  ]
+}

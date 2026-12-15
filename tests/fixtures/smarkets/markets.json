@@ -1,0 +1,4066 @@
+{
+  "markets": [
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.777Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668241",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_3_WAY"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Full-time result",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 5,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668242",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORRECT_SCORE"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Correct score",
+      "slug": "correct-score",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 6,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668243",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "BTTS"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Both teams to score",
+      "slug": "both-teams-score",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 10,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668276",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Over/under 0.5",
+      "slug": "over-under-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 11,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668277",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Over/under 1.5",
+      "slug": "over-under-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 12,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668278",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Over/under 2.5",
+      "slug": "over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 13,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668279",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "3.5"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Over/under 3.5",
+      "slug": "over-under-3.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 14,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668280",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "4.5"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Over/under 4.5",
+      "slug": "over-under-4.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 15,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668281",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "5.5"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Over/under 5.5",
+      "slug": "over-under-5.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 16,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668282",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "6.5"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Over/under 6.5",
+      "slug": "over-under-6.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 69,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668251",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_AND_BTTS"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Winner and both teams to score",
+      "slug": "winner-and-btts",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 72,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668268",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_AND_OVER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Winner and over/under 2.5",
+      "slug": "winner-and-over-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "goals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "goals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 77,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668271",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "BTTS_AND_OVER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Both teams to score and over/under 2.5",
+      "slug": "btts-and-over-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 100,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668246",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "DOUBLE_CHANCE"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Double chance",
+      "slug": "double-chance",
+      "state": "open",
+      "winner_count": 2
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:04.778Z",
+      "description": "",
+      "display_order": 175,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668245",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_DNB"
+      },
+      "modified": "2026-12-14T12:54:06.603Z",
+      "name": "Draw No Bet",
+      "slug": "draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "corners",
+        "bet_builder"
+      ],
+      "category": "corners",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 1993,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668366",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORNERS_HANDICAP",
+        "param": "-3.5"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Udon Banjan United FC -3.5 corners / Phitsanulok FC +3.5 corners",
+      "slug": "corners-handicap-udon-banjan-united-fc-minus-3.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "corners",
+        "bet_builder"
+      ],
+      "category": "corners",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 1995,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668367",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORNERS_HANDICAP",
+        "param": "-2.5"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Udon Banjan United FC -2.5 corners / Phitsanulok FC +2.5 corners",
+      "slug": "corners-handicap-udon-banjan-united-fc-minus-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "corners",
+        "bet_builder"
+      ],
+      "category": "corners",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 1997,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668368",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORNERS_HANDICAP",
+        "param": "-1.5"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Udon Banjan United FC -1.5 corners / Phitsanulok FC +1.5 corners",
+      "slug": "corners-handicap-udon-banjan-united-fc-minus-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "corners",
+        "bet_builder"
+      ],
+      "category": "corners",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 1999,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668369",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORNERS_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Udon Banjan United FC -0.5 corners / Phitsanulok FC +0.5 corners",
+      "slug": "corners-handicap-udon-banjan-united-fc-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "corners",
+        "bet_builder"
+      ],
+      "category": "corners",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 2001,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668370",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORNERS_HANDICAP",
+        "param": "0.5"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Udon Banjan United FC +0.5 corners / Phitsanulok FC -0.5 corners",
+      "slug": "corners-handicap-udon-banjan-united-fc-plus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "corners",
+        "bet_builder"
+      ],
+      "category": "corners",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 2003,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668371",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORNERS_HANDICAP",
+        "param": "1.5"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Udon Banjan United FC +1.5 corners / Phitsanulok FC -1.5 corners",
+      "slug": "corners-handicap-udon-banjan-united-fc-plus-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "corners",
+        "bet_builder"
+      ],
+      "category": "corners",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 2005,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668372",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORNERS_HANDICAP",
+        "param": "2.5"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Udon Banjan United FC +2.5 corners / Phitsanulok FC -2.5 corners",
+      "slug": "corners-handicap-udon-banjan-united-fc-plus-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "corners",
+        "bet_builder"
+      ],
+      "category": "corners",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 2007,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668373",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORNERS_HANDICAP",
+        "param": "3.5"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Udon Banjan United FC +3.5 corners / Phitsanulok FC -3.5 corners",
+      "slug": "corners-handicap-udon-banjan-united-fc-plus-3.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "cards",
+        "bet_builder"
+      ],
+      "category": "cards",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 2396,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668356",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CARDS_HANDICAP_THREE_WAY",
+        "param": "-2.0"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Cards Handicap Udon Banjan United FC -2.0 / Phitsanulok FC +2.0 (3-way)",
+      "slug": "cards-handicap-udon-banjan-united-fc-minus-2.0-three-way",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "cards",
+        "bet_builder"
+      ],
+      "category": "cards",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 2398,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668359",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CARDS_HANDICAP_THREE_WAY",
+        "param": "-1.0"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Cards Handicap Udon Banjan United FC -1.0 / Phitsanulok FC +1.0 (3-way)",
+      "slug": "cards-handicap-udon-banjan-united-fc-minus-1.0-three-way",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "cards",
+        "bet_builder"
+      ],
+      "category": "cards",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 2402,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668362",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CARDS_HANDICAP_THREE_WAY",
+        "param": "1.0"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Cards Handicap Udon Banjan United FC +1.0 / Phitsanulok FC -1.0 (3-way)",
+      "slug": "cards-handicap-udon-banjan-united-fc-plus-1.0-three-way",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "cards",
+        "bet_builder"
+      ],
+      "category": "cards",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T12:54:05.093Z",
+      "description": "",
+      "display_order": 2404,
+      "display_type": "default",
+      "event_id": "45501974",
+      "hidden": false,
+      "id": "185668365",
+      "info": {
+        "reason": "Triggered by message 79ba14276fea49af80f8fdb619fea15e"
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CARDS_HANDICAP_THREE_WAY",
+        "param": "2.0"
+      },
+      "modified": "2026-12-15T07:58:32.006Z",
+      "name": "Cards Handicap Udon Banjan United FC +2.0 / Phitsanulok FC -2.0 (3-way)",
+      "slug": "cards-handicap-udon-banjan-united-fc-plus-2.0-three-way",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669631",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_3_WAY"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Full-time result",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 5,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669632",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORRECT_SCORE"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Correct score",
+      "slug": "correct-score",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 6,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669633",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "BTTS"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Both teams to score",
+      "slug": "both-teams-score",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 10,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669666",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Over/under 0.5",
+      "slug": "over-under-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 11,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669667",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Over/under 1.5",
+      "slug": "over-under-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 12,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669668",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Over/under 2.5",
+      "slug": "over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 13,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669669",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "3.5"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Over/under 3.5",
+      "slug": "over-under-3.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 14,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669670",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "4.5"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Over/under 4.5",
+      "slug": "over-under-4.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 15,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669671",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "5.5"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Over/under 5.5",
+      "slug": "over-under-5.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 16,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669672",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "6.5"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Over/under 6.5",
+      "slug": "over-under-6.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 69,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669641",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_AND_BTTS"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Winner and both teams to score",
+      "slug": "winner-and-btts",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 71,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669657",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_AND_OVER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Winner and over/under 1.5",
+      "slug": "winner-and-over-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 72,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669658",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_AND_OVER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Winner and over/under 2.5",
+      "slug": "winner-and-over-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 73,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669659",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_AND_OVER",
+        "param": "3.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Winner and over/under 3.5",
+      "slug": "winner-and-over-3.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 74,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669660",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_AND_OVER",
+        "param": "4.5"
+      },
+      "modified": "2026-12-14T13:01:09.310Z",
+      "name": "Winner and over/under 4.5",
+      "slug": "winner-and-over-4.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "goals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "goals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 77,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669661",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "BTTS_AND_OVER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Both teams to score and over/under 2.5",
+      "slug": "btts-and-over-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 83,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669711",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ASIAN_HANDICAP",
+        "param": "-1.0"
+      },
+      "modified": "2026-12-14T19:02:42.474Z",
+      "name": "Asian Handicap Fleetwood Town U21 -1.0 / Sheffield United U21 +1.0",
+      "slug": "asian-handicap-fleetwood-town-u21-minus-1.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 84,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669714",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ASIAN_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-14T19:02:42.474Z",
+      "name": "Asian Handicap Fleetwood Town U21 -0.5 / Sheffield United U21 +0.5",
+      "slug": "asian-handicap-fleetwood-town-u21-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 86,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669717",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ASIAN_HANDICAP",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Asian Handicap Fleetwood Town U21 +0.5 / Sheffield United U21 -0.5",
+      "slug": "asian-handicap-fleetwood-town-u21-plus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 87,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669720",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ASIAN_HANDICAP",
+        "param": "1.0"
+      },
+      "modified": "2026-12-14T19:02:42.474Z",
+      "name": "Asian Handicap Fleetwood Town U21 +1.0 / Sheffield United U21 -1.0",
+      "slug": "asian-handicap-fleetwood-town-u21-plus-1.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 88,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669723",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ASIAN_HANDICAP",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T19:02:42.474Z",
+      "name": "Asian Handicap Fleetwood Town U21 +1.5 / Sheffield United U21 -1.5",
+      "slug": "asian-handicap-fleetwood-town-u21-plus-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 89,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669726",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ASIAN_HANDICAP",
+        "param": "2.0"
+      },
+      "modified": "2026-12-14T19:02:42.474Z",
+      "name": "Asian Handicap Fleetwood Town U21 +2.0 / Sheffield United U21 -2.0",
+      "slug": "asian-handicap-fleetwood-town-u21-plus-2.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 100,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669636",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "DOUBLE_CHANCE"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Double chance",
+      "slug": "double-chance",
+      "state": "open",
+      "winner_count": 2
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 120,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669634",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HALF_FULL"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Half-time/full-time",
+      "slug": "half-full",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 141,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669742",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HANDICAP_3_WAY",
+        "param": "1.0"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Handicap Fleetwood Town U21 +1.0 / Sheffield United U21 -1.0 (3-way)",
+      "slug": "handicap-fleetwood-town-u21-plus-1.0-three-way",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "goals",
+        "bet_builder"
+      ],
+      "category": "goals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 160,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669653",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SCORE_RANGE"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Goal range",
+      "slug": "goal-range",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 175,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669635",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_DNB"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Draw No Bet",
+      "slug": "draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "goals",
+        "bet_builder"
+      ],
+      "category": "goals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 180,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669649",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HIGHEST_SCORING_HALF"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Highest scoring half",
+      "slug": "highest-scoring-half",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "goals",
+        "bet_builder"
+      ],
+      "category": "goals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 700,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669650",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "EXACT_GOALS"
+      },
+      "modified": "2026-12-15T01:02:19.175Z",
+      "name": "Exact goals",
+      "slug": "exact-goals",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "goals",
+        "bet_builder"
+      ],
+      "category": "goals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 710,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669646",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ODD_EVEN"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Odd or even score",
+      "slug": "odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 800,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669638",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HALF_TIME_WINNER_3_WAY"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Half-time result",
+      "slug": "half-time-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 825,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669643",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HALF_TIME_DOUBLE_CHANCE"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Half-time double chance",
+      "slug": "half-time-double-chance",
+      "state": "open",
+      "winner_count": 2
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 850,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669639",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HALF_TIME_CORRECT_SCORE"
+      },
+      "modified": "2026-12-14T13:00:05.047Z",
+      "name": "Half-time correct score",
+      "slug": "half-time-correct-score",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 900,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669673",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half over/under 0.5",
+      "slug": "first-half-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 901,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669674",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half over/under 1.5",
+      "slug": "first-half-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 902,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669675",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half over/under 2.5",
+      "slug": "first-half-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 999,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669715",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_ASIAN_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-14T13:01:09.310Z",
+      "name": "First half Asian Handicap Fleetwood Town U21 -0.5 / Sheffield United U21 +0.5",
+      "slug": "first-half-asian-handicap-fleetwood-town-u21-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1001,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669718",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_ASIAN_HANDICAP",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half Asian Handicap Fleetwood Town U21 +0.5 / Sheffield United U21 -0.5",
+      "slug": "first-half-asian-handicap-fleetwood-town-u21-plus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1002,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669721",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_ASIAN_HANDICAP",
+        "param": "1.0"
+      },
+      "modified": "2026-12-14T13:01:09.310Z",
+      "name": "First half Asian Handicap Fleetwood Town U21 +1.0 / Sheffield United U21 -1.0",
+      "slug": "first-half-asian-handicap-fleetwood-town-u21-plus-1.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 1059,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669737",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HANDICAP_3_WAY",
+        "param": "-2.0"
+      },
+      "modified": "2026-12-14T13:01:09.310Z",
+      "name": "First half Handicap Fleetwood Town U21 -2.0 / Sheffield United U21 +2.0 (3-way)",
+      "slug": "first-half-handicap-fleetwood-town-u21-minus-2.0-three-way",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 1060,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669740",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HANDICAP_3_WAY",
+        "param": "-1.0"
+      },
+      "modified": "2026-12-14T13:01:09.310Z",
+      "name": "First half Handicap Fleetwood Town U21 -1.0 / Sheffield United U21 +1.0 (3-way)",
+      "slug": "first-half-handicap-fleetwood-town-u21-minus-1.0-three-way",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 1061,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669743",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HANDICAP_3_WAY",
+        "param": "1.0"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half Handicap Fleetwood Town U21 +1.0 / Sheffield United U21 -1.0 (3-way)",
+      "slug": "first-half-handicap-fleetwood-town-u21-plus-1.0-three-way",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 1062,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669746",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HANDICAP_3_WAY",
+        "param": "2.0"
+      },
+      "modified": "2026-12-14T13:01:09.310Z",
+      "name": "First half Handicap Fleetwood Town U21 +2.0 / Sheffield United U21 -2.0 (3-way)",
+      "slug": "first-half-handicap-fleetwood-town-u21-plus-2.0-three-way",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1100,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669642",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_WINNER_AND_BTTS"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half winner and both teams to score",
+      "slug": "first-half-winner-and-btts",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1151,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669664",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_WINNER_AND_OVER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half winner and over/under 1.5",
+      "slug": "first-half-winner-and-over-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1175,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669647",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_ODD_EVEN"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half odd or even score",
+      "slug": "first-half-odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "goals",
+        "bet_builder"
+      ],
+      "category": "goals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1200,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669651",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_EXACT_GOALS"
+      },
+      "modified": "2026-12-15T01:02:19.175Z",
+      "name": "First half exact goals",
+      "slug": "first-half-exact-goals",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1300,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669637",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_WINNER_3_WAY"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half result",
+      "slug": "second-half-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1350,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669676",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half over/under 0.5",
+      "slug": "second-half-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1351,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669677",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half over/under 1.5",
+      "slug": "second-half-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1352,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669678",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half over/under 2.5",
+      "slug": "second-half-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1400,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669648",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_ODD_EVEN"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half odd or even score",
+      "slug": "second-half-odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "goals",
+        "bet_builder"
+      ],
+      "category": "goals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1425,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669652",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_EXACT_GOALS"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half exact goals",
+      "slug": "second-half-exact-goals",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1450,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669679",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HOME_TEAM_OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Fleetwood Town U21 over/under 0.5 goals",
+      "slug": "fleetwood-town-u21-over-under-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1451,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669680",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HOME_TEAM_OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Fleetwood Town U21 over/under 1.5 goals",
+      "slug": "fleetwood-town-u21-over-under-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1452,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669681",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HOME_TEAM_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Fleetwood Town U21 over/under 2.5 goals",
+      "slug": "fleetwood-town-u21-over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1453,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669682",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HOME_TEAM_OVER_UNDER",
+        "param": "3.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Fleetwood Town U21 over/under 3.5 goals",
+      "slug": "fleetwood-town-u21-over-under-3.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1475,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669689",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "AWAY_TEAM_OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Sheffield United U21 over/under 0.5 goals",
+      "slug": "sheffield-united-u21-over-under-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1476,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669690",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "AWAY_TEAM_OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Sheffield United U21 over/under 1.5 goals",
+      "slug": "sheffield-united-u21-over-under-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1477,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669691",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "AWAY_TEAM_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Sheffield United U21 over/under 2.5 goals",
+      "slug": "sheffield-united-u21-over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1478,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669692",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "AWAY_TEAM_OVER_UNDER",
+        "param": "3.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Sheffield United U21 over/under 3.5 goals",
+      "slug": "sheffield-united-u21-over-under-3.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 1525,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669758",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WIN_BOTH_HALVES",
+        "param": "HOME"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Fleetwood Town U21 to win both halves",
+      "slug": "fleetwood-town-u21-win-both-halves",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.954Z",
+      "description": "",
+      "display_order": 1526,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669768",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WIN_BOTH_HALVES",
+        "param": "AWAY"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Sheffield United U21 to win both halves",
+      "slug": "sheffield-united-u21-win-both-halves",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 1535,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669762",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "TEAM_WIN_EITHER_HALF",
+        "param": "HOME"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Fleetwood Town U21 win either half",
+      "slug": "fleetwood-town-u21-win-either-half",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.954Z",
+      "description": "",
+      "display_order": 1536,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669772",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "TEAM_WIN_EITHER_HALF",
+        "param": "AWAY"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Sheffield United U21 win either half",
+      "slug": "sheffield-united-u21-win-either-half",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 1550,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669756",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SCORE_BOTH_HALVES",
+        "param": "HOME"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Fleetwood Town U21 to score in both halves",
+      "slug": "fleetwood-town-u21-score-both-halves",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.954Z",
+      "description": "",
+      "display_order": 1551,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669766",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SCORE_BOTH_HALVES",
+        "param": "AWAY"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Sheffield United U21 to score in both halves",
+      "slug": "sheffield-united-u21-score-both-halves",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 1575,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669759",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WIN_TO_NIL",
+        "param": "HOME"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Fleetwood Town U21 to win to nil",
+      "slug": "fleetwood-town-u21-to-win-to-nil",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.954Z",
+      "description": "",
+      "display_order": 1576,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669769",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WIN_TO_NIL",
+        "param": "AWAY"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Sheffield United U21 to win to nil",
+      "slug": "sheffield-united-u21-to-win-to-nil",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1600,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669644",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "BTTS_FIRST_HALF"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Both teams to score in First Half",
+      "slug": "btts-first-half",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1610,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669645",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "BTTS_SECOND_HALF"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Both teams to score in Second Half",
+      "slug": "btts-second-half",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.666Z",
+      "description": "",
+      "display_order": 1620,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669640",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "BTTS_BOTH_HALVES"
+      },
+      "modified": "2026-12-15T01:02:19.175Z",
+      "name": "Both teams to score in first half / second half",
+      "slug": "btts-both-halves",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 1640,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669763",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "TEAM_HIGHEST_SCORING_HALF",
+        "param": "HOME"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Fleetwood Town U21 highest scoring half",
+      "slug": "fleetwood-town-u21-highest-scoring-half",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.954Z",
+      "description": "",
+      "display_order": 1641,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669773",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "TEAM_HIGHEST_SCORING_HALF",
+        "param": "AWAY"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Sheffield United U21 highest scoring half",
+      "slug": "sheffield-united-u21-highest-scoring-half",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.953Z",
+      "description": "",
+      "display_order": 1660,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669760",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "TEAM_ODD_EVEN",
+        "param": "HOME"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Fleetwood Town U21 odd or even score",
+      "slug": "fleetwood-town-u21-odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.954Z",
+      "description": "",
+      "display_order": 1661,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669770",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "TEAM_ODD_EVEN",
+        "param": "AWAY"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Sheffield United U21 odd or even score",
+      "slug": "sheffield-united-u21-odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1670,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669683",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HOME_TEAM_OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half Fleetwood Town U21 over/under 0.5 goals",
+      "slug": "first-half-fleetwood-town-u21-over-under-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1671,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669684",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HOME_TEAM_OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half Fleetwood Town U21 over/under 1.5 goals",
+      "slug": "first-half-fleetwood-town-u21-over-under-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1672,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669685",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HOME_TEAM_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half Fleetwood Town U21 over/under 2.5 goals",
+      "slug": "first-half-fleetwood-town-u21-over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1680,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669686",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_HOME_TEAM_OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half Fleetwood Town U21 over/under 0.5 goals",
+      "slug": "second-half-fleetwood-town-u21-over-under-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1681,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669687",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_HOME_TEAM_OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half Fleetwood Town U21 over/under 1.5 goals",
+      "slug": "second-half-fleetwood-town-u21-over-under-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1682,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669688",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_HOME_TEAM_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half Fleetwood Town U21 over/under 2.5 goals",
+      "slug": "second-half-fleetwood-town-u21-over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1690,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669693",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_AWAY_TEAM_OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half Sheffield United U21 over/under 0.5 goals",
+      "slug": "first-half-sheffield-united-u21-over-under-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1691,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669694",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_AWAY_TEAM_OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half Sheffield United U21 over/under 1.5 goals",
+      "slug": "first-half-sheffield-united-u21-over-under-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1692,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669695",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_AWAY_TEAM_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "First half Sheffield United U21 over/under 2.5 goals",
+      "slug": "first-half-sheffield-united-u21-over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1700,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669696",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_AWAY_TEAM_OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half Sheffield United U21 over/under 0.5 goals",
+      "slug": "second-half-sheffield-united-u21-over-under-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1701,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669697",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_AWAY_TEAM_OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half Sheffield United U21 over/under 1.5 goals",
+      "slug": "second-half-sheffield-united-u21-over-under-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "bet_builder"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:00:02.667Z",
+      "description": "",
+      "display_order": 1702,
+      "display_type": "default",
+      "event_id": "45501996",
+      "hidden": false,
+      "id": "185669698",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_AWAY_TEAM_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T13:00:16.641Z",
+      "name": "Second half Sheffield United U21 over/under 2.5 goals",
+      "slug": "second-half-sheffield-united-u21-over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.234Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678496",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_3_WAY"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Full-time result",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.234Z",
+      "description": "",
+      "display_order": 5,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678497",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "CORRECT_SCORE"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Correct score",
+      "slug": "correct-score",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "teams",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "teams",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.234Z",
+      "description": "",
+      "display_order": 6,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678498",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "BTTS"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Both teams to score",
+      "slug": "both-teams-score",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.235Z",
+      "description": "",
+      "display_order": 10,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678531",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Over/under 0.5",
+      "slug": "over-under-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.235Z",
+      "description": "",
+      "display_order": 11,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678532",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Over/under 1.5",
+      "slug": "over-under-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.235Z",
+      "description": "",
+      "display_order": 12,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678533",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Over/under 2.5",
+      "slug": "over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.235Z",
+      "description": "",
+      "display_order": 13,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678534",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "3.5"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Over/under 3.5",
+      "slug": "over-under-3.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.235Z",
+      "description": "",
+      "display_order": 14,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678535",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "4.5"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Over/under 4.5",
+      "slug": "over-under-4.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.235Z",
+      "description": "",
+      "display_order": 15,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678536",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "5.5"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Over/under 5.5",
+      "slug": "over-under-5.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.235Z",
+      "description": "",
+      "display_order": 16,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678537",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "6.5"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Over/under 6.5",
+      "slug": "over-under-6.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.235Z",
+      "description": "",
+      "display_order": 69,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678506",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_AND_BTTS"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Winner and both teams to score",
+      "slug": "winner-and-btts",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.235Z",
+      "description": "",
+      "display_order": 72,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678523",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_AND_OVER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Winner and over/under 2.5",
+      "slug": "winner-and-over-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "goals",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "goals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.235Z",
+      "description": "",
+      "display_order": 77,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678526",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "BTTS_AND_OVER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Both teams to score and over/under 2.5",
+      "slug": "btts-and-over-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.234Z",
+      "description": "",
+      "display_order": 100,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678501",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "DOUBLE_CHANCE"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Double chance",
+      "slug": "double-chance",
+      "state": "open",
+      "winner_count": 2
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T13:59:57.234Z",
+      "description": "",
+      "display_order": 175,
+      "display_type": "default",
+      "event_id": "45502116",
+      "hidden": false,
+      "id": "185678500",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_DNB"
+      },
+      "modified": "2026-12-14T14:00:00.233Z",
+      "name": "Draw No Bet",
+      "slug": "draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    }
+  ]
+}
