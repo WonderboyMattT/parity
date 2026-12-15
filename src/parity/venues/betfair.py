@@ -61,7 +61,7 @@ def _best(ladder: list[dict[str, Any]]) -> tuple[Decimal | None, Decimal | None]
 
 class BetfairAdapter(VenueAdapter):
     name = "betfair"
-    commission = Decimal("0.05")
+    commission = Decimal("0.06")  # Matt's Market Base Rate (Rules tab), Dec 2026
 
     def __init__(self, client: BetfairClient, lookahead: timedelta = timedelta(days=3)) -> None:
         self._client = client
