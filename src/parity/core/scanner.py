@@ -45,8 +45,22 @@ def _quotes_by_key(quotes: list[Quote]) -> dict[tuple[str, str, str], Quote]:
     return {(q.venue, q.venue_market_id, q.selection): q for q in quotes}
 
 
+@dataclass(frozen=True)
+class Limits:
+    min_size: Decimal | None = None
+    min_odds: Decimal | None = None
+    max_odds: Decimal | None = None
+
+    def ok(self, leg: Leg) -> bool:
+        if self.min_size is not None and (leg.size is None or leg.size < self.min_size):
+            return False
+        if self.min_odds is not None and leg.odds < self.min_odds:
+            return False
+        return self.max_odds is None or leg.odds <= self.max_odds
+
+
 def _evaluate(
-    a: VenueMarket, b: VenueMarket, book: dict[tuple[str, str, str], Quote]
+    a: VenueMarket, b: VenueMarket, book: dict[tuple[str, str, str], Quote], limits: Limits
 ) -> list[Opportunity]:
     out: list[Opportunity] = []
 
@@ -87,10 +101,20 @@ def _evaluate(
     return out
 
 
-def scan(markets: list[VenueMarket], quotes: list[Quote]) -> list[Opportunity]:
-    """Every cross-venue combination, best first. profit_pct > 0 means an arb."""
+def scan(
+    markets: list[VenueMarket],
+    quotes: list[Quote],
+    min_size: Decimal | None = None,
+    min_odds: Decimal | None = None,
+    max_odds: Decimal | None = None,
+) -> list[Opportunity]:
+    """Every cross-venue combination, best first. profit_pct > 0 means an arb.
+
+    Legs below min_size (GBP available) or outside [min_odds, max_odds] are dropped.
+    """
+    limits = Limits(min_size, min_odds, max_odds)
     book = _quotes_by_key(quotes)
     found: list[Opportunity] = []
     for a, b in pair_markets(markets):
-        found.extend(_evaluate(a, b, book))
+        found.extend(o for o in _evaluate(a, b, book, limits) if all(map(limits.ok, o.legs)))
     return sorted(found, key=lambda o: o.profit_pct, reverse=True)

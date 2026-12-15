@@ -16,3 +16,28 @@ def test_same_event_within_tolerance():
         sport="football", home="Arsenal", away="Chelsea FC", starts_at=t + timedelta(minutes=5)
     )
     assert same_event(a, b)
+
+
+def _ev(home: str, away: str, minutes: int = 0) -> Event:
+    t = datetime(2026, 12, 20, 19, 45, tzinfo=UTC) + timedelta(minutes=minutes)
+    return Event(sport="football", home=home, away=away, starts_at=t)
+
+
+def test_utd_and_united_match() -> None:
+    assert same_event(_ev("Doncaster", "Oxford Utd"), _ev("Doncaster Rovers", "Oxford United FC"))
+
+
+def test_short_name_matches_longer_name_same_kickoff() -> None:
+    assert same_event(_ev("Man City", "Bradford"), _ev("Manchester City", "Bradford City"))
+
+
+def test_youth_and_women_teams_never_match_seniors() -> None:
+    assert not same_event(
+        _ev("Fleetwood", "Sheffield Utd"), _ev("Fleetwood U21", "Sheffield United U21")
+    )
+    assert not same_event(_ev("Arsenal", "Chelsea"), _ev("Arsenal Women", "Chelsea Women"))
+
+
+def test_different_teams_do_not_match() -> None:
+    assert not same_event(_ev("Bologna", "Palermo"), _ev("Bologna", "Parma"))
+    assert not same_event(_ev("Manchester City", "Bradford"), _ev("Manchester United", "Bradford"))

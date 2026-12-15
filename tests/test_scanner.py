@@ -112,3 +112,18 @@ def test_scan_skips_missing_prices() -> None:
     a = market("betfair", "b1", "Arsenal", "Chelsea", "2.5")
     b = market("smarkets", "s1", "Arsenal", "Chelsea", "2.5")
     assert scan([a, b], [quote("betfair", "b1", "over", None, None)]) == []
+
+
+def test_scan_filters_thin_and_extreme_prices() -> None:
+    a = market("betfair", "b1", "Arsenal", "Chelsea", "2.5")
+    b = market("smarkets", "s1", "Arsenal", "Chelsea", "2.5")
+    quotes = [
+        quote("betfair", "b1", "over", "50", None),  # odds too long
+        quote("betfair", "b1", "under", "1.9", None),
+        quote("smarkets", "s1", "over", None, "45"),
+        quote("smarkets", "s1", "under", "2.0", None),
+    ]
+    found = scan([a, b], quotes, min_size=D("20"), min_odds=D("1.2"), max_odds=D("10"))
+    assert all(leg.odds <= 10 for o in found for leg in o.legs)
+    thin = [q.model_copy(update={"back_size": D("5")}) for q in quotes]
+    assert scan([a, b], thin, min_size=D("20")) == []

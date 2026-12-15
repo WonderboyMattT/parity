@@ -5,13 +5,47 @@ Needs BETFAIR_* in .env. Read-only: prints opportunities, never places bets.
 """
 
 import asyncio
+from decimal import Decimal
 
 from parity.config import Settings
+from parity.core.matching import KICKOFF_TOLERANCE, same_team
+from parity.core.models import Event, VenueMarket
 from parity.core.scanner import Opportunity, pair_markets, scan
 from parity.venues.betfair import BetfairAdapter
 from parity.venues.smarkets import SmarketsAdapter
 
 SHOW_NEAR_MISSES = 10
+SHOW_NAME_MISMATCHES = 15
+MIN_SIZE = Decimal("20")  # GBP available on every leg
+MIN_ODDS = Decimal("1.2")
+MAX_ODDS = Decimal("10")
+
+
+def name_mismatches(
+    markets: list[VenueMarket], pairs: list[tuple[VenueMarket, VenueMarket]]
+) -> None:
+    """Unpaired games at the same kick-off that share one team: likely naming differences."""
+    paired = {(m.venue, m.event.home, m.event.away) for p in pairs for m in p}
+    by_venue: dict[str, list[Event]] = {}
+    for m in markets:
+        if (m.venue, m.event.home, m.event.away) not in paired:
+            by_venue.setdefault(m.venue, []).append(m.event)
+    venues = list(by_venue)
+    if len(venues) < 2:
+        return
+    b_events = {(e.home, e.away, e.starts_at): e for e in by_venue[venues[1]]}.values()
+    hits = []
+    for a in {(e.home, e.away, e.starts_at): e for e in by_venue[venues[0]]}.values():
+        for b in b_events:
+            if abs(a.starts_at - b.starts_at) <= KICKOFF_TOLERANCE and (
+                same_team(a.home, b.home) or same_team(a.away, b.away)
+            ):
+                hits.append(
+                    f"  {venues[0]}: {a.home} v {a.away}  |  {venues[1]}: {b.home} v {b.away}"
+                )
+    print(f"\nlikely name mismatches (add to ALIASES in core/matching.py): {len(hits)}")
+    for line in hits[:SHOW_NAME_MISMATCHES]:
+        print(line)
 
 
 def describe(o: Opportunity) -> str:
@@ -42,9 +76,11 @@ async def main() -> None:
         paired_ids = {m.venue_market_id for p in pairs for m in p if m.venue == venue.name}
         quotes.extend(await venue.get_quotes([i for i in ids if i in paired_ids]))
 
-    results = scan(markets, quotes)
+    name_mismatches(markets, pairs)
+
+    results = scan(markets, quotes, min_size=MIN_SIZE, min_odds=MIN_ODDS, max_odds=MAX_ODDS)
     arbs = [o for o in results if o.profit_pct > 0]
-    print(f"\n{len(arbs)} arbs after commission")
+    print(f"\n{len(arbs)} arbs after commission (legs >= £{MIN_SIZE}, odds {MIN_ODDS}-{MAX_ODDS})")
     for o in arbs:
         print(describe(o))
     print(f"\nclosest {SHOW_NEAR_MISSES} non-arbs")

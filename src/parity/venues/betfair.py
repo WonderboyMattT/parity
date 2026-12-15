@@ -20,6 +20,8 @@ OVER_UNDER_CODES = [f"OVER_UNDER_{n}5" for n in range(0, 9)]  # 0.5 .. 8.5
 BOOK_BATCH_SIZE = 40
 # Zero-weight projections only, so up to 1000 markets per catalogue request.
 CATALOGUE_MAX_RESULTS = 1000
+WINDOW = timedelta(hours=6)
+MIN_WINDOW = timedelta(minutes=10)
 
 
 class _Betting(Protocol):
@@ -80,27 +82,41 @@ class BetfairAdapter(VenueAdapter):
 
     async def list_markets(self) -> list[VenueMarket]:
         now = datetime.now(UTC)
+        raw: dict[str, dict[str, Any]] = {}
+        start = now
+        while start < now + self._lookahead:
+            end = min(start + WINDOW, now + self._lookahead)
+            for item in await self._catalogue(start, end):
+                raw[item["marketId"]] = item
+            start = end
+        markets = []
+        for item in raw.values():
+            market = self._to_market(item)
+            if market is not None:
+                markets.append(market)
+        return sorted(markets, key=lambda m: (m.event.starts_at, m.venue_market_id))
+
+    async def _catalogue(self, start: datetime, end: datetime) -> list[dict[str, Any]]:
+        """One catalogue call; if it hits the result cap, split the time window in two."""
         market_filter = {
             "eventTypeIds": [SOCCER_EVENT_TYPE_ID],
             "marketTypeCodes": OVER_UNDER_CODES,
             "marketStartTime": {
-                "from": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                "to": (now + self._lookahead).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "from": start.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "to": end.strftime("%Y-%m-%dT%H:%M:%SZ"),
             },
         }
-        raw = await asyncio.to_thread(
+        items: list[dict[str, Any]] = await asyncio.to_thread(
             self._client.betting.list_market_catalogue,
             filter=market_filter,
             market_projection=["COMPETITION", "EVENT", "MARKET_START_TIME", "RUNNER_DESCRIPTION"],
             sort="FIRST_TO_START",
             max_results=CATALOGUE_MAX_RESULTS,
         )
-        markets = []
-        for item in raw:
-            market = self._to_market(item)
-            if market is not None:
-                markets.append(market)
-        return markets
+        if len(items) < CATALOGUE_MAX_RESULTS or end - start <= MIN_WINDOW:
+            return items
+        mid = start + (end - start) / 2
+        return await self._catalogue(start, mid) + await self._catalogue(mid, end)
 
     def _to_market(self, item: dict[str, Any]) -> VenueMarket | None:
         try:

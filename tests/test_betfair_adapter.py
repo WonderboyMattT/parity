@@ -104,3 +104,18 @@ async def test_get_quotes_empty_input(adapter: BetfairAdapter, client: FakeClien
 def test_adapter_has_no_order_methods() -> None:
     for name in ("place_orders", "place_order", "cancel_orders", "replace_orders"):
         assert not hasattr(BetfairAdapter, name)
+
+
+async def test_list_markets_splits_window_when_capped(
+    client: FakeClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import parity.venues.betfair as bf
+
+    monkeypatch.setattr(bf, "CATALOGUE_MAX_RESULTS", 3)  # fixture returns 3 = "capped"
+    markets = await BetfairAdapter(client).list_markets()
+    assert len(client.betting.catalogue_calls) > 1
+    assert sorted(m.venue_market_id for m in markets) == [
+        "1.230000101",
+        "1.230000102",
+        "1.230000201",
+    ]

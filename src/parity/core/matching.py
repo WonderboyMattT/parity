@@ -7,6 +7,7 @@ backed by the `events` / `venue_markets` tables as mismatches are found.
 import re
 import unicodedata
 from datetime import timedelta
+from difflib import SequenceMatcher
 
 from parity.core.models import Event
 
@@ -38,14 +39,33 @@ def normalise_team(name: str) -> str:
     s = s.replace("&", "and")
     s = _SUFFIXES.sub("", s)
     s = re.sub(r"[^a-z0-9 ]", "", s)
+    s = re.sub(r"\butd\b", "united", s)
     s = re.sub(r"\s+", " ", s).strip()
     return ALIASES.get(s, s)
+
+
+# Tokens that mark a different team (youth, women, reserves): must agree exactly.
+_SQUAD_TOKENS = {"u17", "u18", "u19", "u20", "u21", "u23", "women", "w", "ii", "b", "reserves"}
+FUZZY_RATIO = 0.9
+
+
+def same_team(a: str, b: str) -> bool:
+    na, nb = normalise_team(a), normalise_team(b)
+    if na == nb:
+        return True
+    ta, tb = set(na.split()), set(nb.split())
+    if ta & _SQUAD_TOKENS != tb & _SQUAD_TOKENS:
+        return False
+    # "bradford" vs "bradford city": one name contained in the other, same first word
+    if (ta <= tb or tb <= ta) and na.split()[0] == nb.split()[0]:
+        return True
+    return SequenceMatcher(None, na, nb).ratio() >= FUZZY_RATIO
 
 
 def same_event(a: Event, b: Event) -> bool:
     return (
         a.sport == b.sport
-        and normalise_team(a.home) == normalise_team(b.home)
-        and normalise_team(a.away) == normalise_team(b.away)
         and abs(a.starts_at - b.starts_at) <= KICKOFF_TOLERANCE
+        and same_team(a.home, b.home)
+        and same_team(a.away, b.away)
     )
