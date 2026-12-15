@@ -1,0 +1,307 @@
+{
+  "offset": 0,
+  "per-page": 100,
+  "sports": [
+    {
+      "id": 1,
+      "name": "American Football",
+      "type": "SPORT",
+      "url-name": "american-football"
+    },
+    {
+      "id": 555636871580009,
+      "name": "Athletics",
+      "type": "SPORT",
+      "url-name": "athletics"
+    },
+    {
+      "id": 112,
+      "name": "Australian Rules",
+      "type": "SPORT",
+      "url-name": "australian-rules"
+    },
+    {
+      "id": 13,
+      "name": "Auto Racing",
+      "type": "SPORT",
+      "url-name": "auto-racing"
+    },
+    {
+      "id": 3,
+      "name": "Baseball",
+      "type": "SPORT",
+      "url-name": "baseball"
+    },
+    {
+      "id": 4,
+      "name": "Basketball",
+      "type": "SPORT",
+      "url-name": "basketball"
+    },
+    {
+      "id": 14,
+      "name": "Boxing",
+      "type": "SPORT",
+      "url-name": "boxing"
+    },
+    {
+      "id": 1387652895550017,
+      "name": "Chess",
+      "type": "SPORT",
+      "url-name": "chess"
+    },
+    {
+      "id": 110,
+      "name": "Cricket",
+      "type": "SPORT",
+      "url-name": "cricket"
+    },
+    {
+      "id": 11,
+      "name": "Current Events",
+      "type": "SPORT",
+      "url-name": "current-events"
+    },
+    {
+      "id": 115,
+      "name": "Cycling",
+      "type": "SPORT",
+      "url-name": "cycling"
+    },
+    {
+      "id": 116,
+      "name": "Darts",
+      "type": "SPORT",
+      "url-name": "darts"
+    },
+    {
+      "id": 2365767644720008,
+      "name": "E Specials",
+      "type": "SPORT",
+      "url-name": "e-specials"
+    },
+    {
+      "id": 1532612887820003,
+      "name": "Enhanced Specials",
+      "type": "SPORT",
+      "url-name": "enhanced-specials"
+    },
+    {
+      "id": 34541091224800047,
+      "name": "Enhanced Specials",
+      "type": "SPORT",
+      "url-name": "betmatch-specials"
+    },
+    {
+      "id": 32917219908400047,
+      "name": "Especial Mejorado",
+      "type": "SPORT",
+      "url-name": "especial-mejorado"
+    },
+    {
+      "id": 2061617389960016,
+      "name": "Eurovision 2022",
+      "type": "SPORT",
+      "url-name": "eurovision-2022"
+    },
+    {
+      "id": 2371634230370008,
+      "name": "Eurovision 2023",
+      "type": "SPORT",
+      "url-name": "eurovision-2023"
+    },
+    {
+      "id": 29471135545400054,
+      "name": "Formula 1",
+      "type": "SPORT",
+      "url-name": "formula-1"
+    },
+    {
+      "id": 117,
+      "name": "Gaelic Football",
+      "type": "SPORT",
+      "url-name": "gaelic-football"
+    },
+    {
+      "id": 8,
+      "name": "Golf",
+      "type": "SPORT",
+      "url-name": "golf"
+    },
+    {
+      "id": 241798357140019,
+      "name": "Greyhound Racing",
+      "type": "SPORT",
+      "url-name": "greyhound-racing"
+    },
+    {
+      "id": 1326054153540017,
+      "name": "Handball",
+      "type": "SPORT",
+      "url-name": "handball"
+    },
+    {
+      "id": 24735152712200,
+      "name": "Horse Racing",
+      "type": "SPORT",
+      "url-name": "horse-racing"
+    },
+    {
+      "id": 222109340250019,
+      "name": "Horse Racing (Ante Post)",
+      "type": "SPORT",
+      "url-name": "horse-racing-antepost"
+    },
+    {
+      "id": 231138347942400,
+      "name": "Horse Racing Beta",
+      "type": "SPORT",
+      "url-name": "old-horse-racing-beta"
+    },
+    {
+      "id": 118,
+      "name": "Hurling",
+      "type": "SPORT",
+      "url-name": "hurling"
+    },
+    {
+      "id": 6,
+      "name": "Ice Hockey",
+      "type": "SPORT",
+      "url-name": "ice-hockey"
+    },
+    {
+      "id": 126,
+      "name": "MMA",
+      "type": "SPORT",
+      "url-name": "mma"
+    },
+    {
+      "id": 29469772436600060,
+      "name": "Motorsport",
+      "type": "SPORT",
+      "url-name": "motorsport"
+    },
+    {
+      "id": 974500494700042,
+      "name": "Multiples",
+      "type": "SPORT",
+      "url-name": "multiples"
+    },
+    {
+      "id": 5,
+      "name": "NCAA Basketball",
+      "type": "SPORT",
+      "url-name": "ncaa-basketball"
+    },
+    {
+      "id": 2,
+      "name": "NCAA Football",
+      "type": "SPORT",
+      "url-name": "ncaa-football"
+    },
+    {
+      "id": 1931049418390001,
+      "name": "Ofertas especiales de Edgehunter",
+      "type": "SPORT",
+      "url-name": "podcast-specials"
+    },
+    {
+      "id": 1389296437280017,
+      "name": "Olympics",
+      "type": "SPORT",
+      "url-name": "olympics"
+    },
+    {
+      "id": 1647799938050011,
+      "name": "Player Props",
+      "type": "SPORT",
+      "url-name": "player-props"
+    },
+    {
+      "id": 1390943636090017,
+      "name": "Poker",
+      "type": "SPORT",
+      "url-name": "poker"
+    },
+    {
+      "id": 385227477790005,
+      "name": "Politics",
+      "type": "SPORT",
+      "url-name": "politics"
+    },
+    {
+      "id": 979564283980041,
+      "name": "Pool",
+      "type": "SPORT",
+      "url-name": "pool"
+    },
+    {
+      "id": 114,
+      "name": "Rugby League",
+      "type": "SPORT",
+      "url-name": "rugby-league"
+    },
+    {
+      "id": 18,
+      "name": "Rugby Union",
+      "type": "SPORT",
+      "url-name": "rugby-union"
+    },
+    {
+      "id": 120,
+      "name": "Snooker",
+      "type": "SPORT",
+      "url-name": "snooker"
+    },
+    {
+      "id": 15,
+      "name": "Soccer",
+      "type": "SPORT",
+      "url-name": "soccer"
+    },
+    {
+      "id": 670369566180014,
+      "name": "TV Specials",
+      "type": "SPORT",
+      "url-name": "tv-specials"
+    },
+    {
+      "id": 1389388027310017,
+      "name": "Table Tennis",
+      "type": "SPORT",
+      "url-name": "table-tennis"
+    },
+    {
+      "id": 9,
+      "name": "Tennis",
+      "type": "SPORT",
+      "url-name": "tennis"
+    },
+    {
+      "id": 502491395980009,
+      "name": "Test Sport",
+      "type": "SPORT",
+      "url-name": "test-sport"
+    },
+    {
+      "id": 1939998342510016,
+      "name": "Volleyball",
+      "type": "SPORT",
+      "url-name": "volleyball"
+    },
+    {
+      "id": 35128304710700100,
+      "name": "Weather",
+      "type": "SPORT",
+      "url-name": "weather"
+    },
+    {
+      "id": 123,
+      "name": "eSports",
+      "type": "SPORT",
+      "url-name": "esports"
+    }
+  ],
+  "total": 50
+}
