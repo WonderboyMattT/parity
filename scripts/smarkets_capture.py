@@ -33,18 +33,24 @@ def main() -> None:
             limit=N_EVENTS,
         )
         event_ids = ",".join(e["id"] for e in events["events"])  # type: ignore[index]
+        save("events", events)
         markets = get(c, f"events/{event_ids}/markets/")
-        market_ids = ",".join(m["id"] for m in markets["markets"])  # type: ignore[index]
-        contracts = get(c, f"markets/{market_ids}/contracts/")
-        quotes = get(c, f"markets/{market_ids}/quotes/")
-    for name, data in [
-        ("events", events),
-        ("markets", markets),
-        ("contracts", contracts),
-        ("quotes", quotes),
-    ]:
-        (OUT / f"{name}.json").write_text(json.dumps(data, indent=2, sort_keys=True))
-        print(f"saved {name}.json")
+        save("markets", markets)
+        market_ids = ",".join(pick_markets(markets["markets"]))  # type: ignore[index]
+        save("contracts", get(c, f"markets/{market_ids}/contracts/"))
+        save("quotes", get(c, f"markets/{market_ids}/quotes/"))
+
+
+def pick_markets(markets: list[dict[str, object]]) -> list[str]:
+    """Keep the full-time result (1X2) markets; fall back to the first few."""
+    wanted = [m for m in markets if "WINNER_3_WAY" in json.dumps(m).upper()]
+    chosen = wanted or markets[:N_EVENTS]
+    return [str(m["id"]) for m in chosen[:10]]
+
+
+def save(name: str, data: object) -> None:
+    (OUT / f"{name}.json").write_text(json.dumps(data, indent=2, sort_keys=True))
+    print(f"saved {name}.json")
 
 
 if __name__ == "__main__":
