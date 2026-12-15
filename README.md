@@ -26,4 +26,5 @@ Working with Claude Code on this repo: see [docs/USAGE.md](docs/USAGE.md).
 uv run python scripts/scan.py      # one scan, detailed output
 uv run python scripts/watch.py     # every 2 min, logs to data/parity.db (Ctrl+C to stop)
 uv run python scripts/report.py    # summary of what watch.py has logged
+uv run python scripts/test_alert.py # send a sample phone alert (needs ALERT_WEBHOOK_URL)
 ```

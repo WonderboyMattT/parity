@@ -7,10 +7,13 @@ Stop with Ctrl+C. Read-only: never places bets.
 
 import asyncio
 import sys
-from datetime import datetime
+from datetime import UTC, datetime
+from decimal import Decimal
 
+import httpx
 from scan import build_scanner, describe
 
+from parity.alerts import Alerter
 from parity.config import Settings
 from parity.store import Store
 
@@ -33,9 +36,14 @@ def short_error(exc: Exception) -> str:
 
 
 async def main(interval: int) -> None:
-    scanner = build_scanner(Settings())
+    settings = Settings()
+    scanner = build_scanner(settings)
     store = Store()
+    alerter = Alerter(settings.alert_webhook_url, Decimal(str(settings.min_profit_pct)))
+    http = httpx.AsyncClient(timeout=10)
     print(f"watching every {interval}s; logging to data/parity.db (Ctrl+C to stop)")
+    if alerter.url:
+        print(f"phone alerts on for arbs >= {alerter.min_profit_pct}%")
     while True:
         started = datetime.now()
         try:
@@ -57,6 +65,9 @@ async def main(interval: int) -> None:
                 print(f"  AI matched {result.ai.matched} new games")
             for o in result.arbs:
                 print(f"  ARB {describe(o)}")
+            to_alert = alerter.select(result.arbs, datetime.now(UTC))
+            if to_alert and await alerter.send(to_alert, http):
+                print("  warning: could not send phone alert")
         except Exception as exc:  # keep watching through network blips
             print(f"{started:%H:%M:%S}  scan failed: {short_error(exc)}")
         elapsed = (datetime.now() - started).total_seconds()
