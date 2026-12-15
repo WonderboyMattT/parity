@@ -41,6 +41,8 @@ def normalise_team(name: str) -> str:
     s = _SUFFIXES.sub("", s)
     s = re.sub(r"[^a-z0-9 ]", "", s)
     s = re.sub(r"\butd\b", "united", s)
+    s = re.sub(r"\b(w|womens|ladies)\b", "women", s)
+    s = re.sub(r"(?<= )(17|18|19|20|21|23)$", r"u\1", s)  # "Dortmund 21" -> "dortmund u21"
     s = re.sub(r"\s+", " ", s).strip()
     return ALIASES.get(s, s)
 

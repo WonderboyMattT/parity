@@ -41,3 +41,18 @@ def test_youth_and_women_teams_never_match_seniors() -> None:
 def test_different_teams_do_not_match() -> None:
     assert not same_event(_ev("Bologna", "Palermo"), _ev("Bologna", "Parma"))
     assert not same_event(_ev("Manchester City", "Bradford"), _ev("Manchester United", "Bradford"))
+
+
+def test_women_marker_variants_match() -> None:
+    assert same_event(
+        _ev("Inter Milan (W)", "Arsenal (W)"), _ev("Inter Milan Women", "Arsenal (W)")
+    )
+    assert same_event(_ev("Lyon (W)", "BK Hacken (W)"), _ev("Lyon (W)", "BK Häcken Women"))
+    assert not same_event(_ev("Lyon (W)", "Arsenal (W)"), _ev("Lyon", "Arsenal"))
+
+
+def test_bare_age_number_means_youth_team() -> None:
+    assert same_event(
+        _ev("Aston Villa U21", "Borussia Dortmund U21"),
+        _ev("Aston Villa U21", "Borussia Dortmund 21"),
+    )
