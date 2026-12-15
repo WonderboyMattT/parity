@@ -145,7 +145,7 @@ async def test_retries_after_rate_limit(monkeypatch: pytest.MonkeyPatch) -> None
     assert 3.0 in sleeps
 
 
-async def test_gives_up_after_repeated_rate_limits(monkeypatch: pytest.MonkeyPatch) -> None:
+async def test_skips_batch_after_repeated_rate_limits(monkeypatch: pytest.MonkeyPatch) -> None:
     import parity.venues.smarkets as sm
 
     async def fake_sleep(seconds: float) -> None:
@@ -155,5 +155,6 @@ async def test_gives_up_after_repeated_rate_limits(monkeypatch: pytest.MonkeyPat
     http = httpx.AsyncClient(
         base_url=sm.BASE_URL, transport=httpx.MockTransport(lambda r: httpx.Response(429))
     )
-    with pytest.raises(httpx.HTTPStatusError):
-        await SmarketsAdapter(http, pause=0).get_quotes(["185669668"])
+    adapter = SmarketsAdapter(http, pause=0)
+    assert await adapter.get_quotes(["185669668"]) == []
+    assert adapter.skipped_batches == 1

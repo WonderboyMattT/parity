@@ -6,7 +6,7 @@ whether they are the same fixture. Yes answers become learned team pairs in the
 NameBook; no answers are remembered so the same pairing is never asked again.
 """
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from difflib import SequenceMatcher
 from itertools import combinations
 from typing import Any, Protocol
@@ -42,6 +42,7 @@ class ResolveStats:
     matched: int = 0  # confident yes: team names learned
     rejected: int = 0  # confident no: remembered, never asked again
     unsure: int = 0  # low confidence or failed call: asked again next run
+    matched_games: list[str] = field(default_factory=list)
 
 
 class Matcher(Protocol):
@@ -130,6 +131,7 @@ def resolve_unpaired(markets: list[VenueMarket], book: NameBook, matcher: Matche
             book.add_team_pair(a.sport, a.home, b.home)
             book.add_team_pair(a.sport, a.away, b.away)
             stats.matched += 1
+            stats.matched_games.append(f"{a.home} v {a.away} = {b.home} v {b.away}")
         else:
             book.add_rejected(_pair_key(venues[id(a)], a, venues[id(b)], b))
             stats.rejected += 1

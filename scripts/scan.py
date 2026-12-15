@@ -77,6 +77,8 @@ async def main() -> None:
             f"AI name matching: asked {stats.asked}, matched {stats.matched}, "
             f"rejected {stats.rejected}, unsure {stats.unsure} (saved to data/names.json)"
         )
+        for game in stats.matched_games:
+            print(f"  matched: {game}")
         if matcher.failures:
             print(f"  warning: {len(matcher.failures)} AI calls gave no answer: {matcher.failures}")
     except Exception as exc:  # no key / network: carry on with rules only
@@ -84,7 +86,11 @@ async def main() -> None:
 
     pairs = pair_markets(markets, book)
     games = {(a.event.home, a.event.away) for a, _ in pairs}
-    print(f"paired {len(pairs)} markets across {len(games)} games")
+    by_rules = {(a.event.home, a.event.away) for a, _ in pair_markets(markets)}
+    print(
+        f"paired {len(pairs)} markets across {len(games)} games "
+        f"({len(by_rules)} by name rules, {len(games - by_rules)} via learned names)"
+    )
 
     quotes = []
     for venue in venues:
@@ -93,6 +99,11 @@ async def main() -> None:
         quotes.extend(await venue.get_quotes([i for i in ids if i in paired_ids]))
 
     name_mismatches(markets, pairs, book)
+
+    for venue in venues:
+        skipped = getattr(venue, "skipped_batches", 0)
+        if skipped:
+            print(f"warning: {venue.name} rate-limited, skipped {skipped} price batches")
 
     results = scan(
         markets, quotes, min_size=MIN_SIZE, min_odds=MIN_ODDS, max_odds=MAX_ODDS, known=book

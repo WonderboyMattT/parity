@@ -22,8 +22,9 @@ BASE_URL = "https://api.smarkets.com/v3/"
 OVER_UNDER = "OVER_UNDER"
 BATCH_SIZE = 20
 EVENTS_PAGE_LIMIT = 100
-MAX_ATTEMPTS = 5
-PAUSE_BETWEEN_REQUESTS = 0.3  # seconds; Smarkets rate-limits bursts
+MAX_ATTEMPTS = 6
+MAX_BACKOFF = 60.0
+PAUSE_BETWEEN_REQUESTS = 1.0  # seconds; Smarkets rate-limits bursts
 SCALE = Decimal(10000)
 CENT = Decimal("0.01")
 SELECTIONS = {"OVER": "over", "UNDER": "under"}
@@ -70,6 +71,7 @@ class SmarketsAdapter(VenueAdapter):
     ) -> None:
         self._http = http
         self._pause = pause
+        self.skipped_batches = 0
         self._lookahead = lookahead
         # contract id -> (market id, "over" / "under")
         self._contracts: dict[str, tuple[str, str]] = {}
@@ -88,7 +90,9 @@ class SmarketsAdapter(VenueAdapter):
             if response.status_code != 429 or attempt == MAX_ATTEMPTS - 1:
                 break
             retry_after = response.headers.get("Retry-After", "")
-            delay = float(retry_after) if retry_after.isdigit() else 2.0 * 2**attempt
+            delay = (
+                float(retry_after) if retry_after.isdigit() else min(MAX_BACKOFF, 2.0 * 2**attempt)
+            )
             await asyncio.sleep(delay)
         response.raise_for_status()
         if self._pause:
@@ -171,8 +175,15 @@ class SmarketsAdapter(VenueAdapter):
     async def get_quotes(self, venue_market_ids: list[str]) -> list[Quote]:
         wanted = set(venue_market_ids)
         quotes: list[Quote] = []
+        self.skipped_batches = 0
         for chunk in _chunks(venue_market_ids):
-            book = await self._get(f"markets/{','.join(chunk)}/quotes/")
+            try:
+                book = await self._get(f"markets/{','.join(chunk)}/quotes/")
+            except httpx.HTTPStatusError as exc:
+                if exc.response.status_code != 429:
+                    raise
+                self.skipped_batches += 1  # still rate-limited after backoff: skip, carry on
+                continue
             ts = datetime.now(UTC)
             for contract_id, sides in book.items():
                 known = self._contracts.get(contract_id)
