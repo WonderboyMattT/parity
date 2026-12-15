@@ -1,3 +1,5 @@
+from decimal import Decimal
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -18,6 +20,8 @@ class Settings(BaseSettings):
 
     matchbook_username: str = ""
     matchbook_password: str = ""
+    # 0.02 = 2%. Set MATCHBOOK_COMMISSION=0 in .env while Matchbook Zero applies to you.
+    matchbook_commission: Decimal = Decimal("0.02")
 
     betdaq_username: str = ""
     betdaq_password: str = ""

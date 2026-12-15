@@ -130,3 +130,17 @@ async def test_login_failure_raises() -> None:
     )
     with pytest.raises(httpx.HTTPStatusError):
         await MatchbookAdapter(http, "user", "wrong", pause=0).list_markets()
+
+
+def test_commission_comes_from_settings() -> None:
+    from parity.config import Settings
+
+    settings = Settings(
+        _env_file=None,  # type: ignore[call-arg]
+        matchbook_username="u",
+        matchbook_password="p",
+        matchbook_commission=D("0"),
+    )
+    assert MatchbookAdapter.from_settings(settings).commission == D("0")
+    default = Settings(_env_file=None, matchbook_username="u", matchbook_password="p")  # type: ignore[call-arg]
+    assert MatchbookAdapter.from_settings(default).commission == D("0.02")

@@ -5,7 +5,7 @@ Data: GET edge/rest/events. Matchbook bills GET requests (about £100 per millio
 come in one call per batch of events rather than one call per market.
 Never add order placement here without Matt's explicit sign-off (see CLAUDE.md).
 
-Commission below is a placeholder: confirm the rate on Matt's account.
+Commission defaults to 2%; override with MATCHBOOK_COMMISSION in .env (e.g. 0 for Matchbook Zero).
 """
 
 import asyncio
@@ -98,7 +98,9 @@ class MatchbookAdapter(VenueAdapter):
         http = httpx.AsyncClient(
             base_url=BASE_URL, timeout=30, headers={"User-Agent": "parity/0.1"}
         )
-        return cls(http, settings.matchbook_username, settings.matchbook_password)
+        adapter = cls(http, settings.matchbook_username, settings.matchbook_password)
+        adapter.commission = settings.matchbook_commission
+        return adapter
 
     async def _login(self) -> None:
         response = await self._http.post(
