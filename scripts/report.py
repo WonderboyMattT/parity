@@ -8,6 +8,7 @@ import json
 import sqlite3
 import sys
 
+from parity.runner import MAX_PLAUSIBLE_PCT
 from parity.store import DEFAULT_PATH
 
 TOP = 15
@@ -57,7 +58,11 @@ def main() -> None:
         (TOP,),
     ).fetchall()
     for home, away, starts_at, line, kind, best, seen in rows:
-        print(f"{best:+.2f}%  {starts_at[:16]} {home} v {away} O/U {line} {kind} (in {seen} scans)")
+        flag = "  SUSPECT: likely stale price" if best > float(MAX_PLAUSIBLE_PCT) else ""
+        print(
+            f"{best:+.2f}%  {starts_at[:16]} {home} v {away} O/U {line} {kind}"
+            f" (in {seen} scans){flag}"
+        )
 
 
 if __name__ == "__main__":

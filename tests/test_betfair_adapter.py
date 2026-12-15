@@ -166,3 +166,17 @@ async def test_gives_up_after_repeated_api_errors(
     client.betting.list_market_book = always  # type: ignore[method-assign]
     with pytest.raises(APIError):
         await BetfairAdapter(client).get_quotes(["1.230000101"])
+
+
+@pytest.mark.parametrize("change", [{"inplay": True}, {"status": "SUSPENDED"}])
+async def test_get_quotes_skips_in_play_or_suspended_markets(
+    adapter: BetfairAdapter, client: FakeClient, change: dict[str, Any]
+) -> None:
+    await adapter.list_markets()
+    real = client.betting.list_market_book
+
+    def changed(market_ids: list[str], **kwargs: Any) -> Any:
+        return [{**b, **change} for b in real(market_ids, **kwargs)]
+
+    client.betting.list_market_book = changed  # type: ignore[method-assign]
+    assert await adapter.get_quotes(["1.230000101"]) == []

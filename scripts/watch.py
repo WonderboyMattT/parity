@@ -65,6 +65,8 @@ async def main(interval: int) -> None:
                 print(f"  AI matched {result.ai.matched} new games")
             for o in result.arbs:
                 print(f"  ARB {describe(o)}")
+            for o in result.suspect:
+                print(f"  SUSPECT (likely stale price) {describe(o)}")
             to_alert = alerter.select(result.arbs, datetime.now(UTC))
             if to_alert and await alerter.send(to_alert, http):
                 print("  warning: could not send phone alert")

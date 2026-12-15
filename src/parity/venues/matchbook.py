@@ -211,7 +211,7 @@ class MatchbookAdapter(VenueAdapter):
             for event in events:
                 for market in event.get("markets") or []:
                     market_id = str(market.get("id"))
-                    if market_id not in wanted:
+                    if market_id not in wanted or market.get("status") != "open":
                         continue
                     sides = self._sides[market_id]
                     for runner in market.get("runners") or []:

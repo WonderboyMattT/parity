@@ -30,6 +30,11 @@ class ScanSettings:
     refresh_markets_every: timedelta = timedelta(minutes=10)
 
 
+# Exchange arbs are small. Anything above this is almost always a stale, suspended or
+# in-play price on one venue, so it is reported as suspect and never alerted.
+MAX_PLAUSIBLE_PCT = Decimal("5")
+
+
 @dataclass
 class ScanResult:
     ts: datetime
@@ -43,11 +48,17 @@ class ScanResult:
 
     @property
     def arbs(self) -> list[Opportunity]:
-        return [o for o in self.opportunities if o.profit_pct > 0]
+        return [o for o in self.opportunities if 0 < o.profit_pct <= MAX_PLAUSIBLE_PCT]
+
+    @property
+    def suspect(self) -> list[Opportunity]:
+        return [o for o in self.opportunities if o.profit_pct > MAX_PLAUSIBLE_PCT]
 
     @property
     def best(self) -> Opportunity | None:
-        return self.opportunities[0] if self.opportunities else None
+        """Best plausible opportunity (suspect ones are left out)."""
+        plausible = [o for o in self.opportunities if o.profit_pct <= MAX_PLAUSIBLE_PCT]
+        return plausible[0] if plausible else None
 
 
 class Scanner:

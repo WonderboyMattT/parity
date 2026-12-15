@@ -195,6 +195,8 @@ class BetfairAdapter(VenueAdapter):
 
     def _to_quotes(self, book: dict[str, Any], ts: datetime) -> list[Quote]:
         market_id = book["marketId"]
+        if book.get("status") != "OPEN" or book.get("inplay"):
+            return []  # suspended or in-play: prices are stale or about to jump
         sel_map = self._selections.get(market_id, {})
         out = []
         for runner in book.get("runners", []):

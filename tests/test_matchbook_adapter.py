@@ -144,3 +144,25 @@ def test_commission_comes_from_settings() -> None:
     assert MatchbookAdapter.from_settings(settings).commission == D("0")
     default = Settings(_env_file=None, matchbook_username="u", matchbook_password="p")  # type: ignore[call-arg]
     assert MatchbookAdapter.from_settings(default).commission == D("0.02")
+
+
+async def test_get_quotes_skips_suspended_markets() -> None:
+    fake = FakeMatchbook()
+    adapter = make(fake)
+    await adapter.list_markets()
+    original = fake.__call__
+
+    def suspended(request: httpx.Request) -> httpx.Response:
+        response = original(request)
+        if request.url.params.get("include-prices") == "true":
+            body = json.loads(response.content)
+            for event in body["events"]:
+                for market in event["markets"]:
+                    market["status"] = "suspended"
+            return httpx.Response(200, json=body)
+        return response
+
+    adapter._http = httpx.AsyncClient(
+        base_url="https://api.matchbook.com/", transport=httpx.MockTransport(suspended)
+    )
+    assert await adapter.get_quotes([HUDDERSFIELD_25]) == []

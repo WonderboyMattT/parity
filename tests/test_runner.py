@@ -7,7 +7,7 @@ from parity.core.names import NameBook
 from parity.runner import Scanner, ScanSettings
 from parity.store import Store
 
-T = datetime(2026, 12, 20, 15, tzinfo=UTC)
+T = (datetime.now(UTC) + timedelta(days=5)).replace(microsecond=0)
 
 
 def market(venue: str, mid: str) -> VenueMarket:
@@ -56,8 +56,8 @@ def scanner(venues: list[FakeVenue]) -> Scanner:
 
 
 async def test_run_once_finds_arb_and_counts() -> None:
-    a = FakeVenue("betfair", "b1", over="2.2", under="1.7")
-    b = FakeVenue("smarkets", "s1", over="1.8", under="2.1")
+    a = FakeVenue("betfair", "b1", over="2.05", under="1.7")
+    b = FakeVenue("smarkets", "s1", over="1.8", under="2.05")
     result = await scanner([a, b]).run_once()
     assert result.market_counts == {"betfair": 1, "smarkets": 1}
     assert result.paired_games == 1
@@ -90,3 +90,13 @@ async def test_store_records_scan_and_near_misses(tmp_path: Path) -> None:
     assert rows[0]["line"] == "2.5"
     assert float(rows[0]["profit_pct"]) > 0
     assert store.scan_count() == 2
+
+
+async def test_implausible_gaps_are_suspect_not_arbs() -> None:
+    # a 20%+ gap between exchanges is a stale or in-play price, not a real arb
+    a = FakeVenue("betfair", "b1", over="3.5", under="1.7")
+    b = FakeVenue("smarkets", "s1", over="1.5", under="3.0")
+    result = await scanner([a, b]).run_once()
+    assert result.arbs == []
+    assert result.suspect and result.suspect[0].profit_pct > 5
+    assert result.best is None or result.best.profit_pct <= 5
