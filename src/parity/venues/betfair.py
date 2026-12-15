@@ -1,4 +1,4 @@
-"""Betfair Exchange adapter (read-only) using betfairlightweight.
+"""Betfair Exchange adapter (read-only) using betfairlightweight. Over/under goals markets.
 
 Commission is a placeholder: Betfair's UK base rate is market-dependent; confirm for our account.
 Never add order placement here without Matt's explicit sign-off (see CLAUDE.md).
@@ -14,11 +14,12 @@ from parity.core.models import Event, Quote, VenueMarket
 from parity.venues.base import VenueAdapter
 
 SOCCER_EVENT_TYPE_ID = "1"
-MATCH_ODDS = "MATCH_ODDS"
+# Binary over/under goals markets, one Betfair market per line.
+OVER_UNDER_CODES = [f"OVER_UNDER_{n}5" for n in range(0, 9)]  # 0.5 .. 8.5
 # listMarketBook with EX_BEST_OFFERS weighs 5 per market; Betfair caps a request at 200.
 BOOK_BATCH_SIZE = 40
-CATALOGUE_MAX_RESULTS = 200
-DRAW_NAME = "The Draw"
+# Zero-weight projections only, so up to 1000 markets per catalogue request.
+CATALOGUE_MAX_RESULTS = 1000
 
 
 class _Betting(Protocol):
@@ -81,7 +82,7 @@ class BetfairAdapter(VenueAdapter):
         now = datetime.now(UTC)
         market_filter = {
             "eventTypeIds": [SOCCER_EVENT_TYPE_ID],
-            "marketTypeCodes": [MATCH_ODDS],
+            "marketTypeCodes": OVER_UNDER_CODES,
             "marketStartTime": {
                 "from": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "to": (now + self._lookahead).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -106,21 +107,28 @@ class BetfairAdapter(VenueAdapter):
             home, away = _split_event_name(item["event"]["name"])
         except ValueError:
             return None
+        # Line comes from runner names ("Over 2.5 Goals"): marketType needs the
+        # MARKET_DESCRIPTION projection, which is costly in request weight.
         sel_map: dict[int, str] = {}
+        lines: set[Decimal] = set()
         for runner in item.get("runners", []):
-            rname = runner["runnerName"]
-            if rname == DRAW_NAME:
-                sel_map[runner["selectionId"]] = "draw"
-            elif rname == home:
-                sel_map[runner["selectionId"]] = "home"
-            elif rname == away:
-                sel_map[runner["selectionId"]] = "away"
+            parts = runner["runnerName"].split()
+            if len(parts) >= 2 and parts[0].lower() in ("over", "under"):
+                try:
+                    lines.add(Decimal(parts[1]))
+                except ArithmeticError:
+                    continue
+                sel_map[runner["selectionId"]] = parts[0].lower()
+        if set(sel_map.values()) != {"over", "under"} or len(lines) != 1:
+            return None
+        line = lines.pop()
         self._selections[item["marketId"]] = sel_map
         competition = item.get("competition") or {}
         return VenueMarket(
             venue=self.name,
             venue_market_id=item["marketId"],
-            market_type=item.get("description", {}).get("marketType", MATCH_ODDS),
+            market_type="OVER_UNDER",
+            line=line,
             event=Event(
                 sport="football",
                 competition=competition.get("name"),

@@ -45,47 +45,49 @@ def adapter(client: FakeClient) -> BetfairAdapter:
     return BetfairAdapter(client)
 
 
-async def test_list_markets_maps_events(adapter: BetfairAdapter, client: FakeClient) -> None:
+async def test_list_markets_over_under(adapter: BetfairAdapter, client: FakeClient) -> None:
     markets = await adapter.list_markets()
 
-    assert [m.venue_market_id for m in markets] == ["1.230000001", "1.230000002"]
+    assert [m.venue_market_id for m in markets] == ["1.230000101", "1.230000102", "1.230000201"]
     m = markets[0]
     assert m.venue == "betfair"
-    assert m.market_type == "MATCH_ODDS"
+    assert m.market_type == "OVER_UNDER"
+    assert m.line == D("2.5")
+    assert markets[1].line == D("1.5")
     assert m.event.sport == "football"
     assert m.event.competition == "English Premier League"
     assert m.event.home == "Arsenal"
     assert m.event.away == "Chelsea"
     assert m.event.starts_at == datetime(2026, 12, 20, 15, tzinfo=UTC)
-    # asks Betfair only for football match odds
     f = client.betting.catalogue_calls[0]["filter"]
     assert f["eventTypeIds"] == ["1"]
-    assert f["marketTypeCodes"] == ["MATCH_ODDS"]
+    assert "OVER_UNDER_25" in f["marketTypeCodes"]
+    assert all(code.startswith("OVER_UNDER_") for code in f["marketTypeCodes"])
 
 
 async def test_get_quotes_best_prices_as_decimal(adapter: BetfairAdapter) -> None:
     await adapter.list_markets()  # learns selection names
-    quotes = await adapter.get_quotes(["1.230000001"])
+    quotes = await adapter.get_quotes(["1.230000101"])
 
     by_sel = {q.selection: q for q in quotes}
-    assert set(by_sel) == {"home", "away", "draw"}
-    home = by_sel["home"]
-    assert home.venue == "betfair"
-    assert home.venue_market_id == "1.230000001"
-    assert home.back_price == D("2.1")
-    assert home.back_size == D("1500.25")
-    assert home.lay_price == D("2.12")
-    assert home.lay_size == D("900.0")
-    assert isinstance(home.back_price, D)
+    assert set(by_sel) == {"over", "under"}
+    under = by_sel["under"]
+    assert under.venue == "betfair"
+    assert under.venue_market_id == "1.230000101"
+    assert under.back_price == D("2.1")
+    assert under.back_size == D("1500.25")
+    assert under.lay_price == D("2.12")
+    assert under.lay_size == D("900.0")
+    assert isinstance(under.back_price, D)
 
 
 async def test_get_quotes_handles_empty_side(adapter: BetfairAdapter) -> None:
     await adapter.list_markets()
-    quotes = await adapter.get_quotes(["1.230000001"])
-    draw = next(q for q in quotes if q.selection == "draw")
-    assert draw.back_price is None
-    assert draw.back_size is None
-    assert draw.lay_price == D("3.9")
+    quotes = await adapter.get_quotes(["1.230000101"])
+    over = next(q for q in quotes if q.selection == "over")
+    assert over.back_price is None
+    assert over.back_size is None
+    assert over.lay_price == D("1.92")
 
 
 async def test_get_quotes_batches_requests(adapter: BetfairAdapter, client: FakeClient) -> None:

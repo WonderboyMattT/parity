@@ -30,6 +30,7 @@ class Quote(BaseModel):
 class VenueMarket(BaseModel):
     venue: str
     venue_market_id: str
-    market_type: str  # e.g. "MATCH_ODDS"
+    market_type: str  # e.g. "OVER_UNDER"
+    line: Decimal | None = Field(default=None, description="Goals line for OVER_UNDER, e.g. 2.5")
     event: Event
     commission: Decimal = Field(description="Commission on net winnings, e.g. 0.02 for 2%")
