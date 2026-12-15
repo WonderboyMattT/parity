@@ -1,0 +1,20 @@
+[
+  {
+    "marketId": "1.230000001",
+    "isMarketDataDelayed": true,
+    "status": "OPEN",
+    "inplay": false,
+    "lastMatchTime": "2026-12-15T10:59:58.000Z",
+    "runners": [
+      {"selectionId": 1096, "handicap": 0.0, "status": "ACTIVE", "lastPriceTraded": 2.1,
+       "ex": {"availableToBack": [{"price": 2.1, "size": 1500.25}, {"price": 2.08, "size": 300.0}],
+              "availableToLay": [{"price": 2.12, "size": 900.0}], "tradedVolume": []}},
+      {"selectionId": 25422, "handicap": 0.0, "status": "ACTIVE", "lastPriceTraded": 3.6,
+       "ex": {"availableToBack": [{"price": 3.55, "size": 400.0}],
+              "availableToLay": [{"price": 3.65, "size": 250.5}], "tradedVolume": []}},
+      {"selectionId": 58805, "handicap": 0.0, "status": "ACTIVE", "lastPriceTraded": 3.8,
+       "ex": {"availableToBack": [], "availableToLay": [{"price": 3.9, "size": 120.0}],
+              "tradedVolume": []}}
+    ]
+  }
+]
