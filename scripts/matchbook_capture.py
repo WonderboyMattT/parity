@@ -27,7 +27,10 @@ def main() -> None:
     with httpx.Client(timeout=30, headers={"User-Agent": "parity-dev/0.1"}) as c:
         r = c.post(LOGIN, json={"username": s.matchbook_username, "password": s.matchbook_password})
         r.raise_for_status()
-        token = r.json()["session-token"]
+        body = r.json()
+        token = body.get("session-token") or body.get("sessionToken")
+        if not token:
+            raise SystemExit(f"login ok but no token field; keys were: {sorted(body)}")
         c.headers["session-token"] = token
 
         sports = c.get(EDGE + "lookups/sports", params={"per-page": 100})
