@@ -1,20 +1,167 @@
-"""Smarkets adapter. Plan: REST v3 API via httpx.
+"""Smarkets adapter (read-only) over the public REST v3 API with httpx.
 
-Commission below is a placeholder: confirm the venue's current rate for our account.
+Market data endpoints need no login. Smarkets blocks most cloud IPs, so run from a UK machine.
+Never add order placement here without Matt's explicit sign-off (see CLAUDE.md).
+
+Price encoding: probability in basis points (2857 = 28.57% = decimal odds 3.50).
+Quantity: payout in 1/10000 GBP, so backer's stake = quantity / 10000 * price / 10000.
+Bids are resting backers (we lay into them); offers are resting layers (we back into them).
 """
 
-from decimal import Decimal
+from datetime import UTC, datetime, timedelta
+from decimal import ROUND_HALF_UP, Decimal
+from typing import Any
 
-from parity.core.models import Quote, VenueMarket
+import httpx
+
+from parity.core.models import Event, Quote, VenueMarket
 from parity.venues.base import VenueAdapter
+
+BASE_URL = "https://api.smarkets.com/v3/"
+FULL_TIME_RESULT = "WINNER_3_WAY"
+BATCH_SIZE = 20
+EVENTS_PAGE_LIMIT = 100
+SCALE = Decimal(10000)
+CENT = Decimal("0.01")
+SELECTIONS = {"HOME": "home", "AWAY": "away", "DRAW": "draw"}
+
+
+def price_to_odds(price: int) -> Decimal:
+    return (SCALE / Decimal(price)).quantize(CENT, rounding=ROUND_HALF_UP)
+
+
+def _stake(price: int, quantity: int) -> Decimal:
+    return (Decimal(quantity) / SCALE * Decimal(price) / SCALE).quantize(CENT, ROUND_HALF_UP)
+
+
+def _parse_time(value: str) -> datetime:
+    return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(UTC)
+
+
+def _chunks(items: list[str], size: int = BATCH_SIZE) -> list[list[str]]:
+    return [items[i : i + size] for i in range(0, len(items), size)]
 
 
 class SmarketsAdapter(VenueAdapter):
     name = "smarkets"
     commission = Decimal("0.02")
 
+    def __init__(self, http: httpx.AsyncClient, lookahead: timedelta = timedelta(days=3)) -> None:
+        self._http = http
+        self._lookahead = lookahead
+        # contract id -> (market id, "home" / "away" / "draw")
+        self._contracts: dict[str, tuple[str, str]] = {}
+
+    @classmethod
+    def create(cls) -> "SmarketsAdapter":
+        http = httpx.AsyncClient(
+            base_url=BASE_URL, timeout=20, headers={"User-Agent": "parity/0.1"}
+        )
+        return cls(http)
+
+    async def _get(self, path: str, params: dict[str, Any] | None = None) -> Any:
+        response = await self._http.get(path, params=params)
+        response.raise_for_status()
+        return response.json()
+
+    async def _events(self) -> list[dict[str, Any]]:
+        max_start = datetime.now(UTC) + self._lookahead
+        params: dict[str, Any] | None = {
+            "type": "football_match",
+            "state": "upcoming",
+            "sort": "start_datetime,id",
+            "limit": EVENTS_PAGE_LIMIT,
+            "start_datetime_max": max_start.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        }
+        path = "events/"
+        events: list[dict[str, Any]] = []
+        while True:
+            page = await self._get(path, params)
+            events.extend(page["events"])
+            next_page = (page.get("pagination") or {}).get("next_page")
+            if not next_page:
+                return events
+            path, params = "events/" + next_page, None
+
     async def list_markets(self) -> list[VenueMarket]:
-        raise NotImplementedError
+        events = {e["id"]: e for e in await self._events()}
+        if not events:
+            return []
+
+        markets: list[dict[str, Any]] = []
+        for chunk in _chunks(list(events)):
+            page = await self._get(f"events/{','.join(chunk)}/markets/")
+            markets.extend(
+                m
+                for m in page["markets"]
+                if m.get("market_type", {}).get("name") == FULL_TIME_RESULT
+                and m.get("event_id") in events
+            )
+        if not markets:
+            return []
+
+        teams: dict[str, dict[str, str]] = {}  # market id -> selection -> team name
+        for chunk in _chunks([m["id"] for m in markets]):
+            page = await self._get(f"markets/{','.join(chunk)}/contracts/")
+            for c in page["contracts"]:
+                selection = SELECTIONS.get(c.get("contract_type", {}).get("name", ""))
+                if selection is None:
+                    continue
+                self._contracts[c["id"]] = (c["market_id"], selection)
+                teams.setdefault(c["market_id"], {})[selection] = c["name"]
+
+        out = []
+        for m in markets:
+            names = teams.get(m["id"], {})
+            if "home" not in names or "away" not in names:
+                continue
+            event = events[m["event_id"]]
+            out.append(
+                VenueMarket(
+                    venue=self.name,
+                    venue_market_id=m["id"],
+                    market_type="MATCH_ODDS",
+                    event=Event(
+                        sport="football",
+                        competition=None,
+                        home=names["home"],
+                        away=names["away"],
+                        starts_at=_parse_time(event["start_datetime"]),
+                    ),
+                    commission=self.commission,
+                )
+            )
+        return out
 
     async def get_quotes(self, venue_market_ids: list[str]) -> list[Quote]:
-        raise NotImplementedError
+        wanted = set(venue_market_ids)
+        quotes: list[Quote] = []
+        for chunk in _chunks(venue_market_ids):
+            book = await self._get(f"markets/{','.join(chunk)}/quotes/")
+            ts = datetime.now(UTC)
+            for contract_id, sides in book.items():
+                known = self._contracts.get(contract_id)
+                if known is None or known[0] not in wanted:
+                    continue
+                market_id, selection = known
+                offers = sides.get("offers") or []
+                bids = sides.get("bids") or []
+                best_offer = min(offers, key=lambda o: o["price"]) if offers else None
+                best_bid = max(bids, key=lambda b: b["price"]) if bids else None
+                quotes.append(
+                    Quote(
+                        venue=self.name,
+                        venue_market_id=market_id,
+                        selection=selection,
+                        back_price=price_to_odds(best_offer["price"]) if best_offer else None,
+                        back_size=_stake(best_offer["price"], best_offer["quantity"])
+                        if best_offer
+                        else None,
+                        lay_price=price_to_odds(best_bid["price"]) if best_bid else None,
+                        lay_size=_stake(best_bid["price"], best_bid["quantity"])
+                        if best_bid
+                        else None,
+                        ts=ts,
+                    )
+                )
+        return quotes

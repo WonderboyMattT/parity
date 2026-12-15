@@ -43,7 +43,7 @@ def main() -> None:
 
 def pick_markets(markets: list[dict[str, object]]) -> list[str]:
     """Keep the full-time result (1X2) markets; fall back to the first few."""
-    wanted = [m for m in markets if "WINNER_3_WAY" in json.dumps(m).upper()]
+    wanted = [m for m in markets if m.get("market_type", {}).get("name") == "WINNER_3_WAY"]  # type: ignore[union-attr]
     chosen = wanted or markets[:N_EVENTS]
     return [str(m["id"]) for m in chosen[:10]]
 

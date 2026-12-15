@@ -15,7 +15,7 @@ uv run pytest
 | Venue | Client | Status |
 |---|---|---|
 | Betfair Exchange | betfairlightweight | read-only adapter, fixture-tested |
-| Smarkets | httpx (REST v3) | stub |
+| Smarkets | httpx (REST v3) | read-only adapter, tested on real captured data |
 | Matchbook | httpx | stub |
 | Betdaq | betdaq wrapper / httpx | stub |
 
