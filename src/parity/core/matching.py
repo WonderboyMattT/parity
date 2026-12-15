@@ -8,6 +8,7 @@ import re
 import unicodedata
 from datetime import timedelta
 from difflib import SequenceMatcher
+from typing import Protocol
 
 from parity.core.models import Event
 
@@ -49,9 +50,15 @@ _SQUAD_TOKENS = {"u17", "u18", "u19", "u20", "u21", "u23", "women", "w", "ii", "
 FUZZY_RATIO = 0.9
 
 
-def same_team(a: str, b: str) -> bool:
+class KnownNames(Protocol):
+    """Learned equivalences, e.g. parity.core.names.NameBook."""
+
+    def same_team(self, a: str, b: str) -> bool: ...
+
+
+def same_team(a: str, b: str, known: KnownNames | None = None) -> bool:
     na, nb = normalise_team(a), normalise_team(b)
-    if na == nb:
+    if na == nb or (known is not None and known.same_team(a, b)):
         return True
     ta, tb = set(na.split()), set(nb.split())
     if ta & _SQUAD_TOKENS != tb & _SQUAD_TOKENS:
@@ -62,10 +69,10 @@ def same_team(a: str, b: str) -> bool:
     return SequenceMatcher(None, na, nb).ratio() >= FUZZY_RATIO
 
 
-def same_event(a: Event, b: Event) -> bool:
+def same_event(a: Event, b: Event, known: KnownNames | None = None) -> bool:
     return (
         a.sport == b.sport
         and abs(a.starts_at - b.starts_at) <= KICKOFF_TOLERANCE
-        and same_team(a.home, b.home)
-        and same_team(a.away, b.away)
+        and same_team(a.home, b.home, known)
+        and same_team(a.away, b.away, known)
     )

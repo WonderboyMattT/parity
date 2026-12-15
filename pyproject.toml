@@ -13,6 +13,7 @@ dependencies = [
     "psycopg[binary]>=3.2",
     "structlog>=24.4",
     "betfairlightweight>=2.20",
+    "anthropic>=2.21.0",
 ]
 
 [dependency-groups]

@@ -8,8 +8,10 @@ import asyncio
 from decimal import Decimal
 
 from parity.config import Settings
+from parity.core.ai_match import ClaudeMatcher, resolve_unpaired
 from parity.core.matching import KICKOFF_TOLERANCE, same_team
 from parity.core.models import Event, VenueMarket
+from parity.core.names import NameBook
 from parity.core.scanner import Opportunity, pair_markets, scan
 from parity.venues.betfair import BetfairAdapter
 from parity.venues.smarkets import SmarketsAdapter
@@ -22,7 +24,7 @@ MAX_ODDS = Decimal("10")
 
 
 def name_mismatches(
-    markets: list[VenueMarket], pairs: list[tuple[VenueMarket, VenueMarket]]
+    markets: list[VenueMarket], pairs: list[tuple[VenueMarket, VenueMarket]], book: NameBook
 ) -> None:
     """Unpaired games at the same kick-off that share one team: likely naming differences."""
     paired = {(m.venue, m.event.home, m.event.away) for p in pairs for m in p}
@@ -38,12 +40,12 @@ def name_mismatches(
     for a in {(e.home, e.away, e.starts_at): e for e in by_venue[venues[0]]}.values():
         for b in b_events:
             if abs(a.starts_at - b.starts_at) <= KICKOFF_TOLERANCE and (
-                same_team(a.home, b.home) or same_team(a.away, b.away)
+                same_team(a.home, b.home, book) or same_team(a.away, b.away, book)
             ):
                 hits.append(
                     f"  {venues[0]}: {a.home} v {a.away}  |  {venues[1]}: {b.home} v {b.away}"
                 )
-    print(f"\nlikely name mismatches (add to ALIASES in core/matching.py): {len(hits)}")
+    print(f"\nstill unpaired, sharing a team at the same kick-off: {len(hits)}")
     for line in hits[:SHOW_NAME_MISMATCHES]:
         print(line)
 
@@ -59,14 +61,23 @@ def describe(o: Opportunity) -> str:
 
 
 async def main() -> None:
-    venues = [BetfairAdapter.from_settings(Settings()), SmarketsAdapter.create()]
+    settings = Settings()
+    venues = [BetfairAdapter.from_settings(settings), SmarketsAdapter.create()]
+    book = NameBook.load()
     markets = []
     for venue in venues:
         found = await venue.list_markets()
         print(f"{venue.name}: {len(found)} over/under markets")
         markets.extend(found)
 
-    pairs = pair_markets(markets)
+    try:
+        matcher = ClaudeMatcher.from_api_key(settings.anthropic_api_key, settings.match_model)
+        learned = resolve_unpaired(markets, book, matcher)
+        print(f"AI name matching: {learned} new games matched (saved to data/names.json)")
+    except Exception as exc:  # no key / network: carry on with rules only
+        print(f"AI name matching skipped: {type(exc).__name__}: {exc}")
+
+    pairs = pair_markets(markets, book)
     games = {(a.event.home, a.event.away) for a, _ in pairs}
     print(f"paired {len(pairs)} markets across {len(games)} games")
 
@@ -76,9 +87,11 @@ async def main() -> None:
         paired_ids = {m.venue_market_id for p in pairs for m in p if m.venue == venue.name}
         quotes.extend(await venue.get_quotes([i for i in ids if i in paired_ids]))
 
-    name_mismatches(markets, pairs)
+    name_mismatches(markets, pairs, book)
 
-    results = scan(markets, quotes, min_size=MIN_SIZE, min_odds=MIN_ODDS, max_odds=MAX_ODDS)
+    results = scan(
+        markets, quotes, min_size=MIN_SIZE, min_odds=MIN_ODDS, max_odds=MAX_ODDS, known=book
+    )
     arbs = [o for o in results if o.profit_pct > 0]
     print(f"\n{len(arbs)} arbs after commission (legs >= £{MIN_SIZE}, odds {MIN_ODDS}-{MAX_ODDS})")
     for o in arbs:

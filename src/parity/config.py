@@ -19,5 +19,8 @@ class Settings(BaseSettings):
     betdaq_username: str = ""
     betdaq_password: str = ""
 
+    anthropic_api_key: str = ""  # or sign in with `ant auth login`
+    match_model: str = "claude-opus-5-5"
+
     alert_webhook_url: str = ""
     min_profit_pct: float = 0.5

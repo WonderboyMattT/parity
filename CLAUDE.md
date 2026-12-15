@@ -15,6 +15,7 @@ Detects sports betting arbitrage across UK exchanges (Betfair, Smarkets, Matchbo
 - `src/parity/core/arb.py` arb maths (back-back, back-lay), commission-aware
 - `src/parity/core/matching.py` cross-venue event matching (+ team ALIASES)
 - `src/parity/core/scanner.py` pairs same game + line across venues, ranks arbs
+- `src/parity/core/ai_match.py` + `names.py` Claude fallback for unmatched names; learned pairs in `data/names.json` (hand-editable)
 - `src/parity/venues/` one read-only adapter per venue, all implement `VenueAdapter`
 
 ## Rules

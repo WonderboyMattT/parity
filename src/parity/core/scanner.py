@@ -5,7 +5,7 @@ from decimal import Decimal
 from itertools import combinations
 
 from parity.core.arb import back_back_margin, back_lay_margin
-from parity.core.matching import same_event
+from parity.core.matching import KnownNames, same_event
 from parity.core.models import Event, Quote, VenueMarket
 
 OTHER_SIDE = {"over": "under", "under": "over"}
@@ -30,13 +30,15 @@ class Opportunity:
     profit_pct: Decimal
 
 
-def pair_markets(markets: list[VenueMarket]) -> list[tuple[VenueMarket, VenueMarket]]:
+def pair_markets(
+    markets: list[VenueMarket], known: KnownNames | None = None
+) -> list[tuple[VenueMarket, VenueMarket]]:
     """Same game, same line, different venues."""
     pairs = []
     for a, b in combinations(markets, 2):
         if a.venue == b.venue or a.line != b.line or a.market_type != b.market_type:
             continue
-        if same_event(a.event, b.event):
+        if same_event(a.event, b.event, known):
             pairs.append((a, b))
     return pairs
 
@@ -107,6 +109,7 @@ def scan(
     min_size: Decimal | None = None,
     min_odds: Decimal | None = None,
     max_odds: Decimal | None = None,
+    known: KnownNames | None = None,
 ) -> list[Opportunity]:
     """Every cross-venue combination, best first. profit_pct > 0 means an arb.
 
@@ -115,6 +118,6 @@ def scan(
     limits = Limits(min_size, min_odds, max_odds)
     book = _quotes_by_key(quotes)
     found: list[Opportunity] = []
-    for a, b in pair_markets(markets):
+    for a, b in pair_markets(markets, known):
         found.extend(o for o in _evaluate(a, b, book, limits) if all(map(limits.ok, o.legs)))
     return sorted(found, key=lambda o: o.profit_pct, reverse=True)
