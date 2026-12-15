@@ -22,6 +22,9 @@ BOOK_BATCH_SIZE = 40
 CATALOGUE_MAX_RESULTS = 1000
 WINDOW = timedelta(hours=6)
 MIN_WINDOW = timedelta(minutes=10)
+RETRY_DELAYS = (2.0, 5.0)  # seconds between attempts on API/network errors
+CONNECT_TIMEOUT = 10.0
+READ_TIMEOUT = 30.0
 
 
 class _Betting(Protocol):
@@ -77,8 +80,22 @@ class BetfairAdapter(VenueAdapter):
             app_key=settings.betfair_app_key,
             lightweight=True,
         )
+        client.betting.connect_timeout = CONNECT_TIMEOUT
+        client.betting.read_timeout = READ_TIMEOUT
         client.login_interactive()
         return cls(client)
+
+    async def _call(self, fn: Any, **kwargs: Any) -> Any:
+        """Run a blocking betfairlightweight call in a thread, retrying on API errors."""
+        from betfairlightweight.exceptions import APIError
+
+        for delay in (*RETRY_DELAYS, None):
+            try:
+                return await asyncio.to_thread(fn, **kwargs)
+            except APIError:
+                if delay is None:
+                    raise
+                await asyncio.sleep(delay)
 
     async def keep_alive(self) -> None:
         """Extend the login session; log in again if it has expired."""
@@ -113,7 +130,7 @@ class BetfairAdapter(VenueAdapter):
                 "to": end.strftime("%Y-%m-%dT%H:%M:%SZ"),
             },
         }
-        items: list[dict[str, Any]] = await asyncio.to_thread(
+        items: list[dict[str, Any]] = await self._call(
             self._client.betting.list_market_catalogue,
             filter=market_filter,
             market_projection=["COMPETITION", "EVENT", "MARKET_START_TIME", "RUNNER_DESCRIPTION"],
@@ -166,7 +183,7 @@ class BetfairAdapter(VenueAdapter):
         quotes: list[Quote] = []
         for i in range(0, len(venue_market_ids), BOOK_BATCH_SIZE):
             batch = venue_market_ids[i : i + BOOK_BATCH_SIZE]
-            books = await asyncio.to_thread(
+            books = await self._call(
                 self._client.betting.list_market_book,
                 market_ids=batch,
                 price_projection={"priceData": ["EX_BEST_OFFERS"]},

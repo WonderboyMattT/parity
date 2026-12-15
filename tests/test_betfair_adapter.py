@@ -119,3 +119,50 @@ async def test_list_markets_splits_window_when_capped(
         "1.230000102",
         "1.230000201",
     ]
+
+
+async def test_retries_transient_api_errors(
+    client: FakeClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from betfairlightweight.exceptions import APIError
+
+    import parity.venues.betfair as bf
+
+    async def no_sleep(seconds: float) -> None:
+        return None
+
+    monkeypatch.setattr(bf.asyncio, "sleep", no_sleep)
+    real = client.betting.list_market_book
+    fails = {"n": 2}
+
+    def flaky(market_ids: list[str], **kwargs: Any) -> Any:
+        if fails["n"]:
+            fails["n"] -= 1
+            raise APIError(None, "listMarketBook", {}, "Connection timed out")
+        return real(market_ids, **kwargs)
+
+    client.betting.list_market_book = flaky  # type: ignore[method-assign]
+    adapter = BetfairAdapter(client)
+    await adapter.list_markets()
+    quotes = await adapter.get_quotes(["1.230000101"])
+    assert len(quotes) == 2
+
+
+async def test_gives_up_after_repeated_api_errors(
+    client: FakeClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from betfairlightweight.exceptions import APIError
+
+    import parity.venues.betfair as bf
+
+    async def no_sleep(seconds: float) -> None:
+        return None
+
+    monkeypatch.setattr(bf.asyncio, "sleep", no_sleep)
+
+    def always(market_ids: list[str], **kwargs: Any) -> Any:
+        raise APIError(None, "listMarketBook", {}, "down")
+
+    client.betting.list_market_book = always  # type: ignore[method-assign]
+    with pytest.raises(APIError):
+        await BetfairAdapter(client).get_quotes(["1.230000101"])

@@ -17,6 +17,21 @@ from parity.store import Store
 DEFAULT_INTERVAL = 120
 
 
+def short_error(exc: Exception) -> str:
+    """One line: error type, the host involved if known, and the start of the message."""
+    host = ""
+    request = getattr(exc, "request", None)
+    try:
+        if request is not None:
+            host = f" ({request.url.host})"
+    except RuntimeError:
+        pass
+    text = str(exc).splitlines()[-1] if str(exc) else ""
+    if "api.betfair.com" in str(exc):
+        host = " (api.betfair.com)"
+    return f"{type(exc).__name__}{host}: {text[:200]}"
+
+
 async def main(interval: int) -> None:
     scanner = build_scanner(Settings())
     store = Store()
@@ -43,7 +58,7 @@ async def main(interval: int) -> None:
             for o in result.arbs:
                 print(f"  ARB {describe(o)}")
         except Exception as exc:  # keep watching through network blips
-            print(f"{started:%H:%M:%S}  scan failed: {type(exc).__name__}: {exc}")
+            print(f"{started:%H:%M:%S}  scan failed: {short_error(exc)}")
         elapsed = (datetime.now() - started).total_seconds()
         await asyncio.sleep(max(5.0, interval - elapsed))
 

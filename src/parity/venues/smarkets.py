@@ -84,9 +84,15 @@ class SmarketsAdapter(VenueAdapter):
         return cls(http)
 
     async def _get(self, path: str, params: dict[str, Any] | None = None) -> Any:
-        """GET with backoff on 429 (honours Retry-After), then a short pause."""
+        """GET with backoff on 429 (honours Retry-After) and network errors, then a short pause."""
         for attempt in range(MAX_ATTEMPTS):
-            response = await self._http.get(path, params=params)
+            try:
+                response = await self._http.get(path, params=params)
+            except httpx.TransportError:  # connect/read timeouts, dropped connections
+                if attempt == MAX_ATTEMPTS - 1:
+                    raise
+                await asyncio.sleep(min(MAX_BACKOFF, 2.0 * 2**attempt))
+                continue
             if response.status_code != 429 or attempt == MAX_ATTEMPTS - 1:
                 break
             retry_after = response.headers.get("Retry-After", "")

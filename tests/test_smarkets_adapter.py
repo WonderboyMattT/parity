@@ -158,3 +158,23 @@ async def test_skips_batch_after_repeated_rate_limits(monkeypatch: pytest.Monkey
     adapter = SmarketsAdapter(http, pause=0)
     assert await adapter.get_quotes(["185669668"]) == []
     assert adapter.skipped_batches == 1
+
+
+async def test_retries_connection_errors(monkeypatch: pytest.MonkeyPatch) -> None:
+    import parity.venues.smarkets as sm
+
+    async def no_sleep(seconds: float) -> None:
+        return None
+
+    monkeypatch.setattr(sm.asyncio, "sleep", no_sleep)
+    calls = {"n": 0}
+
+    def handle(request: httpx.Request) -> httpx.Response:
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise httpx.ConnectError("boom", request=request)
+        return httpx.Response(200, json=load("quotes.json"))
+
+    http = httpx.AsyncClient(base_url=sm.BASE_URL, transport=httpx.MockTransport(handle))
+    await SmarketsAdapter(http, pause=0).get_quotes(["185669668"])
+    assert calls["n"] == 2
