@@ -20,14 +20,14 @@ def main() -> None:
     rows = db.execute(
         """
         SELECT home, away, starts_at, line, kind, MAX(CAST(profit_pct AS REAL)) AS best,
-               COUNT(*) AS times_seen
+               COUNT(DISTINCT scan_id) AS times_seen
         FROM opportunities GROUP BY home, away, starts_at, line, kind
         ORDER BY best DESC LIMIT ?
         """,
         (TOP,),
     ).fetchall()
     for home, away, starts_at, line, kind, best, seen in rows:
-        print(f"{best:+.2f}%  {starts_at[:16]} {home} v {away} O/U {line} {kind} (seen {seen}x)")
+        print(f"{best:+.2f}%  {starts_at[:16]} {home} v {away} O/U {line} {kind} (in {seen} scans)")
 
 
 if __name__ == "__main__":
