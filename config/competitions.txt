@@ -4,15 +4,15 @@
 
 # England
 English Premier League
-English Championship
-English League 1
-English League 2
+English Sky Bet Championship
+English Sky Bet League 1
+English Sky Bet League 2
 
-# Domestic cups (names are best guesses: check with scripts/competitions.py)
-English League Cup
+# Domestic cups (FA Cup and DFB Pokal names unconfirmed: no games this week)
+English Football League Cup
 English FA Cup
 Spanish Copa del Rey
-Italian Cup
+Italian Coppa Italia
 German DFB Pokal
 French Cup
 FIFA Intercontinental Cup
@@ -26,4 +26,4 @@ French Ligue 1
 # UEFA
 UEFA Champions League
 UEFA Europa League
-UEFA Europa Conference League
+UEFA Conference League
