@@ -11,7 +11,9 @@ from parity.store import Store
 T = (datetime.now(UTC) + timedelta(days=5)).replace(microsecond=0)
 
 
-def market(venue: str, mid: str, competition: str | None = None) -> VenueMarket:
+def market(
+    venue: str, mid: str, competition: str | None = None, starts_at: datetime = T
+) -> VenueMarket:
     return VenueMarket(
         venue=venue,
         venue_market_id=mid,
@@ -19,7 +21,11 @@ def market(venue: str, mid: str, competition: str | None = None) -> VenueMarket:
         line=D("2.5"),
         commission=D("0"),
         event=Event(
-            sport="football", competition=competition, home="Arsenal", away="Chelsea", starts_at=T
+            sport="football",
+            competition=competition,
+            home="Arsenal",
+            away="Chelsea",
+            starts_at=starts_at,
         ),
     )
 
@@ -38,6 +44,7 @@ class FakeVenue:
         self.mid = mid
         self.prices = (over, under)
         self.competition = competition
+        self.starts_at = T
         self.list_calls = 0
         self.quote_calls = 0
         if matched is not None:
@@ -45,7 +52,7 @@ class FakeVenue:
 
     async def list_markets(self) -> list[VenueMarket]:
         self.list_calls += 1
-        return [market(self.name, self.mid, self.competition)]
+        return [market(self.name, self.mid, self.competition, self.starts_at)]
 
     async def get_quotes(self, ids: list[str]) -> list[Quote]:
         self.quote_calls += 1
@@ -151,15 +158,25 @@ async def test_pair_without_betfair_needs_betfair_to_list_the_game() -> None:
     assert result.paired_games == 1 and result.arbs
 
 
-async def test_thinly_traded_markets_are_dropped() -> None:
+async def test_thinly_traded_markets_are_dropped_near_kickoff() -> None:
+    soon = datetime.now(UTC) + timedelta(minutes=45)
     a = FakeVenue("betfair", "b1", "2.05", "1.7", matched="1200")
     b = FakeVenue("smarkets", "s1", "1.8", "2.05")
     c = FakeVenue("matchbook", "m1", "1.8", "2.05")
+    for v in (a, b, c):
+        v.starts_at = soon
     result = await scoped([a, b, c], min_matched=D("5000")).run_once()
     assert result.opportunities == []
     assert b.quote_calls == 0 and c.quote_calls == 0  # no wasted price requests
     a.matched = {"b1": D("8000")}
     result = await scoped([a, b, c], min_matched=D("5000")).run_once()
+    assert result.arbs
+
+
+async def test_liquidity_floor_ignored_days_before_kickoff() -> None:
+    a = FakeVenue("betfair", "b1", "2.05", "1.7", matched="1200")  # kicks off in 5 days
+    b = FakeVenue("smarkets", "s1", "1.8", "2.05")
+    result = await scoped([a, b], min_matched=D("5000")).run_once()
     assert result.arbs
 
 

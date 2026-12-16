@@ -35,6 +35,9 @@ class ScanSettings:
     anchor: str = "betfair"
     competitions: frozenset[str] = frozenset()  # anchor competition names; empty = all
     min_matched: Decimal = Decimal(0)  # GBP already traded on the anchor market
+    # Most money arrives in the last hour or so, so the floor only applies this close to
+    # kick-off; earlier, games in listed competitions are kept regardless of volume.
+    liquidity_window: timedelta = timedelta(hours=2)
 
 
 # Exchange arbs are small. Anything above this is almost always a stale, suspended or
@@ -130,13 +133,16 @@ class Scanner:
     ) -> list[tuple[VenueMarket, VenueMarket]]:
         """Keep pairs tied to an anchor market that is in scope and traded enough."""
         s = self.settings
+        now = datetime.now(UTC)
 
         def anchor_ok(m: VenueMarket) -> bool:
             if s.competitions and m.event.competition not in s.competitions:
                 return False
+            if s.min_matched <= 0 or m.event.starts_at - now > s.liquidity_window:
+                return True
             traded = matched.get(m.venue_market_id)
             # unknown volume (the venue did not report it): keep rather than hide everything
-            return s.min_matched <= 0 or traded is None or traded >= s.min_matched
+            return traded is None or traded >= s.min_matched
 
         linked: set[str] = set()  # non-anchor markets paired with a good anchor market
         kept = []
