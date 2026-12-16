@@ -1,3 +1,4 @@
+import asyncio
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal as D
 from pathlib import Path
@@ -159,4 +160,23 @@ async def test_thinly_traded_markets_are_dropped() -> None:
     assert b.quote_calls == 0 and c.quote_calls == 0  # no wasted price requests
     a.matched = {"b1": D("8000")}
     result = await scoped([a, b, c], min_matched=D("5000")).run_once()
+    assert result.arbs
+
+
+async def test_venues_are_priced_at_the_same_time() -> None:
+    started = asyncio.Event()
+
+    class Waits(FakeVenue):
+        async def get_quotes(self, ids: list[str]) -> list[Quote]:
+            await asyncio.wait_for(started.wait(), timeout=1)  # hangs if called one by one
+            return await super().get_quotes(ids)
+
+    class Signals(FakeVenue):
+        async def get_quotes(self, ids: list[str]) -> list[Quote]:
+            started.set()
+            return await super().get_quotes(ids)
+
+    a = Waits("betfair", "b1", "2.05", "1.7")
+    b = Signals("smarkets", "s1", "1.8", "2.05")
+    result = await scanner([a, b]).run_once()
     assert result.arbs

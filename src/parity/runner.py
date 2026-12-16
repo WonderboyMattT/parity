@@ -4,6 +4,7 @@ Market lists change slowly, so they are refreshed every few minutes; prices are
 fetched on every run. Read-only: nothing here places bets.
 """
 
+import asyncio
 from dataclasses import dataclass, field
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
@@ -162,29 +163,31 @@ class Scanner:
             counts[m.venue] = counts.get(m.venue, 0) + 1
 
         pairs = pair_markets(markets, self.book)
-        quotes: list[Quote] = []
-        skipped: dict[str, int] = {}
-        venues = list(self.venues)
-        if self._anchored:
-            anchor = next(v for v in venues if v.name == self.settings.anchor)
-            venues.remove(anchor)
-            ids = sorted({m.venue_market_id for p in pairs for m in p if m.venue == anchor.name})
-            anchor_quotes = await anchor.get_quotes(ids) if ids else []
+        anchor = next((v for v in self.venues if v.name == self.settings.anchor), None)
+        if self._anchored and anchor is not None:
+            # volumes from the previous scan; they change slowly, so all venues can be priced
+            # at once instead of waiting for the anchor first
             pairs = self._anchor_pairs(pairs, getattr(anchor, "matched", {}))
-            kept = {m.venue_market_id for p in pairs for m in p if m.venue == anchor.name}
-            quotes.extend(q for q in anchor_quotes if q.venue_market_id in kept)
-            markets = list({id(m): m for p in pairs for m in p}.values())
 
+        async def prices(venue: Venue) -> list[Quote]:
+            ids = sorted({m.venue_market_id for p in pairs for m in p if m.venue == venue.name})
+            return await venue.get_quotes(ids) if ids else []
+
+        # all venues at the same time: faster, and the legs' prices are closer in time
+        results = await asyncio.gather(*(prices(v) for v in self.venues))
+        quotes = [q for batch in results for q in batch]
+        skipped: dict[str, int] = {}
+        for venue in self.venues:
+            if getattr(venue, "skipped_batches", 0):
+                skipped[venue.name] = venue.skipped_batches  # type: ignore[attr-defined]
+
+        if self._anchored and anchor is not None:
+            pairs = self._anchor_pairs(pairs, getattr(anchor, "matched", {}))  # fresh volumes
+            markets = list({id(m): m for p in pairs for m in p}.values())
         games = {(a.event.home, a.event.away, a.event.starts_at) for a, _ in pairs}
         by_rules = {
             (a.event.home, a.event.away, a.event.starts_at) for a, _ in pair_markets(markets)
         }
-        for venue in venues:
-            ids = sorted({m.venue_market_id for p in pairs for m in p if m.venue == venue.name})
-            if ids:
-                quotes.extend(await venue.get_quotes(ids))
-            if getattr(venue, "skipped_batches", 0):
-                skipped[venue.name] = venue.skipped_batches  # type: ignore[attr-defined]
 
         s = self.settings
         found = scan(
