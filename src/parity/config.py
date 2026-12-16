@@ -31,3 +31,8 @@ class Settings(BaseSettings):
 
     alert_webhook_url: str = ""
     min_profit_pct: float = 0.5
+
+    # Scope: Betfair competitions listed in this file, and markets with at least this much
+    # already traded on Betfair (GBP). Set MIN_MATCHED=0 to switch the liquidity floor off.
+    competitions_file: str = "config/competitions.txt"
+    min_matched: Decimal = Decimal("5000")

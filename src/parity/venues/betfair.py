@@ -68,6 +68,7 @@ class BetfairAdapter(VenueAdapter):
         self._lookahead = lookahead
         # market id -> selection id -> "home" / "away" / "draw"
         self._selections: dict[str, dict[int, str]] = {}
+        self.matched: dict[str, Decimal] = {}  # market id -> GBP traded so far
 
     @classmethod
     def from_settings(cls, settings: Settings) -> "BetfairAdapter":
@@ -195,6 +196,8 @@ class BetfairAdapter(VenueAdapter):
 
     def _to_quotes(self, book: dict[str, Any], ts: datetime) -> list[Quote]:
         market_id = book["marketId"]
+        if book.get("totalMatched") is not None:
+            self.matched[market_id] = Decimal(str(book["totalMatched"]))
         if book.get("status") != "OPEN" or book.get("inplay"):
             return []  # suspended or in-play: prices are stale or about to jump
         sel_map = self._selections.get(market_id, {})

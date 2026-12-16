@@ -6,6 +6,7 @@ Needs credentials in .env for each venue in VENUES. Read-only: never places bets
 
 import asyncio
 from itertools import combinations
+from pathlib import Path
 
 from parity.config import Settings
 from parity.core.ai_match import ClaudeMatcher
@@ -13,7 +14,8 @@ from parity.core.matching import KICKOFF_TOLERANCE, same_team
 from parity.core.models import Event
 from parity.core.names import NameBook
 from parity.core.scanner import Opportunity, pair_markets
-from parity.runner import Scanner, ScanResult
+from parity.runner import Scanner, ScanResult, ScanSettings
+from parity.scope import load_competitions
 from parity.venues.betfair import BetfairAdapter
 from parity.venues.matchbook import MatchbookAdapter
 from parity.venues.smarkets import SmarketsAdapter
@@ -54,6 +56,12 @@ def name_mismatches(scanner: Scanner) -> list[str]:
 def report(result: ScanResult, scanner: Scanner) -> None:
     for venue, count in result.market_counts.items():
         print(f"{venue}: {count} over/under markets")
+    s = scanner.settings
+    if s.competitions or s.min_matched > 0:
+        print(
+            f"scope: {len(s.competitions) or 'all'} competitions"
+            f" (config/competitions.txt), Betfair traded >= £{s.min_matched}"
+        )
     if scanner.ai_error:
         print(f"AI name matching skipped: {scanner.ai_error}")
     elif result.ai is not None:
@@ -105,7 +113,11 @@ def build_venues(settings: Settings) -> list[object]:
 def build_scanner(settings: Settings) -> Scanner:
     venues = build_venues(settings)
     matcher = ClaudeMatcher.from_api_key(settings.anthropic_api_key, settings.match_model)
-    return Scanner(venues, NameBook.load(), matcher)  # type: ignore[arg-type]
+    scope = ScanSettings(
+        competitions=load_competitions(Path(settings.competitions_file)),
+        min_matched=settings.min_matched,
+    )
+    return Scanner(venues, NameBook.load(), matcher, scope)  # type: ignore[arg-type]
 
 
 async def main() -> None:

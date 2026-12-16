@@ -180,3 +180,17 @@ async def test_get_quotes_skips_in_play_or_suspended_markets(
 
     client.betting.list_market_book = changed  # type: ignore[method-assign]
     assert await adapter.get_quotes(["1.230000101"]) == []
+
+
+async def test_get_quotes_records_total_matched(
+    adapter: BetfairAdapter, client: FakeClient
+) -> None:
+    await adapter.list_markets()
+    real = client.betting.list_market_book
+
+    def with_matched(market_ids: list[str], **kwargs: Any) -> Any:
+        return [{**b, "totalMatched": 12345.67} for b in real(market_ids, **kwargs)]
+
+    client.betting.list_market_book = with_matched  # type: ignore[method-assign]
+    await adapter.get_quotes(["1.230000101"])
+    assert adapter.matched["1.230000101"] == D("12345.67")

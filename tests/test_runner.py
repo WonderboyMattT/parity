@@ -10,28 +10,41 @@ from parity.store import Store
 T = (datetime.now(UTC) + timedelta(days=5)).replace(microsecond=0)
 
 
-def market(venue: str, mid: str) -> VenueMarket:
+def market(venue: str, mid: str, competition: str | None = None) -> VenueMarket:
     return VenueMarket(
         venue=venue,
         venue_market_id=mid,
         market_type="OVER_UNDER",
         line=D("2.5"),
         commission=D("0"),
-        event=Event(sport="football", home="Arsenal", away="Chelsea", starts_at=T),
+        event=Event(
+            sport="football", competition=competition, home="Arsenal", away="Chelsea", starts_at=T
+        ),
     )
 
 
 class FakeVenue:
-    def __init__(self, name: str, mid: str, over: str, under: str) -> None:
+    def __init__(
+        self,
+        name: str,
+        mid: str,
+        over: str,
+        under: str,
+        competition: str | None = None,
+        matched: str | None = None,
+    ) -> None:
         self.name = name
         self.mid = mid
         self.prices = (over, under)
+        self.competition = competition
         self.list_calls = 0
         self.quote_calls = 0
+        if matched is not None:
+            self.matched = {mid: D(matched)}
 
     async def list_markets(self) -> list[VenueMarket]:
         self.list_calls += 1
-        return [market(self.name, self.mid)]
+        return [market(self.name, self.mid, self.competition)]
 
     async def get_quotes(self, ids: list[str]) -> list[Quote]:
         self.quote_calls += 1
@@ -100,3 +113,50 @@ async def test_implausible_gaps_are_suspect_not_arbs() -> None:
     assert result.arbs == []
     assert result.suspect and result.suspect[0].profit_pct > 5
     assert result.best is None or result.best.profit_pct <= 5
+
+
+EPL = frozenset({"English Premier League"})
+
+
+def scoped(venues: list[FakeVenue], **kwargs: object) -> Scanner:
+    settings = ScanSettings(**kwargs)  # type: ignore[arg-type]
+    return Scanner(venues, NameBook.memory(), matcher=None, settings=settings)  # type: ignore[arg-type]
+
+
+async def test_games_outside_allowed_competitions_are_dropped() -> None:
+    a = FakeVenue("betfair", "b1", "2.05", "1.7", competition="Bulgarian Parva Liga")
+    b = FakeVenue("smarkets", "s1", "1.8", "2.05")
+    result = await scoped([a, b], competitions=EPL).run_once()
+    assert result.paired_games == 0
+    assert result.opportunities == []
+    assert (a.quote_calls, b.quote_calls) == (0, 0)
+
+
+async def test_games_in_allowed_competitions_are_kept() -> None:
+    a = FakeVenue("betfair", "b1", "2.05", "1.7", competition="English Premier League")
+    b = FakeVenue("smarkets", "s1", "1.8", "2.05")
+    result = await scoped([a, b], competitions=EPL).run_once()
+    assert result.paired_games == 1 and result.arbs
+
+
+async def test_pair_without_betfair_needs_betfair_to_list_the_game() -> None:
+    b = FakeVenue("smarkets", "s1", "2.05", "1.7")
+    c = FakeVenue("matchbook", "m1", "1.8", "2.05")
+    assert (await scoped([b, c], competitions=EPL).run_once()).paired_games == 1  # no anchor
+    a = FakeVenue("betfair", "b1", "1.9", "1.9", competition="Bulgarian Parva Liga")
+    assert (await scoped([a, b, c], competitions=EPL).run_once()).paired_games == 0
+    a.competition = "English Premier League"
+    result = await scoped([a, b, c], competitions=EPL).run_once()
+    assert result.paired_games == 1 and result.arbs
+
+
+async def test_thinly_traded_markets_are_dropped() -> None:
+    a = FakeVenue("betfair", "b1", "2.05", "1.7", matched="1200")
+    b = FakeVenue("smarkets", "s1", "1.8", "2.05")
+    c = FakeVenue("matchbook", "m1", "1.8", "2.05")
+    result = await scoped([a, b, c], min_matched=D("5000")).run_once()
+    assert result.opportunities == []
+    assert b.quote_calls == 0 and c.quote_calls == 0  # no wasted price requests
+    a.matched = {"b1": D("8000")}
+    result = await scoped([a, b, c], min_matched=D("5000")).run_once()
+    assert result.arbs

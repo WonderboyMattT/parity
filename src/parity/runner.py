@@ -10,6 +10,7 @@ from decimal import Decimal
 from typing import Protocol
 
 from parity.core.ai_match import Matcher, ResolveStats, resolve_unpaired
+from parity.core.matching import KICKOFF_TOLERANCE
 from parity.core.models import Quote, VenueMarket
 from parity.core.names import NameBook
 from parity.core.scanner import Opportunity, pair_markets, scan
@@ -28,6 +29,11 @@ class ScanSettings:
     min_odds: Decimal = Decimal("1.2")
     max_odds: Decimal = Decimal("10")
     refresh_markets_every: timedelta = timedelta(minutes=10)
+    # Scope: the anchor venue (Betfair) decides which games count. Other venues' games are
+    # kept only when they pair with an anchor game that passes both checks below.
+    anchor: str = "betfair"
+    competitions: frozenset[str] = frozenset()  # anchor competition names; empty = all
+    min_matched: Decimal = Decimal(0)  # GBP already traded on the anchor market
 
 
 # Exchange arbs are small. Anything above this is almost always a stale, suspended or
@@ -78,10 +84,37 @@ class Scanner:
         self._ai: ResolveStats | None = None
         self.ai_error: str | None = None
 
+    @property
+    def _anchored(self) -> bool:
+        s = self.settings
+        has_anchor = any(v.name == s.anchor for v in self.venues)
+        return has_anchor and (bool(s.competitions) or s.min_matched > 0)
+
+    def _in_scope(self, markets: list[VenueMarket]) -> list[VenueMarket]:
+        """Anchor markets in allowed competitions, plus other venues' markets near their kick-offs.
+
+        The kick-off check is a cheap pre-filter (it keeps AI name matching focused);
+        pairing with an anchor market is enforced later, in run_once.
+        """
+        s = self.settings
+        if not self._anchored or not s.competitions:
+            return markets
+        allowed = [
+            m for m in markets if m.venue == s.anchor and m.event.competition in s.competitions
+        ]
+        kickoffs = sorted({m.event.starts_at for m in allowed})
+
+        def near(t: datetime) -> bool:
+            return any(abs(t - k) <= KICKOFF_TOLERANCE for k in kickoffs)
+
+        others = [m for m in markets if m.venue != s.anchor and near(m.event.starts_at)]
+        return allowed + others
+
     async def refresh_markets(self) -> None:
         markets: list[VenueMarket] = []
         for venue in self.venues:
             markets.extend(await venue.list_markets())
+        markets = self._in_scope(markets)
         self.markets = markets
         self.markets_fetched_at = datetime.now(UTC)
         self._ai, self.ai_error = None, None
@@ -91,22 +124,62 @@ class Scanner:
             except Exception as exc:  # no key / network: carry on with rules only
                 self.ai_error = f"{type(exc).__name__}: {exc}"
 
+    def _anchor_pairs(
+        self, pairs: list[tuple[VenueMarket, VenueMarket]], matched: dict[str, Decimal]
+    ) -> list[tuple[VenueMarket, VenueMarket]]:
+        """Keep pairs tied to an anchor market that is in scope and traded enough."""
+        s = self.settings
+
+        def anchor_ok(m: VenueMarket) -> bool:
+            if s.competitions and m.event.competition not in s.competitions:
+                return False
+            traded = matched.get(m.venue_market_id)
+            # unknown volume (the venue did not report it): keep rather than hide everything
+            return s.min_matched <= 0 or traded is None or traded >= s.min_matched
+
+        linked: set[str] = set()  # non-anchor markets paired with a good anchor market
+        kept = []
+        for a, b in pairs:
+            if a.venue == s.anchor or b.venue == s.anchor:
+                anchor_market, other = (a, b) if a.venue == s.anchor else (b, a)
+                if anchor_ok(anchor_market):
+                    kept.append((a, b))
+                    linked.add(f"{other.venue}:{other.venue_market_id}")
+        for a, b in pairs:
+            both_linked = {f"{a.venue}:{a.venue_market_id}", f"{b.venue}:{b.venue_market_id}"}
+            if a.venue != s.anchor and b.venue != s.anchor and both_linked <= linked:
+                kept.append((a, b))
+        return kept
+
     async def run_once(self) -> ScanResult:
         now = datetime.now(UTC)
         refreshed = now - self.markets_fetched_at >= self.settings.refresh_markets_every
         if refreshed:
             await self.refresh_markets()
         markets = [m for m in self.markets if m.event.starts_at > now]
+        counts: dict[str, int] = {}
+        for m in markets:
+            counts[m.venue] = counts.get(m.venue, 0) + 1
 
         pairs = pair_markets(markets, self.book)
+        quotes: list[Quote] = []
+        skipped: dict[str, int] = {}
+        venues = list(self.venues)
+        if self._anchored:
+            anchor = next(v for v in venues if v.name == self.settings.anchor)
+            venues.remove(anchor)
+            ids = sorted({m.venue_market_id for p in pairs for m in p if m.venue == anchor.name})
+            anchor_quotes = await anchor.get_quotes(ids) if ids else []
+            pairs = self._anchor_pairs(pairs, getattr(anchor, "matched", {}))
+            kept = {m.venue_market_id for p in pairs for m in p if m.venue == anchor.name}
+            quotes.extend(q for q in anchor_quotes if q.venue_market_id in kept)
+            markets = list({id(m): m for p in pairs for m in p}.values())
+
         games = {(a.event.home, a.event.away, a.event.starts_at) for a, _ in pairs}
         by_rules = {
             (a.event.home, a.event.away, a.event.starts_at) for a, _ in pair_markets(markets)
         }
-
-        quotes: list[Quote] = []
-        skipped: dict[str, int] = {}
-        for venue in self.venues:
+        for venue in venues:
             ids = sorted({m.venue_market_id for p in pairs for m in p if m.venue == venue.name})
             if ids:
                 quotes.extend(await venue.get_quotes(ids))
@@ -122,9 +195,6 @@ class Scanner:
             max_odds=s.max_odds,
             known=self.book,
         )
-        counts: dict[str, int] = {}
-        for m in markets:
-            counts[m.venue] = counts.get(m.venue, 0) + 1
         return ScanResult(
             ts=now,
             market_counts=counts,
