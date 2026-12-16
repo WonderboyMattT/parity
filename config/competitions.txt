@@ -8,6 +8,15 @@ English Championship
 English League 1
 English League 2
 
+# Domestic cups (names are best guesses: check with scripts/competitions.py)
+English League Cup
+English FA Cup
+Spanish Copa del Rey
+Italian Cup
+German DFB Pokal
+French Cup
+FIFA Intercontinental Cup
+
 # Top European leagues
 Spanish La Liga
 Italian Serie A
