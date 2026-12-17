@@ -19,7 +19,17 @@ from parity.core.models import Event, Quote, VenueMarket
 from parity.venues.base import VenueAdapter
 
 BASE_URL = "https://api.smarkets.com/v3/"
-OVER_UNDER = "OVER_UNDER"
+# sport -> (Smarkets event type, {Smarkets market type: our market type}).
+# Our market type encodes settlement, so only markets that settle alike get paired.
+SPORTS: dict[str, tuple[str, dict[str, str]]] = {
+    "football": ("football_match", {"OVER_UNDER": "OVER_UNDER"}),
+    "basketball": ("basketball_match", {"OVER_UNDER": "TOTAL"}),  # including overtime
+    "ice_hockey": (
+        "ice_hockey_match",
+        {"OVER_UNDER": "TOTAL", "REGULAR_TIME_OVER_UNDER": "TOTAL_REG"},
+    ),
+    "american_football": ("american_football_match", {"OVER_UNDER": "TOTAL"}),
+}
 BATCH_SIZE = 20
 EVENTS_PAGE_LIMIT = 100
 MAX_ATTEMPTS = 6
@@ -56,8 +66,17 @@ def _line(market: dict[str, Any]) -> Decimal | None:
 
 
 def _teams(event: dict[str, Any]) -> tuple[str, str]:
-    home, _, away = event["name"].partition(" vs ")
-    return home.strip(), away.strip()
+    """(home, away). Most events are "Home vs Away"; US sports are "Away at Home"."""
+    name = event["name"]
+    if "special" in name.lower() or "special" in event.get("full_slug", ""):
+        return "", ""  # "Enhanced Specials - X at Y" and the like
+    home, sep, away = name.partition(" vs ")
+    if sep:
+        return home.strip(), away.strip()
+    away, sep, home = name.partition(" at ")
+    if sep:
+        return home.strip(), away.strip()
+    return "", ""
 
 
 def _chunks(items: list[str], size: int = BATCH_SIZE) -> list[list[str]]:
@@ -73,8 +92,10 @@ class SmarketsAdapter(VenueAdapter):
         http: httpx.AsyncClient,
         lookahead: timedelta = timedelta(days=3),
         pause: float = PAUSE_BETWEEN_REQUESTS,
+        sports: tuple[str, ...] = ("football",),
     ) -> None:
         self._http = http
+        self._sports = tuple(x for x in sports if x in SPORTS) or ("football",)
         self._pause = pause
         self.skipped_batches = 0
         self._lookahead = lookahead
@@ -82,11 +103,11 @@ class SmarketsAdapter(VenueAdapter):
         self._contracts: dict[str, tuple[str, str]] = {}
 
     @classmethod
-    def create(cls) -> "SmarketsAdapter":
+    def create(cls, sports: tuple[str, ...] = ("football",)) -> "SmarketsAdapter":
         http = httpx.AsyncClient(
             base_url=BASE_URL, timeout=20, headers={"User-Agent": "parity/0.1"}
         )
-        return cls(http)
+        return cls(http, sports=sports)
 
     async def _get(self, path: str, params: dict[str, Any] | None = None) -> Any:
         """GET with backoff on 429 (honours Retry-After) and network errors, then a short pause."""
@@ -110,10 +131,10 @@ class SmarketsAdapter(VenueAdapter):
             await asyncio.sleep(self._pause)
         return response.json()
 
-    async def _events(self) -> list[dict[str, Any]]:
+    async def _events(self, sport: str) -> list[dict[str, Any]]:
         max_start = datetime.now(UTC) + self._lookahead
         params: dict[str, Any] | None = {
-            "type": "football_match",
+            "type": SPORTS[sport][0],
             "state": "upcoming",
             "sort": "start_datetime,id",
             "limit": EVENTS_PAGE_LIMIT,
@@ -130,7 +151,14 @@ class SmarketsAdapter(VenueAdapter):
             path, params = "events/" + next_page, None
 
     async def list_markets(self) -> list[VenueMarket]:
-        events = {e["id"]: e for e in await self._events()}
+        out: list[VenueMarket] = []
+        for sport in self._sports:
+            out.extend(await self._sport_markets(sport))
+        return out
+
+    async def _sport_markets(self, sport: str) -> list[VenueMarket]:
+        types = SPORTS[sport][1]
+        events = {e["id"]: e for e in await self._events(sport)}
         if not events:
             return []
 
@@ -140,8 +168,7 @@ class SmarketsAdapter(VenueAdapter):
             markets.extend(
                 m
                 for m in page["markets"]
-                if m.get("market_type", {}).get("name") == OVER_UNDER
-                and m.get("event_id") in events
+                if m.get("market_type", {}).get("name") in types and m.get("event_id") in events
             )
         if not markets:
             return []
@@ -169,10 +196,10 @@ class SmarketsAdapter(VenueAdapter):
                 VenueMarket(
                     venue=self.name,
                     venue_market_id=m["id"],
-                    market_type="OVER_UNDER",
+                    market_type=types[m["market_type"]["name"]],
                     line=line,
                     event=Event(
-                        sport="football",
+                        sport=sport,
                         competition=None,
                         home=home,
                         away=away,

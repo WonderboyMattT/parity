@@ -23,6 +23,14 @@ BASE_URL = "https://api.matchbook.com/"
 LOGIN_PATH = "bpapi/rest/security/session"
 EVENTS_PATH = "edge/rest/events"
 SOCCER = 15
+# sport -> (Matchbook sport id, our market type for its full-game "Total" market).
+# US sports totals on Matchbook include overtime.
+SPORTS: dict[str, tuple[int, str]] = {
+    "football": (SOCCER, "OVER_UNDER"),
+    "basketball": (4, "TOTAL"),
+    "ice_hockey": (6, "TOTAL"),
+    "american_football": (1, "TOTAL"),
+}
 PAGE_SIZE = 100
 EVENT_BATCH = 20
 MAX_ATTEMPTS = 4
@@ -43,8 +51,15 @@ def _parse_time(value: str) -> datetime:
 
 
 def _teams(event: dict[str, Any]) -> tuple[str, str]:
-    home, _, away = event.get("name", "").partition(" vs ")
-    return home.strip(), away.strip()
+    """(home, away). Most events are "Home vs Away"; US sports are "Away at Home"."""
+    name = event.get("name", "")
+    home, sep, away = name.partition(" vs ")
+    if sep:
+        return home.strip(), away.strip()
+    away, sep, home = name.partition(" at ")
+    if sep:
+        return home.strip(), away.strip()
+    return "", ""
 
 
 def _is_full_time_total(market: dict[str, Any]) -> bool:
@@ -89,8 +104,10 @@ class MatchbookAdapter(VenueAdapter):
         password: str,
         lookahead: timedelta = timedelta(days=3),
         pause: float = PAUSE_BETWEEN_REQUESTS,
+        sports: tuple[str, ...] = ("football",),
     ) -> None:
         self._http = http
+        self._sports = tuple(x for x in sports if x in SPORTS) or ("football",)
         self._username = username
         self._password = password
         self._lookahead = lookahead
@@ -106,7 +123,12 @@ class MatchbookAdapter(VenueAdapter):
         http = httpx.AsyncClient(
             base_url=BASE_URL, timeout=30, headers={"User-Agent": "parity/0.1"}
         )
-        adapter = cls(http, settings.matchbook_username, settings.matchbook_password)
+        adapter = cls(
+            http,
+            settings.matchbook_username,
+            settings.matchbook_password,
+            sports=settings.sport_list(),
+        )
         adapter.commission = settings.matchbook_commission
         return adapter
 
@@ -161,10 +183,17 @@ class MatchbookAdapter(VenueAdapter):
                 return events
 
     async def list_markets(self) -> list[VenueMarket]:
+        out: list[VenueMarket] = []
+        for sport in self._sports:
+            out.extend(await self._sport_markets(sport))
+        return out
+
+    async def _sport_markets(self, sport: str) -> list[VenueMarket]:
+        sport_id, market_type = SPORTS[sport]
         latest = datetime.now(UTC) + self._lookahead
         events = await self._events(
             {
-                "sport-ids": SOCCER,
+                "sport-ids": sport_id,
                 "states": "open",
                 "before": int(latest.timestamp()),
                 "include-prices": "false",
@@ -195,10 +224,10 @@ class MatchbookAdapter(VenueAdapter):
                     VenueMarket(
                         venue=self.name,
                         venue_market_id=market_id,
-                        market_type="OVER_UNDER",
+                        market_type=market_type,
                         line=Decimal(str(market["handicap"])),
                         event=Event(
-                            sport="football",
+                            sport=sport,
                             competition=event.get("season"),
                             home=home,
                             away=away,

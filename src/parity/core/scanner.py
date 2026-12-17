@@ -36,12 +36,16 @@ def pair_markets(
     markets: list[VenueMarket], known: KnownNames | None = None
 ) -> list[tuple[VenueMarket, VenueMarket]]:
     """Same game, same line, different venues."""
+    # bucket by market type and line first: with many lines per game, comparing every
+    # market with every other gets slow
+    buckets: dict[tuple[str, Decimal | None], list[VenueMarket]] = {}
+    for m in markets:
+        buckets.setdefault((m.market_type, m.line), []).append(m)
     pairs = []
-    for a, b in combinations(markets, 2):
-        if a.venue == b.venue or a.line != b.line or a.market_type != b.market_type:
-            continue
-        if same_event(a.event, b.event, known):
-            pairs.append((a, b))
+    for bucket in buckets.values():
+        for a, b in combinations(bucket, 2):
+            if a.venue != b.venue and same_event(a.event, b.event, known):
+                pairs.append((a, b))
     return pairs
 
 

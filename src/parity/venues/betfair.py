@@ -1,4 +1,8 @@
-"""Betfair Exchange adapter (read-only) using betfairlightweight. Over/under goals markets.
+"""Betfair Exchange adapter (read-only) using betfairlightweight. Two-way totals markets.
+
+Football: one OVER_UNDER_xx market per goals line. US sports: one COMBINED_TOTAL market
+holding every line (Asian-handicap style), split here into one VenueMarket per line with
+id "<marketId>~<line>".
 
 Commission is a placeholder: Betfair's UK base rate is market-dependent; confirm for our account.
 Never add order placement here without Matt's explicit sign-off (see CLAUDE.md).
@@ -16,6 +20,14 @@ from parity.venues.base import VenueAdapter
 SOCCER_EVENT_TYPE_ID = "1"
 # Binary over/under goals markets, one Betfair market per line.
 OVER_UNDER_CODES = [f"OVER_UNDER_{n}5" for n in range(0, 9)]  # 0.5 .. 8.5
+# sport -> (Betfair event type id, market type codes)
+SPORTS: dict[str, tuple[str, list[str]]] = {
+    "football": (SOCCER_EVENT_TYPE_ID, OVER_UNDER_CODES),
+    "basketball": ("7522", ["COMBINED_TOTAL"]),
+    "ice_hockey": ("7524", ["COMBINED_TOTAL"]),
+    "american_football": ("6423", ["COMBINED_TOTAL"]),
+}
+LINE_SEP = "~"
 # listMarketBook with EX_BEST_OFFERS weighs 5 per market; Betfair caps a request at 200.
 BOOK_BATCH_SIZE = 40
 # Zero-weight projections only, so up to 1000 markets per catalogue request.
@@ -46,10 +58,23 @@ def _parse_time(value: str) -> datetime:
 
 
 def _split_event_name(name: str) -> tuple[str, str]:
+    """(home, away). Football is "Home v Away"; US sports are "Away @ Home"."""
     home, sep, away = name.partition(" v ")
-    if not sep:
-        raise ValueError(f"Unexpected Betfair event name: {name!r}")
-    return home.strip(), away.strip()
+    if sep:
+        return home.strip(), away.strip()
+    away, sep, home = name.partition(" @ ")
+    if sep:
+        return home.strip(), away.strip()
+    raise ValueError(f"Unexpected Betfair event name: {name!r}")
+
+
+def total_market_type(sport: str, market_name: str) -> str:
+    """Settlement matters: only markets that settle the same way may be paired."""
+    if sport == "football":
+        return "OVER_UNDER"
+    if "60 minute" in market_name.lower():
+        return "TOTAL_REG"  # regulation time only
+    return "TOTAL"  # including overtime
 
 
 def _best(ladder: list[dict[str, Any]]) -> tuple[Decimal | None, Decimal | None]:
@@ -68,11 +93,17 @@ class BetfairAdapter(VenueAdapter):
     name = "betfair"
     commission = Decimal("0.06")  # Matt's Market Base Rate (Rules tab), Dec 2026
 
-    def __init__(self, client: BetfairClient, lookahead: timedelta = timedelta(days=3)) -> None:
+    def __init__(
+        self,
+        client: BetfairClient,
+        lookahead: timedelta = timedelta(days=3),
+        sports: tuple[str, ...] = ("football",),
+    ) -> None:
         self._client = client
         self._lookahead = lookahead
-        # market id -> selection id -> "home" / "away" / "draw"
-        self._selections: dict[str, dict[int, str]] = {}
+        self._sports = sports
+        # Betfair market id -> (selection id, handicap) -> (our market id, "over" / "under")
+        self._selections: dict[str, dict[tuple[int, Decimal], tuple[str, str]]] = {}
         self.matched: dict[str, Decimal] = {}  # market id -> GBP traded so far
 
     @classmethod
@@ -89,7 +120,8 @@ class BetfairAdapter(VenueAdapter):
         client.betting.connect_timeout = CONNECT_TIMEOUT
         client.betting.read_timeout = READ_TIMEOUT
         client.login_interactive()
-        return cls(client)
+        sports = tuple(x for x in settings.sport_list() if x in SPORTS)
+        return cls(client, sports=sports or ("football",))
 
     async def _call(self, fn: Any, **kwargs: Any) -> Any:
         """Run a blocking betfairlightweight call in a thread, retrying on API errors."""
@@ -112,25 +144,25 @@ class BetfairAdapter(VenueAdapter):
 
     async def list_markets(self) -> list[VenueMarket]:
         now = datetime.now(UTC)
-        raw: dict[str, dict[str, Any]] = {}
-        start = now
-        while start < now + self._lookahead:
-            end = min(start + WINDOW, now + self._lookahead)
-            for item in await self._catalogue(start, end):
-                raw[item["marketId"]] = item
-            start = end
-        markets = []
-        for item in raw.values():
-            market = self._to_market(item)
-            if market is not None:
-                markets.append(market)
+        markets: list[VenueMarket] = []
+        for sport in self._sports:
+            raw: dict[str, dict[str, Any]] = {}
+            start = now
+            while start < now + self._lookahead:
+                end = min(start + WINDOW, now + self._lookahead)
+                for item in await self._catalogue(sport, start, end):
+                    raw[item["marketId"]] = item
+                start = end
+            for item in raw.values():
+                markets.extend(self._to_markets(item, sport))
         return sorted(markets, key=lambda m: (m.event.starts_at, m.venue_market_id))
 
-    async def _catalogue(self, start: datetime, end: datetime) -> list[dict[str, Any]]:
+    async def _catalogue(self, sport: str, start: datetime, end: datetime) -> list[dict[str, Any]]:
         """One catalogue call; if it hits the result cap, split the time window in two."""
+        event_type, codes = SPORTS[sport]
         market_filter = {
-            "eventTypeIds": [SOCCER_EVENT_TYPE_ID],
-            "marketTypeCodes": OVER_UNDER_CODES,
+            "eventTypeIds": [event_type],
+            "marketTypeCodes": codes,
             "marketStartTime": {
                 "from": start.strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "to": end.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -146,49 +178,72 @@ class BetfairAdapter(VenueAdapter):
         if len(items) < CATALOGUE_MAX_RESULTS or end - start <= MIN_WINDOW:
             return items
         mid = start + (end - start) / 2
-        return await self._catalogue(start, mid) + await self._catalogue(mid, end)
+        return await self._catalogue(sport, start, mid) + await self._catalogue(sport, mid, end)
 
-    def _to_market(self, item: dict[str, Any]) -> VenueMarket | None:
+    def _to_markets(self, item: dict[str, Any], sport: str = "football") -> list[VenueMarket]:
         try:
             home, away = _split_event_name(item["event"]["name"])
         except ValueError:
-            return None
-        # Line comes from runner names ("Over 2.5 Goals"): marketType needs the
-        # MARKET_DESCRIPTION projection, which is costly in request weight.
-        sel_map: dict[int, str] = {}
-        lines: set[Decimal] = set()
+            return []
+        # line -> {"over": selection id, "under": selection id}
+        lines: dict[Decimal, dict[str, tuple[int, Decimal]]] = {}
         for runner in item.get("runners", []):
             parts = runner["runnerName"].split()
-            if len(parts) >= 2 and parts[0].lower() in ("over", "under"):
+            side = parts[0].lower() if parts else ""
+            if side not in ("over", "under"):
+                continue
+            handicap = Decimal(str(runner.get("handicap") or 0))
+            # football: "Over 2.5 Goals" (handicap 0); US sports: plain "Over" with a handicap.
+            # Anything else (e.g. a player prop "Over 57.5") is not a game total.
+            if sport == "football":
+                if len(parts) < 2:
+                    continue
                 try:
-                    lines.add(Decimal(parts[1]))
+                    line = Decimal(parts[1])
                 except ArithmeticError:
                     continue
-                sel_map[runner["selectionId"]] = parts[0].lower()
-        if set(sel_map.values()) != {"over", "under"} or len(lines) != 1:
-            return None
-        line = lines.pop()
-        self._selections[item["marketId"]] = sel_map
+            elif len(parts) == 1:
+                line = handicap
+            else:
+                continue
+            lines.setdefault(line, {})[side] = (runner["selectionId"], handicap)
+        lines = {k: v for k, v in lines.items() if set(v) == {"over", "under"}}
+        if not lines or (sport == "football" and len(lines) != 1):
+            return []
         competition = item.get("competition") or {}
-        return VenueMarket(
-            venue=self.name,
-            venue_market_id=item["marketId"],
-            market_type="OVER_UNDER",
-            line=line,
-            event=Event(
-                sport="football",
-                competition=competition.get("name"),
-                home=home,
-                away=away,
-                starts_at=_parse_time(item["marketStartTime"]),
-            ),
-            commission=self.commission,
+        event = Event(
+            sport=sport,
+            competition=competition.get("name"),
+            home=home,
+            away=away,
+            starts_at=_parse_time(item["marketStartTime"]),
         )
+        market_type = total_market_type(sport, item.get("marketName", ""))
+        base = item["marketId"]
+        sel_map = self._selections.setdefault(base, {})
+        out = []
+        for line, sides in sorted(lines.items()):
+            market_id = base if sport == "football" else f"{base}{LINE_SEP}{line}"
+            for side, key in sides.items():
+                sel_map[key] = (market_id, side)
+            out.append(
+                VenueMarket(
+                    venue=self.name,
+                    venue_market_id=market_id,
+                    market_type=market_type,
+                    line=line,
+                    event=event,
+                    commission=self.commission,
+                )
+            )
+        return out
 
     async def get_quotes(self, venue_market_ids: list[str]) -> list[Quote]:
+        wanted = set(venue_market_ids)
+        bases = sorted({m.split(LINE_SEP)[0] for m in venue_market_ids})
         quotes: list[Quote] = []
-        for i in range(0, len(venue_market_ids), BOOK_BATCH_SIZE):
-            batch = venue_market_ids[i : i + BOOK_BATCH_SIZE]
+        for i in range(0, len(bases), BOOK_BATCH_SIZE):
+            batch = bases[i : i + BOOK_BATCH_SIZE]
             books = await self._call(
                 self._client.betting.list_market_book,
                 market_ids=batch,
@@ -196,19 +251,30 @@ class BetfairAdapter(VenueAdapter):
             )
             ts = datetime.now(UTC)
             for book in books:
-                quotes.extend(self._to_quotes(book, ts))
+                quotes.extend(self._to_quotes(book, ts, wanted))
         return quotes
 
-    def _to_quotes(self, book: dict[str, Any], ts: datetime) -> list[Quote]:
-        market_id = book["marketId"]
+    def _to_quotes(
+        self, book: dict[str, Any], ts: datetime, wanted: set[str] | None = None
+    ) -> list[Quote]:
+        base = book["marketId"]
+        sel_map = self._selections.get(base, {})
         if book.get("totalMatched") is not None:
-            self.matched[market_id] = Decimal(str(book["totalMatched"]))
+            traded = Decimal(str(book["totalMatched"]))
+            for market_id in {mid for mid, _ in sel_map.values()} | {base}:
+                self.matched[market_id] = traded
         if book.get("status") != "OPEN" or book.get("inplay"):
             return []  # suspended or in-play: prices are stale or about to jump
-        sel_map = self._selections.get(market_id, {})
         out = []
         for runner in book.get("runners", []):
             if runner.get("status") != "ACTIVE":
+                continue
+            key = (runner["selectionId"], Decimal(str(runner.get("handicap") or 0)))
+            known = sel_map.get(key)
+            if known is None:
+                continue
+            market_id, selection = known
+            if wanted is not None and market_id not in wanted:
                 continue
             ex = runner.get("ex", {})
             back_ladder = ex.get("availableToBack", [])
@@ -219,7 +285,7 @@ class BetfairAdapter(VenueAdapter):
                 Quote(
                     venue=self.name,
                     venue_market_id=market_id,
-                    selection=sel_map.get(runner["selectionId"], str(runner["selectionId"])),
+                    selection=selection,
                     back_price=back_price,
                     back_size=back_size,
                     lay_price=lay_price,

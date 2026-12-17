@@ -8,6 +8,8 @@ class Settings(BaseSettings):
 
     # Comma-separated venues to scan, e.g. "betfair,smarkets" (home) or "betfair" (AWS)
     venues: str = "betfair,smarkets"
+    # Comma-separated sports: football, basketball, ice_hockey, american_football
+    sports: str = "football,basketball,ice_hockey,american_football"
 
     database_url: str = "postgresql://parity:parity@localhost:5432/parity"
 
@@ -36,3 +38,7 @@ class Settings(BaseSettings):
     # already traded on Betfair (GBP). Set MIN_MATCHED=0 to switch the liquidity floor off.
     competitions_file: str = "config/competitions.txt"
     min_matched: Decimal = Decimal("5000")
+
+    def sport_list(self) -> tuple[str, ...]:
+        """SPORTS from .env as a tuple, e.g. ("football", "basketball")."""
+        return tuple(x.strip() for x in self.sports.split(",") if x.strip())

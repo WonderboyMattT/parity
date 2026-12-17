@@ -27,3 +27,8 @@ French Ligue 1
 UEFA Champions League
 UEFA Europa League
 UEFA Conference League
+
+# US sports (totals only for now; NBA name unconfirmed: no NBA game in the capture)
+NBA
+NHL
+NFL

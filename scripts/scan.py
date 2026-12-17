@@ -104,7 +104,7 @@ def build_venues(settings: Settings) -> list[object]:
     wanted = [v.strip().lower() for v in settings.venues.split(",") if v.strip()]
     builders = {
         "betfair": lambda: BetfairAdapter.from_settings(settings),
-        "smarkets": SmarketsAdapter.create,
+        "smarkets": lambda: SmarketsAdapter.create(settings.sport_list()),
         "matchbook": lambda: MatchbookAdapter.from_settings(settings),
     }
     unknown = [v for v in wanted if v not in builders]
