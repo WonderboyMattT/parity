@@ -1,0 +1,3316 @@
+{
+  "markets": [
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T18:03:39.770Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185900262",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_2_WAY"
+      },
+      "modified": "2026-12-15T18:03:58.321Z",
+      "name": "Winner (including overtime)",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T00:01:28.676Z",
+      "description": "",
+      "display_order": 95,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186165909",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "HANDICAP",
+        "param": "-2.5"
+      },
+      "modified": "2026-12-17T00:03:07.943Z",
+      "name": "Hapoel Tel-Aviv -2.5 / BC Zalgiris Kaunas +2.5 (including overtime)",
+      "slug": "handicap-hapoel-tel-aviv-minus-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T18:04:08.710Z",
+      "description": "",
+      "display_order": 96,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186110817",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "HANDICAP",
+        "param": "-2.0"
+      },
+      "modified": "2026-12-16T18:04:30.173Z",
+      "name": "Hapoel Tel-Aviv -2.0 / BC Zalgiris Kaunas +2.0 (including overtime)",
+      "slug": "handicap-hapoel-tel-aviv-minus-2.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:16.798Z",
+      "description": "",
+      "display_order": 97,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998457",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "HANDICAP",
+        "param": "-1.5"
+      },
+      "modified": "2026-12-17T00:03:07.943Z",
+      "name": "Hapoel Tel-Aviv -1.5 / BC Zalgiris Kaunas +1.5 (including overtime)",
+      "slug": "handicap-hapoel-tel-aviv-minus-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T00:01:28.676Z",
+      "description": "",
+      "display_order": 367,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186165910",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "173.5"
+      },
+      "modified": "2026-12-17T00:03:07.943Z",
+      "name": "Over/under 173.5 (including overtime)",
+      "slug": "over-under-173.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 368,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998549",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "174.0"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Over/under 174.0 (including overtime)",
+      "slug": "over-under-174.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T00:01:28.676Z",
+      "description": "",
+      "display_order": 369,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186165908",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "174.5"
+      },
+      "modified": "2026-12-17T00:03:07.943Z",
+      "name": "Over/under 174.5 (including overtime)",
+      "slug": "over-under-174.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1000,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998548",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HALF_FULL"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Half-time/full-time",
+      "slug": "half-full",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "half"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1001,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998542",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "HALF_TIME_WINNER_DNB"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "First Half Winner",
+      "slug": "first-half-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "half"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T18:03:01.706Z",
+      "description": "",
+      "display_order": 1002,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186110602",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SECOND_HALF_WINNER_DNB"
+      },
+      "modified": "2026-12-16T18:03:21.665Z",
+      "name": "Second Half Winner",
+      "slug": "second-half-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1097,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998538",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_HALF_OVER_UNDER",
+        "param": "87.0"
+      },
+      "modified": "2026-12-17T00:03:07.943Z",
+      "name": "First half over/under 87.0",
+      "slug": "first-half-over-under-87.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:13:02.577Z",
+      "description": "",
+      "display_order": 1097,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185999011",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_HALF_OVER_UNDER",
+        "param": "87.5"
+      },
+      "modified": "2026-12-16T06:13:18.490Z",
+      "name": "First half over/under 87.5",
+      "slug": "first-half-over-under-87.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T00:01:28.676Z",
+      "description": "",
+      "display_order": 1098,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186165907",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_HALF_OVER_UNDER",
+        "param": "88.0"
+      },
+      "modified": "2026-12-17T00:03:07.943Z",
+      "name": "First half over/under 88.0",
+      "slug": "first-half-over-under-88.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "half"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T00:01:28.676Z",
+      "description": "",
+      "display_order": 1099,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186165911",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_HALF_HANDICAP",
+        "param": "-1.0"
+      },
+      "modified": "2026-12-17T00:03:07.943Z",
+      "name": "First Half Hapoel Tel-Aviv -1.0 / BC Zalgiris Kaunas +1.0",
+      "slug": "first-half-handicap-hapoel-tel-aviv-minus-1.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "half"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T11:09:10.658Z",
+      "description": "",
+      "display_order": 1099,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186257153",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_HALF_HANDICAP",
+        "param": "-1.5"
+      },
+      "modified": "2026-12-17T11:09:29.400Z",
+      "name": "First Half Hapoel Tel-Aviv -1.5 / BC Zalgiris Kaunas +1.5",
+      "slug": "first-half-handicap-hapoel-tel-aviv-minus-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "half"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1100,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998546",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_HALF_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "First Half Hapoel Tel-Aviv -0.5 / BC Zalgiris Kaunas +0.5",
+      "slug": "first-half-handicap-hapoel-tel-aviv-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "quarter",
+        "winner"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1101,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998541",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "QUARTER_WINNER_DNB",
+        "param": "1"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Quarter 1 winner",
+      "slug": "quarter-1-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "quarter",
+        "winner"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1102,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998536",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "QUARTER_WINNER_DNB",
+        "param": "2"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Quarter 2 winner",
+      "slug": "quarter-2-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "quarter",
+        "winner"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1103,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998547",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "QUARTER_WINNER_DNB",
+        "param": "3"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Quarter 3 winner",
+      "slug": "quarter-3-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "quarter",
+        "winner"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1104,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998554",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "QUARTER_WINNER_DNB",
+        "param": "4"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Quarter 4 winner",
+      "slug": "quarter-4-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T18:03:01.706Z",
+      "description": "",
+      "display_order": 1150,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186110599",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SECOND_HALF_HANDICAP_OVERTIME",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-16T18:03:21.665Z",
+      "name": "Second Half Hapoel Tel-Aviv -0.5 / BC Zalgiris Kaunas +0.5 (including overtime)",
+      "slug": "second-half-handicap-hapoel-tel-aviv-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "totals"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1200,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998558",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_ODD_EVEN"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "First half odd or even score",
+      "slug": "first-half-odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "totals"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T21:27:50.013Z",
+      "description": "",
+      "display_order": 1295,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186147497",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SECOND_HALF_OVER_UNDER",
+        "param": "85.0"
+      },
+      "modified": "2026-12-16T21:28:07.301Z",
+      "name": "Second Half over/under 85.0",
+      "slug": "second-half-over-under-85.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1320,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998561",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "ODD_EVEN_OVERTIME"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Odd or even score",
+      "slug": "odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "totals"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T18:03:01.706Z",
+      "description": "",
+      "display_order": 1400,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186110600",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_ODD_EVEN"
+      },
+      "modified": "2026-12-16T18:03:21.665Z",
+      "name": "Second half odd or even score",
+      "slug": "second-half-odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "quarter"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T17:05:18.005Z",
+      "description": "",
+      "display_order": 1620,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186100029",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_QUARTER_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-16T17:05:37.704Z",
+      "name": "First quarter Hapoel Tel-Aviv -0.5 / BC Zalgiris Kaunas +0.5",
+      "slug": "first-quarter-handicap-hapoel-tel-aviv-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1650,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998563",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WIN_MARGIN",
+        "param": "6"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Winning margin 6+",
+      "slug": "win-margin-incl-overtime-6",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1651,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998537",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WIN_MARGIN",
+        "param": "11nd"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Winning margin up to 11 (including overtime, no draw)",
+      "slug": "win-margin-incl-overtime-11nd",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1652,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998551",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WIN_MARGIN",
+        "param": "26nd"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Winning margin up to 26 (including overtime, no draw)",
+      "slug": "win-margin-incl-overtime-26nd",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1665,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998550",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "QUARTER_WIN_MARGIN",
+        "param": "1"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "First quarter winning margin",
+      "slug": "first-quarter-winning-margin",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1666,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998539",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "QUARTER_WIN_MARGIN",
+        "param": "2"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Second quarter winning margin",
+      "slug": "second-quarter-winning-margin",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1667,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998560",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "QUARTER_WIN_MARGIN",
+        "param": "3"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Third quarter winning margin",
+      "slug": "third-quarter-winning-margin",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1668,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998531",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "QUARTER_WIN_MARGIN",
+        "param": "4"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Fourth quarter winning margin",
+      "slug": "fourth-quarter-winning-margin",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1690,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998545",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SCORE_RANGE",
+        "param": "181"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Points range",
+      "slug": "points-range",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "quarter"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:13:12.670Z",
+      "description": "",
+      "display_order": 1744,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185999015",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_QUARTER_OVER_UNDER",
+        "param": "44.0"
+      },
+      "modified": "2026-12-16T06:13:18.490Z",
+      "name": "First quarter over/under 44.0",
+      "slug": "first-quarter-over-under-44.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "other"
+      ],
+      "category": "other",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1750,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998534",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "GAME_TO_GO_OVERTIME"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Game to Go to Overtime",
+      "slug": "game-to-go-overtime",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "quarter"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 1800,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998553",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "QUARTER_ODD_EVEN",
+        "param": "1"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "First quarter odd or even score",
+      "slug": "first-quarter-odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "handicap"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T17:10:39.457Z",
+      "description": "",
+      "display_order": 2020,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186101061",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SECOND_QUARTER_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-16T17:11:06.544Z",
+      "name": "Second quarter Hapoel Tel-Aviv -0.5 / BC Zalgiris Kaunas +0.5",
+      "slug": "second-quarter-handicap-hapoel-tel-aviv-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "totals"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 2143,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998535",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SECOND_QUARTER_OVER_UNDER",
+        "param": "43.5"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Second quarter over/under 43.5",
+      "slug": "second-quarter-over-under-43.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 2237,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998559",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_HALF_WINNER_AND_OVER",
+        "param": "87.5"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "First half winner and over/under 87.5 points",
+      "slug": "first-half-winner-and-over-87.5-points",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "handicap"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T17:10:39.457Z",
+      "description": "",
+      "display_order": 2320,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186101062",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "THIRD_QUARTER_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-16T17:11:06.544Z",
+      "name": "Third quarter Hapoel Tel-Aviv -0.5 / BC Zalgiris Kaunas +0.5",
+      "slug": "third-quarter-handicap-hapoel-tel-aviv-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "totals"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:13:12.670Z",
+      "description": "",
+      "display_order": 2442,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185999014",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "THIRD_QUARTER_OVER_UNDER",
+        "param": "42.0"
+      },
+      "modified": "2026-12-16T06:13:18.490Z",
+      "name": "Third quarter over/under 42.0",
+      "slug": "third-quarter-over-under-42.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T21:27:50.013Z",
+      "description": "",
+      "display_order": 2486,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186147498",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SECOND_HALF_OVER_UNDER_OVERTIME",
+        "param": "86.0"
+      },
+      "modified": "2026-12-16T21:28:07.301Z",
+      "name": "Second half Over/under 86.0 (including overtime)",
+      "slug": "second-half-over-under-86.0-incl-overtime",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "handicap"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T18:04:08.710Z",
+      "description": "",
+      "display_order": 2620,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "186110816",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FOURTH_QUARTER_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-16T18:04:30.173Z",
+      "name": "Fourth quarter Hapoel Tel-Aviv -0.5 / BC Zalgiris Kaunas +0.5",
+      "slug": "fourth-quarter-handicap-hapoel-tel-aviv-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "totals"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:13:12.670Z",
+      "description": "",
+      "display_order": 2742,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185999017",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FOURTH_QUARTER_OVER_UNDER",
+        "param": "42.5"
+      },
+      "modified": "2026-12-16T06:13:18.490Z",
+      "name": "Fourth quarter over/under 42.5",
+      "slug": "fourth-quarter-over-under-42.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 2874,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998532",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_2_WAY_AND_OVER",
+        "param": "174.5"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Winner and over/under 174.5 points (including overtime)",
+      "slug": "winner-and-over-174.5-points-incl-overtime",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "popular",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 3137,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998544",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "HOME_TEAM_OVER_UNDER",
+        "param": "87.5"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "Hapoel Tel-Aviv over/under 87.5 points",
+      "slug": "hapoel-tel-aviv-over-under-87.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "quarter",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 3222,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998552",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_QUARTER_HOME_OVER_UNDER",
+        "param": "22.0"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "First quarter Hapoel Tel-Aviv over/under 22.0 points",
+      "slug": "first-quarter-hapoel-tel-aviv-over-under-22.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "popular",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 3236,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998555",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "AWAY_TEAM_OVER_UNDER",
+        "param": "86.5"
+      },
+      "modified": "2026-12-16T06:11:30.496Z",
+      "name": "BC Zalgiris Kaunas over/under 86.5 points",
+      "slug": "bc-zalgiris-kaunas-over-under-86.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:13:12.670Z",
+      "description": "",
+      "display_order": 3244,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185999016",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HOME_TEAM_OVER_UNDER",
+        "param": "44.0"
+      },
+      "modified": "2026-12-16T06:13:18.490Z",
+      "name": "First half Hapoel Tel-Aviv over/under 44.0 points",
+      "slug": "first-half-hapoel-tel-aviv-over-under-44.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 3343,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998543",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_AWAY_TEAM_OVER_UNDER",
+        "param": "43.5"
+      },
+      "modified": "2026-12-16T21:28:07.301Z",
+      "name": "First half BC Zalgiris Kaunas over/under 43.5 points",
+      "slug": "first-half-bc-zalgiris-kaunas-over-under-43.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "quarter",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:10:56.019Z",
+      "description": "",
+      "display_order": 3821,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185998533",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_QUARTER_AWAY_OVER_UNDER",
+        "param": "21.5"
+      },
+      "modified": "2026-12-16T17:05:37.704Z",
+      "name": "First quarter BC Zalgiris Kaunas over/under 21.5 points",
+      "slug": "first-quarter-bc-zalgiris-kaunas-over-under-21.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "quarter",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T06:13:12.670Z",
+      "description": "",
+      "display_order": 3822,
+      "display_type": "default",
+      "event_id": "45444844",
+      "hidden": false,
+      "id": "185999018",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "FIRST_QUARTER_AWAY_OVER_UNDER",
+        "param": "22.0"
+      },
+      "modified": "2026-12-16T06:13:18.490Z",
+      "name": "First quarter BC Zalgiris Kaunas over/under 22.0 points",
+      "slug": "first-quarter-bc-zalgiris-kaunas-over-under-22.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891022",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_2_WAY"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Winner (including overtime)",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T23:00:05.527Z",
+      "description": "",
+      "display_order": 94,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186156638",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HANDICAP",
+        "param": "-3.0"
+      },
+      "modified": "2026-12-16T23:00:20.769Z",
+      "name": "Kk Tamis -3.0 / Kk Dynamic +3.0 (including overtime)",
+      "slug": "handicap-kk-tamis-minus-3.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 95,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891032",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HANDICAP",
+        "param": "-2.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Kk Tamis -2.5 / Kk Dynamic +2.5 (including overtime)",
+      "slug": "handicap-kk-tamis-minus-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "popular"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T23:00:05.527Z",
+      "description": "",
+      "display_order": 96,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186156637",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HANDICAP",
+        "param": "-2.0"
+      },
+      "modified": "2026-12-16T23:00:20.769Z",
+      "name": "Kk Tamis -2.0 / Kk Dynamic +2.0 (including overtime)",
+      "slug": "handicap-kk-tamis-minus-2.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 362,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891015",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "171.0"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Over/under 171.0 (including overtime)",
+      "slug": "over-under-171.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:37:52.775Z",
+      "description": "",
+      "display_order": 363,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186141167",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "171.5"
+      },
+      "modified": "2026-12-16T20:38:09.631Z",
+      "name": "Over/under 171.5 (including overtime)",
+      "slug": "over-under-171.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T23:00:05.527Z",
+      "description": "",
+      "display_order": 364,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186156640",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "172.0"
+      },
+      "modified": "2026-12-16T23:00:20.769Z",
+      "name": "Over/under 172.0 (including overtime)",
+      "slug": "over-under-172.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1000,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891003",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "HALF_FULL"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Half-time/full-time",
+      "slug": "half-full",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "half"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T17:00:58.469Z",
+      "description": "",
+      "display_order": 1002,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186099049",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_WINNER_DNB"
+      },
+      "modified": "2026-12-16T17:01:16.017Z",
+      "name": "Second Half Winner",
+      "slug": "second-half-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:22:07.560Z",
+      "description": "",
+      "display_order": 1095,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186139068",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_OVER_UNDER",
+        "param": "85.0"
+      },
+      "modified": "2026-12-16T20:22:21.279Z",
+      "name": "First half over/under 85.0",
+      "slug": "first-half-over-under-85.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:37:52.775Z",
+      "description": "",
+      "display_order": 1096,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186141168",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_OVER_UNDER",
+        "param": "86.0"
+      },
+      "modified": "2026-12-16T20:38:09.631Z",
+      "name": "First half over/under 86.0",
+      "slug": "first-half-over-under-86.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T23:00:05.527Z",
+      "description": "",
+      "display_order": 1096,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186156639",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_OVER_UNDER",
+        "param": "86.5"
+      },
+      "modified": "2026-12-16T23:00:20.769Z",
+      "name": "First half over/under 86.5",
+      "slug": "first-half-over-under-86.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "half"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1099,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891004",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HANDICAP",
+        "param": "-1.0"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "First Half Kk Tamis -1.0 / Kk Dynamic +1.0",
+      "slug": "first-half-handicap-kk-tamis-minus-1.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "half"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T23:00:05.527Z",
+      "description": "",
+      "display_order": 1099,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186156635",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HANDICAP",
+        "param": "-1.5"
+      },
+      "modified": "2026-12-16T23:00:20.769Z",
+      "name": "First Half Kk Tamis -1.5 / Kk Dynamic +1.5",
+      "slug": "first-half-handicap-kk-tamis-minus-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "half"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T23:00:05.527Z",
+      "description": "",
+      "display_order": 1100,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186156636",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-16T23:00:20.769Z",
+      "name": "First Half Kk Tamis -0.5 / Kk Dynamic +0.5",
+      "slug": "first-half-handicap-kk-tamis-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "quarter",
+        "winner"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1101,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891009",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "QUARTER_WINNER_DNB",
+        "param": "1"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Quarter 1 winner",
+      "slug": "quarter-1-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "quarter",
+        "winner"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1102,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891014",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "QUARTER_WINNER_DNB",
+        "param": "2"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Quarter 2 winner",
+      "slug": "quarter-2-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "quarter",
+        "winner"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1103,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891033",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "QUARTER_WINNER_DNB",
+        "param": "3"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Quarter 3 winner",
+      "slug": "quarter-3-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "quarter",
+        "winner"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1104,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891027",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "QUARTER_WINNER_DNB",
+        "param": "4"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Quarter 4 winner",
+      "slug": "quarter-4-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T17:00:58.469Z",
+      "description": "",
+      "display_order": 1149,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186099048",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_HANDICAP_OVERTIME",
+        "param": "-1.0"
+      },
+      "modified": "2026-12-16T17:01:16.017Z",
+      "name": "Second Half Kk Tamis -1.0 / Kk Dynamic +1.0 (including overtime)",
+      "slug": "second-half-handicap-kk-tamis-minus-1.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "totals"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:37:52.775Z",
+      "description": "",
+      "display_order": 1294,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186141170",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_OVER_UNDER",
+        "param": "84.5"
+      },
+      "modified": "2026-12-16T20:38:09.631Z",
+      "name": "Second Half over/under 84.5",
+      "slug": "second-half-over-under-84.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1320,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891024",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ODD_EVEN_OVERTIME"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Odd or even score",
+      "slug": "odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "half",
+        "totals"
+      ],
+      "category": "half",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T17:00:58.469Z",
+      "description": "",
+      "display_order": 1400,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186099050",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_ODD_EVEN"
+      },
+      "modified": "2026-12-16T17:01:16.017Z",
+      "name": "Second half odd or even score",
+      "slug": "second-half-odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap",
+        "quarter"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1620,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891019",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_QUARTER_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "First quarter Kk Tamis -0.5 / Kk Dynamic +0.5",
+      "slug": "first-quarter-handicap-kk-tamis-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1650,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891030",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WIN_MARGIN",
+        "param": "6"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Winning margin 6+",
+      "slug": "win-margin-incl-overtime-6",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1651,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891011",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WIN_MARGIN",
+        "param": "11nd"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Winning margin up to 11 (including overtime, no draw)",
+      "slug": "win-margin-incl-overtime-11nd",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1652,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891016",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WIN_MARGIN",
+        "param": "26nd"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Winning margin up to 26 (including overtime, no draw)",
+      "slug": "win-margin-incl-overtime-26nd",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1665,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891008",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "QUARTER_WIN_MARGIN",
+        "param": "1"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "First quarter winning margin",
+      "slug": "first-quarter-winning-margin",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1666,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185890998",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "QUARTER_WIN_MARGIN",
+        "param": "2"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Second quarter winning margin",
+      "slug": "second-quarter-winning-margin",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1667,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891031",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "QUARTER_WIN_MARGIN",
+        "param": "3"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Third quarter winning margin",
+      "slug": "third-quarter-winning-margin",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1668,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891002",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "QUARTER_WIN_MARGIN",
+        "param": "4"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Fourth quarter winning margin",
+      "slug": "fourth-quarter-winning-margin",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1690,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891012",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SCORE_RANGE",
+        "param": "181"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Points range",
+      "slug": "points-range",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "quarter"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:22:07.560Z",
+      "description": "",
+      "display_order": 1742,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186139071",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_QUARTER_OVER_UNDER",
+        "param": "42.5"
+      },
+      "modified": "2026-12-16T20:22:21.279Z",
+      "name": "First quarter over/under 42.5",
+      "slug": "first-quarter-over-under-42.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "quarter"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1743,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891028",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_QUARTER_OVER_UNDER",
+        "param": "43.0"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "First quarter over/under 43.0",
+      "slug": "first-quarter-over-under-43.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "other"
+      ],
+      "category": "other",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 1750,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891017",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "GAME_TO_GO_OVERTIME"
+      },
+      "modified": "2026-12-17T05:00:40.516Z",
+      "name": "Game to Go to Overtime",
+      "slug": "game-to-go-overtime",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "handicap"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 2020,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891000",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_QUARTER_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Second quarter Kk Tamis -0.5 / Kk Dynamic +0.5",
+      "slug": "second-quarter-handicap-kk-tamis-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "totals"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 2142,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891026",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_QUARTER_OVER_UNDER",
+        "param": "42.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Second quarter over/under 42.5",
+      "slug": "second-quarter-over-under-42.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 2235,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891018",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_WINNER_AND_OVER",
+        "param": "85.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "First half winner and over/under 85.5 points",
+      "slug": "first-half-winner-and-over-85.5-points",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "handicap"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 2320,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891013",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "THIRD_QUARTER_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Third quarter Kk Tamis -0.5 / Kk Dynamic +0.5",
+      "slug": "third-quarter-handicap-kk-tamis-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "totals"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 2441,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891005",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "THIRD_QUARTER_OVER_UNDER",
+        "param": "41.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Third quarter over/under 41.5",
+      "slug": "third-quarter-over-under-41.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "totals"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:37:52.775Z",
+      "description": "",
+      "display_order": 2442,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186141165",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "THIRD_QUARTER_OVER_UNDER",
+        "param": "42.0"
+      },
+      "modified": "2026-12-16T20:38:09.631Z",
+      "name": "Third quarter over/under 42.0",
+      "slug": "third-quarter-over-under-42.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:37:52.775Z",
+      "description": "",
+      "display_order": 2485,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186141166",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "SECOND_HALF_OVER_UNDER_OVERTIME",
+        "param": "85.5"
+      },
+      "modified": "2026-12-16T20:38:09.631Z",
+      "name": "Second half Over/under 85.5 (including overtime)",
+      "slug": "second-half-over-under-85.5-incl-overtime",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "handicap"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 2620,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891007",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FOURTH_QUARTER_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Fourth quarter Kk Tamis -0.5 / Kk Dynamic +0.5",
+      "slug": "fourth-quarter-handicap-kk-tamis-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "totals"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:37:52.775Z",
+      "description": "",
+      "display_order": 2742,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186141169",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FOURTH_QUARTER_OVER_UNDER",
+        "param": "42.5"
+      },
+      "modified": "2026-12-16T20:38:09.631Z",
+      "name": "Fourth quarter over/under 42.5",
+      "slug": "fourth-quarter-over-under-42.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "quarter",
+        "totals"
+      ],
+      "category": "quarter",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 2742,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891006",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FOURTH_QUARTER_OVER_UNDER",
+        "param": "42.0"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Fourth quarter over/under 42.0",
+      "slug": "fourth-quarter-over-under-42.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 2870,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891020",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_2_WAY_AND_OVER",
+        "param": "170.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "Winner and over/under 170.5 points (including overtime)",
+      "slug": "winner-and-over-170.5-points-incl-overtime",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:37:52.775Z",
+      "description": "",
+      "display_order": 2871,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186141171",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_2_WAY_AND_OVER",
+        "param": "171.5"
+      },
+      "modified": "2026-12-16T20:38:09.631Z",
+      "name": "Winner and over/under 171.5 points (including overtime)",
+      "slug": "winner-and-over-171.5-points-incl-overtime",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "quarter",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 3221,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185890999",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_QUARTER_HOME_OVER_UNDER",
+        "param": "21.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "First quarter Kk Tamis over/under 21.5 points",
+      "slug": "first-quarter-kk-tamis-over-under-21.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 3243,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891034",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HOME_TEAM_OVER_UNDER",
+        "param": "43.5"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "First half Kk Tamis over/under 43.5 points",
+      "slug": "first-half-kk-tamis-over-under-43.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:22:07.560Z",
+      "description": "",
+      "display_order": 3243,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186139072",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_HOME_TEAM_OVER_UNDER",
+        "param": "43.0"
+      },
+      "modified": "2026-12-16T20:22:21.279Z",
+      "name": "First half Kk Tamis over/under 43.0 points",
+      "slug": "first-half-kk-tamis-over-under-43.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:37:52.775Z",
+      "description": "",
+      "display_order": 3342,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "186141172",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_AWAY_TEAM_OVER_UNDER",
+        "param": "42.5"
+      },
+      "modified": "2026-12-16T20:38:09.631Z",
+      "name": "First half Kk Dynamic over/under 42.5 points",
+      "slug": "first-half-kk-dynamic-over-under-42.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "half",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 3342,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185891021",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_HALF_AWAY_TEAM_OVER_UNDER",
+        "param": "42.0"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "First half Kk Dynamic over/under 42.0 points",
+      "slug": "first-half-kk-dynamic-over-under-42.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "quarter",
+        "teams"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T17:02:35.381Z",
+      "description": "",
+      "display_order": 3821,
+      "display_type": "default",
+      "event_id": "45501763",
+      "hidden": false,
+      "id": "185890996",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "FIRST_QUARTER_AWAY_OVER_UNDER",
+        "param": "21.0"
+      },
+      "modified": "2026-12-15T17:03:08.318Z",
+      "name": "First quarter Kk Dynamic over/under 21.0 points",
+      "slug": "first-quarter-kk-dynamic-over-under-21.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "popular"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T12:21:55.529Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45507658",
+      "hidden": false,
+      "id": "186266840",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_2_WAY"
+      },
+      "modified": "2026-12-17T12:22:05.208Z",
+      "name": "Winner (including overtime)",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "popular"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T12:21:55.529Z",
+      "description": "",
+      "display_order": 341,
+      "display_type": "default",
+      "event_id": "45507658",
+      "hidden": false,
+      "id": "186266841",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "OVER_UNDER",
+        "param": "160.5"
+      },
+      "modified": "2026-12-17T12:22:05.208Z",
+      "name": "Over/under 160.5 (including overtime)",
+      "slug": "over-under-160.5",
+      "state": "open",
+      "winner_count": 1
+    }
+  ]
+}

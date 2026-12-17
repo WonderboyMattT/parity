@@ -1,0 +1,295 @@
+[
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "lastMatchTime": "2026-12-16T21:29:59.676Z",
+    "marketId": "1.266996691",
+    "numberOfActiveRunners": 2,
+    "numberOfRunners": 2,
+    "numberOfWinners": 1,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.78,
+              "size": 11.05
+            },
+            {
+              "price": 1.58,
+              "size": 310.36
+            },
+            {
+              "price": 1.45,
+              "size": 45.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.32,
+              "size": 57.87
+            },
+            {
+              "price": 2.34,
+              "size": 99.75
+            },
+            {
+              "price": 3.25,
+              "size": 27.91
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "lastPriceTraded": 1.42,
+        "selectionId": 46208814,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.76,
+              "size": 64.61
+            },
+            {
+              "price": 1.75,
+              "size": 11.51
+            },
+            {
+              "price": 1.74,
+              "size": 134.15
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.7,
+              "size": 190.19
+            },
+            {
+              "price": 3.25,
+              "size": 20.08
+            },
+            {
+              "price": 1000.0,
+              "size": 7.25
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "lastPriceTraded": 1.33,
+        "selectionId": 106130730,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "SUSPENDED",
+    "totalAvailable": 1880.91,
+    "totalMatched": 2021.56,
+    "version": 7834578051
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "lastMatchTime": "2026-12-17T12:50:03.547Z",
+    "marketId": "1.267003143",
+    "numberOfActiveRunners": 2,
+    "numberOfRunners": 2,
+    "numberOfWinners": 1,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.23,
+              "size": 560.52
+            },
+            {
+              "price": 1.22,
+              "size": 55.54
+            },
+            {
+              "price": 1.21,
+              "size": 50.26
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.24,
+              "size": 165.81
+            },
+            {
+              "price": 1.25,
+              "size": 20.02
+            },
+            {
+              "price": 1.26,
+              "size": 14.53
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "lastPriceTraded": 1.24,
+        "selectionId": 2451050,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 5.1,
+              "size": 40.28
+            },
+            {
+              "price": 4.7,
+              "size": 10.57
+            },
+            {
+              "price": 4.2,
+              "size": 80.07
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 5.3,
+              "size": 128.19
+            },
+            {
+              "price": 5.6,
+              "size": 24.83
+            },
+            {
+              "price": 6.0,
+              "size": 14.19
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "lastPriceTraded": 5.3,
+        "selectionId": 64293513,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 4822.2,
+    "totalMatched": 2634.6,
+    "version": 7834382490
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "lastMatchTime": "2026-12-17T12:17:54.821Z",
+    "marketId": "1.267003148",
+    "numberOfActiveRunners": 2,
+    "numberOfRunners": 2,
+    "numberOfWinners": 1,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 5.5,
+              "size": 200.39
+            },
+            {
+              "price": 3.55,
+              "size": 11.36
+            },
+            {
+              "price": 1.1,
+              "size": 17.62
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 55.0,
+              "size": 18.96
+            },
+            {
+              "price": 960.0,
+              "size": 3.66
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "lastPriceTraded": 6.0,
+        "selectionId": 12860276,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.15,
+              "size": 14.58
+            },
+            {
+              "price": 1.03,
+              "size": 185.47
+            },
+            {
+              "price": 1.02,
+              "size": 603.19
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.22,
+              "size": 904.91
+            },
+            {
+              "price": 1.28,
+              "size": 23.54
+            },
+            {
+              "price": 1.39,
+              "size": 12.63
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "lastPriceTraded": 1.19,
+        "selectionId": 12737432,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 3456.29,
+    "totalMatched": 18.65,
+    "version": 7834382492
+  }
+]

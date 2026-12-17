@@ -1,0 +1,14 @@
+[
+  {
+    "marketCount": 58,
+    "marketType": "MATCH_ODDS"
+  },
+  {
+    "marketCount": 58,
+    "marketType": "HANDICAP"
+  },
+  {
+    "marketCount": 58,
+    "marketType": "COMBINED_TOTAL"
+  }
+]

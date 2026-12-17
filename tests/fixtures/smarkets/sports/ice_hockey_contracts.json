@@ -1,0 +1,1432 @@
+{
+  "contracts": [
+    {
+      "competitor_id": 154214,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037509",
+      "info": {},
+      "market_id": "185697020",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Vitkovice",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153265,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037510",
+      "info": {},
+      "market_id": "185697020",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Rytiri Kladno",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037511",
+      "info": {},
+      "market_id": "185697021",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "Under 2.5 goals",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037512",
+      "info": {},
+      "market_id": "185697021",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "Over 2.5 goals",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ODD"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037513",
+      "info": {},
+      "market_id": "185697022",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "Odd",
+      "outcome_timestamp": null,
+      "slug": "odd",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EVEN"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037514",
+      "info": {},
+      "market_id": "185697022",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "Even",
+      "outcome_timestamp": null,
+      "slug": "even",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 154214,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037515",
+      "info": {},
+      "market_id": "185697023",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Vitkovice",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "511037517",
+      "info": {},
+      "market_id": "185697023",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "Draw",
+      "outcome_timestamp": null,
+      "slug": "draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153265,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037516",
+      "info": {},
+      "market_id": "185697023",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Rytiri Kladno",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 154214,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037518",
+      "info": {},
+      "market_id": "185697024",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Vitkovice",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153265,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037519",
+      "info": {},
+      "market_id": "185697024",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Rytiri Kladno",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 154214,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037520",
+      "info": {},
+      "market_id": "185697025",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Vitkovice -0.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153265,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037521",
+      "info": {},
+      "market_id": "185697025",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Rytiri Kladno +0.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 154214,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037522",
+      "info": {},
+      "market_id": "185697026",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Vitkovice",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153265,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037523",
+      "info": {},
+      "market_id": "185697026",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Rytiri Kladno",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 154214,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037524",
+      "info": {},
+      "market_id": "185697027",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Vitkovice",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NO_GOAL"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "511037526",
+      "info": {},
+      "market_id": "185697027",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "No goal",
+      "outcome_timestamp": null,
+      "slug": "no-goal",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153265,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037525",
+      "info": {},
+      "market_id": "185697027",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Rytiri Kladno",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037527",
+      "info": {},
+      "market_id": "185697028",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "Under 2.5 goals",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037528",
+      "info": {},
+      "market_id": "185697028",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "Over 2.5 goals",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 154214,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037529",
+      "info": {},
+      "market_id": "185697029",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Vitkovice +0.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153265,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037530",
+      "info": {},
+      "market_id": "185697029",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Rytiri Kladno -0.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037531",
+      "info": {},
+      "market_id": "185697030",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "Under 4.5 goals",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037532",
+      "info": {},
+      "market_id": "185697030",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "Over 4.5 goals",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 154214,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037533",
+      "info": {},
+      "market_id": "185697031",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Vitkovice +1.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153265,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037534",
+      "info": {},
+      "market_id": "185697031",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Rytiri Kladno -1.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 154214,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037535",
+      "info": {},
+      "market_id": "185697032",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Vitkovice",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153265,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T16:31:17.710Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511037536",
+      "info": {},
+      "market_id": "185697032",
+      "modified": "2026-12-14T16:31:17.710Z",
+      "name": "HC Rytiri Kladno",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152932,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T19:23:22.659Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511096661",
+      "info": {},
+      "market_id": "185722079",
+      "modified": "2026-12-14T19:23:22.659Z",
+      "name": "Karpat Oulu",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW"
+      },
+      "created": "2026-12-14T19:23:22.659Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "511096663",
+      "info": {},
+      "market_id": "185722079",
+      "modified": "2026-12-14T19:23:22.659Z",
+      "name": "Draw",
+      "outcome_timestamp": null,
+      "slug": "draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 7076475,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T19:23:22.659Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511096662",
+      "info": {},
+      "market_id": "185722079",
+      "modified": "2026-12-14T19:23:22.659Z",
+      "name": "Kiekko-Espoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ODD"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097747",
+      "info": {},
+      "market_id": "185722590",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Odd",
+      "outcome_timestamp": null,
+      "slug": "odd",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EVEN"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097748",
+      "info": {},
+      "market_id": "185722590",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Even",
+      "outcome_timestamp": null,
+      "slug": "even",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097749",
+      "info": {},
+      "market_id": "185722591",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Under 2.5 goals",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097750",
+      "info": {},
+      "market_id": "185722591",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Over 2.5 goals",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152932,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097751",
+      "info": {},
+      "market_id": "185722592",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Karpat Oulu",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 7076475,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097752",
+      "info": {},
+      "market_id": "185722592",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Kiekko-Espoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152932,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097753",
+      "info": {},
+      "market_id": "185722593",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Karpat Oulu +0.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 7076475,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097754",
+      "info": {},
+      "market_id": "185722593",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Kiekko-Espoo -0.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152932,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097755",
+      "info": {},
+      "market_id": "185722594",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Karpat Oulu",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 7076475,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097756",
+      "info": {},
+      "market_id": "185722594",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Kiekko-Espoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097757",
+      "info": {},
+      "market_id": "185722595",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Under 5.0 goals",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097758",
+      "info": {},
+      "market_id": "185722595",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Over 5.0 goals",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152932,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097759",
+      "info": {},
+      "market_id": "185722596",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Karpat Oulu",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NO_GOAL"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "511097761",
+      "info": {},
+      "market_id": "185722596",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "No goal",
+      "outcome_timestamp": null,
+      "slug": "no-goal",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 7076475,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097760",
+      "info": {},
+      "market_id": "185722596",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Kiekko-Espoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152932,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097762",
+      "info": {},
+      "market_id": "185722597",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Karpat Oulu -0.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 7076475,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097763",
+      "info": {},
+      "market_id": "185722597",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Kiekko-Espoo +0.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152932,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097764",
+      "info": {},
+      "market_id": "185722598",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Karpat Oulu",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 7076475,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097765",
+      "info": {},
+      "market_id": "185722598",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Kiekko-Espoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097766",
+      "info": {},
+      "market_id": "185722599",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Under 2.5 goals",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097767",
+      "info": {},
+      "market_id": "185722599",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Over 2.5 goals",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152932,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097768",
+      "info": {},
+      "market_id": "185722600",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Karpat Oulu -1.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 7076475,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097769",
+      "info": {},
+      "market_id": "185722600",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Kiekko-Espoo +1.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152932,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511097770",
+      "info": {},
+      "market_id": "185722601",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Karpat Oulu",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 7076475,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-14T19:27:56.006Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511097771",
+      "info": {},
+      "market_id": "185722601",
+      "modified": "2026-12-14T19:27:56.006Z",
+      "name": "Kiekko-Espoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152925,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-15T19:28:37.621Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551475",
+      "info": {},
+      "market_id": "185918029",
+      "modified": "2026-12-15T19:28:37.621Z",
+      "name": "Ilves Tampere",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW"
+      },
+      "created": "2026-12-15T19:28:37.621Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "511551477",
+      "info": {},
+      "market_id": "185918029",
+      "modified": "2026-12-15T19:28:37.621Z",
+      "name": "Draw",
+      "outcome_timestamp": null,
+      "slug": "draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153604,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-15T19:28:37.621Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551476",
+      "info": {},
+      "market_id": "185918029",
+      "modified": "2026-12-15T19:28:37.621Z",
+      "name": "KooKoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152925,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551618",
+      "info": {},
+      "market_id": "185918094",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Ilves Tampere -1.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153604,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551619",
+      "info": {},
+      "market_id": "185918094",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "KooKoo +1.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152925,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551620",
+      "info": {},
+      "market_id": "185918095",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Ilves Tampere",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153604,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551621",
+      "info": {},
+      "market_id": "185918095",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "KooKoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551622",
+      "info": {},
+      "market_id": "185918096",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Under 5.5 goals",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551623",
+      "info": {},
+      "market_id": "185918096",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Over 5.5 goals",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152925,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551624",
+      "info": {},
+      "market_id": "185918097",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Ilves Tampere",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153604,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551625",
+      "info": {},
+      "market_id": "185918097",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "KooKoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551626",
+      "info": {},
+      "market_id": "185918098",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Under 3.5 goals",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551627",
+      "info": {},
+      "market_id": "185918098",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Over 3.5 goals",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152925,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551628",
+      "info": {},
+      "market_id": "185918099",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Ilves Tampere -2.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153604,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551629",
+      "info": {},
+      "market_id": "185918099",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "KooKoo +2.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ODD"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551630",
+      "info": {},
+      "market_id": "185918100",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Odd",
+      "outcome_timestamp": null,
+      "slug": "odd",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EVEN"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551631",
+      "info": {},
+      "market_id": "185918100",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Even",
+      "outcome_timestamp": null,
+      "slug": "even",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152925,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551632",
+      "info": {},
+      "market_id": "185918101",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Ilves Tampere",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153604,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551633",
+      "info": {},
+      "market_id": "185918101",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "KooKoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152925,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551634",
+      "info": {},
+      "market_id": "185918102",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Ilves Tampere",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153604,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551635",
+      "info": {},
+      "market_id": "185918102",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "KooKoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551636",
+      "info": {},
+      "market_id": "185918103",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Under 1.5 goals",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551637",
+      "info": {},
+      "market_id": "185918103",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Over 1.5 goals",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152925,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551638",
+      "info": {},
+      "market_id": "185918104",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Ilves Tampere",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NO_GOAL"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "511551640",
+      "info": {},
+      "market_id": "185918104",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "No goal",
+      "outcome_timestamp": null,
+      "slug": "no-goal",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153604,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551639",
+      "info": {},
+      "market_id": "185918104",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "KooKoo",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 152925,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511551641",
+      "info": {},
+      "market_id": "185918105",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "Ilves Tampere -3.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 153604,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-15T19:29:03.078Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511551642",
+      "info": {},
+      "market_id": "185918105",
+      "modified": "2026-12-15T19:29:03.078Z",
+      "name": "KooKoo +3.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    }
+  ]
+}

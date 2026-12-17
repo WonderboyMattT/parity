@@ -1,0 +1,1095 @@
+{
+  "markets": [
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "popular",
+        "bet_builder"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T18:31:34.181Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "185905853",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_2_WAY"
+      },
+      "modified": "2026-12-15T18:32:12.344Z",
+      "name": "Match winner",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "set",
+        "bet_builder"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T08:00:17.686Z",
+      "description": "",
+      "display_order": 100,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186231517",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "CORRECT_SCORE"
+      },
+      "modified": "2026-12-17T08:00:29.822Z",
+      "name": "Set betting",
+      "slug": "set-betting",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "set",
+        "bet_builder"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:02:32.862Z",
+      "description": "",
+      "display_order": 201,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186136373",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_SET",
+        "param": "1"
+      },
+      "modified": "2026-12-16T20:03:15.675Z",
+      "name": "Set 1 winner",
+      "slug": "set-1-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "game",
+        "bet_builder"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:02:32.862Z",
+      "description": "",
+      "display_order": 321,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186136377",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "GAMES_OVER_UNDER",
+        "param": "21.5"
+      },
+      "modified": "2026-12-16T20:03:15.675Z",
+      "name": "Over/under 21.5",
+      "slug": "over-under-21.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "game",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "game",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:02:32.862Z",
+      "description": "",
+      "display_order": 717,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186136372",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "HANDICAP",
+        "param": "-3.5"
+      },
+      "modified": "2026-12-16T20:03:15.675Z",
+      "name": "Santiago Rodriguez Taverna -3.5 / Federico Aguilar Cardozo +3.5 games",
+      "slug": "handicap-santiago-rodriguez-taverna-minus-3.5-games",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "set",
+        "bet_builder"
+      ],
+      "category": "set",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:02:32.863Z",
+      "description": "",
+      "display_order": 809,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186136382",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SETS_HANDICAP",
+        "param": "-1.5"
+      },
+      "modified": "2026-12-16T20:03:15.675Z",
+      "name": "Santiago Rodriguez Taverna -1.5 / Federico Aguilar Cardozo +1.5 sets",
+      "slug": "handicap-santiago-rodriguez-taverna-minus-1.5-sets",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "other",
+        "players",
+        "bet_builder"
+      ],
+      "category": "other",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T08:00:17.686Z",
+      "description": "",
+      "display_order": 900,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186231522",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PLAYER_A_TO_WIN_A_SET"
+      },
+      "modified": "2026-12-17T08:00:29.822Z",
+      "name": "Santiago Rodriguez Taverna to win at least one set",
+      "slug": "santiago-rodriguez-taverna-to-win-at-least-one-set",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "other",
+        "players",
+        "bet_builder"
+      ],
+      "category": "other",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T08:00:17.686Z",
+      "description": "",
+      "display_order": 910,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186231521",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PLAYER_B_TO_WIN_A_SET"
+      },
+      "modified": "2026-12-17T08:00:29.822Z",
+      "name": "Federico Aguilar Cardozo to win at least one set",
+      "slug": "federico-aguilar-cardozo-to-win-at-least-one-set",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "set",
+        "bet_builder"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:02:32.862Z",
+      "description": "",
+      "display_order": 1010,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186136370",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SET_CORRECT_SCORE",
+        "param": "1"
+      },
+      "modified": "2026-12-16T20:03:15.675Z",
+      "name": "Correct score Set 1",
+      "slug": "correct-score-set-1",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "game",
+        "bet_builder"
+      ],
+      "category": "game",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T08:00:17.686Z",
+      "description": "",
+      "display_order": 1100,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186231516",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "ODD_EVEN"
+      },
+      "modified": "2026-12-17T08:00:29.822Z",
+      "name": "Odd or even games",
+      "slug": "odd-or-even-games",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "set"
+      ],
+      "category": "set",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T08:00:17.686Z",
+      "description": "",
+      "display_order": 1200,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186231520",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "ANY_SET_TO_NIL"
+      },
+      "modified": "2026-12-17T08:00:29.822Z",
+      "name": "Any set to nil",
+      "slug": "any-set-to-nil",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "set",
+        "bet_builder"
+      ],
+      "category": "set",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T08:00:17.686Z",
+      "description": "",
+      "display_order": 1300,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186231518",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "EXACT_SETS",
+        "param": "3"
+      },
+      "modified": "2026-12-17T08:00:29.822Z",
+      "name": "Exact sets best of 3",
+      "slug": "exact-sets-best-of-3",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "game",
+        "bet_builder"
+      ],
+      "category": "game",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T08:00:17.686Z",
+      "description": "",
+      "display_order": 1421,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186231519",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_AND_OVER",
+        "param": "21.5"
+      },
+      "modified": "2026-12-17T08:00:29.822Z",
+      "name": "Winner and over/under 21.5 games",
+      "slug": "winner-and-over-21.5-games",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "players",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T08:00:17.686Z",
+      "description": "",
+      "display_order": 1512,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186231514",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PLAYER_A_TOTAL_GAMES",
+        "param": "12.5"
+      },
+      "modified": "2026-12-17T08:00:29.822Z",
+      "name": "Santiago Rodriguez Taverna over/under 12.5 games",
+      "slug": "santiago-rodriguez-taverna-over-under-12.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "players",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T08:00:17.686Z",
+      "description": "",
+      "display_order": 1611,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186231515",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PLAYER_B_TOTAL_GAMES",
+        "param": "11.5"
+      },
+      "modified": "2026-12-17T08:00:29.822Z",
+      "name": "Federico Aguilar Cardozo over/under 11.5 games",
+      "slug": "federico-aguilar-cardozo-over-under-11.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "set",
+        "bet_builder"
+      ],
+      "category": "set",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:02:32.862Z",
+      "description": "",
+      "display_order": 1719,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186136378",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SET_ONE_HANDICAP",
+        "param": "-1.5"
+      },
+      "modified": "2026-12-16T20:03:15.675Z",
+      "name": "Set 1 Santiago Rodriguez Taverna -1.5 / Federico Aguilar Cardozo +1.5 games",
+      "slug": "set-1-handicap-santiago-rodriguez-taverna-minus-1.5-games",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "set",
+        "bet_builder"
+      ],
+      "category": "set",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T20:02:32.862Z",
+      "description": "",
+      "display_order": 2209,
+      "display_type": "default",
+      "event_id": "45504337",
+      "hidden": false,
+      "id": "186136376",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SET_ONE_OVER_UNDER",
+        "param": "9.5"
+      },
+      "modified": "2026-12-16T20:03:15.675Z",
+      "name": "Set 1 over/under 9.5",
+      "slug": "set-1-over-under-9.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "popular",
+        "bet_builder"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T17:43:18.591Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186106885",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_2_WAY"
+      },
+      "modified": "2026-12-16T17:43:42.291Z",
+      "name": "Match winner",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "set",
+        "bet_builder"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T06:40:20.741Z",
+      "description": "",
+      "display_order": 100,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186223737",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "CORRECT_SCORE"
+      },
+      "modified": "2026-12-17T06:40:57.639Z",
+      "name": "Set betting",
+      "slug": "set-betting",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "set",
+        "bet_builder"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T18:40:17.057Z",
+      "description": "",
+      "display_order": 201,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186119233",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_SET",
+        "param": "1"
+      },
+      "modified": "2026-12-16T18:41:07.174Z",
+      "name": "Set 1 winner",
+      "slug": "set-1-winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "game",
+        "bet_builder"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T00:35:23.981Z",
+      "description": "",
+      "display_order": 322,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186175499",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "GAMES_OVER_UNDER",
+        "param": "22.0"
+      },
+      "modified": "2026-12-17T00:36:59.324Z",
+      "name": "Over/under 22.0",
+      "slug": "over-under-22.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "game",
+        "bet_builder",
+        "popular"
+      ],
+      "category": "game",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T23:41:40.512Z",
+      "description": "",
+      "display_order": 718,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186161514",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "HANDICAP",
+        "param": "-2.5"
+      },
+      "modified": "2026-12-17T00:20:27.976Z",
+      "name": "Jessika Ponchet -2.5 / Anna-Lena Friedsam +2.5 games",
+      "slug": "handicap-jessika-ponchet-minus-2.5-games",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "set",
+        "bet_builder"
+      ],
+      "category": "set",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T18:40:17.057Z",
+      "description": "",
+      "display_order": 809,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186119231",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SETS_HANDICAP",
+        "param": "-1.5"
+      },
+      "modified": "2026-12-16T18:41:07.174Z",
+      "name": "Jessika Ponchet -1.5 / Anna-Lena Friedsam +1.5 sets",
+      "slug": "handicap-jessika-ponchet-minus-1.5-sets",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "other",
+        "players",
+        "bet_builder"
+      ],
+      "category": "other",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T06:40:20.741Z",
+      "description": "",
+      "display_order": 900,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186223733",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PLAYER_A_TO_WIN_A_SET"
+      },
+      "modified": "2026-12-17T06:40:57.639Z",
+      "name": "Jessika Ponchet to win at least one set",
+      "slug": "jessika-ponchet-to-win-at-least-one-set",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "other",
+        "players",
+        "bet_builder"
+      ],
+      "category": "other",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T06:40:20.741Z",
+      "description": "",
+      "display_order": 910,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186223736",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PLAYER_B_TO_WIN_A_SET"
+      },
+      "modified": "2026-12-17T06:40:57.639Z",
+      "name": "Anna-Lena Friedsam to win at least one set",
+      "slug": "anna-lena-friedsam-to-win-at-least-one-set",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "set",
+        "bet_builder"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T18:40:17.057Z",
+      "description": "",
+      "display_order": 1010,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186119236",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SET_CORRECT_SCORE",
+        "param": "1"
+      },
+      "modified": "2026-12-16T18:41:07.174Z",
+      "name": "Correct score Set 1",
+      "slug": "correct-score-set-1",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "game",
+        "bet_builder"
+      ],
+      "category": "game",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T06:40:20.741Z",
+      "description": "",
+      "display_order": 1100,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186223732",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "ODD_EVEN"
+      },
+      "modified": "2026-12-17T06:40:57.639Z",
+      "name": "Odd or even games",
+      "slug": "odd-or-even-games",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "set"
+      ],
+      "category": "set",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T06:40:20.741Z",
+      "description": "",
+      "display_order": 1200,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186223735",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "ANY_SET_TO_NIL"
+      },
+      "modified": "2026-12-17T06:40:57.639Z",
+      "name": "Any set to nil",
+      "slug": "any-set-to-nil",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "set",
+        "bet_builder"
+      ],
+      "category": "set",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T06:40:20.741Z",
+      "description": "",
+      "display_order": 1300,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186223731",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "EXACT_SETS",
+        "param": "3"
+      },
+      "modified": "2026-12-17T06:40:57.639Z",
+      "name": "Exact sets best of 3",
+      "slug": "exact-sets-best-of-3",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "game",
+        "bet_builder"
+      ],
+      "category": "game",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T06:40:20.741Z",
+      "description": "",
+      "display_order": 1422,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186223738",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_AND_OVER",
+        "param": "22.5"
+      },
+      "modified": "2026-12-17T06:40:57.639Z",
+      "name": "Winner and over/under 22.5 games",
+      "slug": "winner-and-over-22.5-games",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "players",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T06:40:20.741Z",
+      "description": "",
+      "display_order": 1512,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186223734",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PLAYER_A_TOTAL_GAMES",
+        "param": "12.5"
+      },
+      "modified": "2026-12-17T06:40:57.639Z",
+      "name": "Jessika Ponchet over/under 12.5 games",
+      "slug": "jessika-ponchet-over-under-12.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals",
+        "players",
+        "bet_builder"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T06:40:20.741Z",
+      "description": "",
+      "display_order": 1612,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186223730",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PLAYER_B_TOTAL_GAMES",
+        "param": "12.0"
+      },
+      "modified": "2026-12-17T06:40:57.639Z",
+      "name": "Anna-Lena Friedsam over/under 12.0 games",
+      "slug": "anna-lena-friedsam-over-under-12.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "set",
+        "bet_builder"
+      ],
+      "category": "set",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-17T00:18:57.028Z",
+      "description": "",
+      "display_order": 1719,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186169255",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SET_ONE_HANDICAP",
+        "param": "-1.5"
+      },
+      "modified": "2026-12-17T00:20:27.976Z",
+      "name": "Set 1 Jessika Ponchet -1.5 / Anna-Lena Friedsam +1.5 games",
+      "slug": "set-1-handicap-jessika-ponchet-minus-1.5-games",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "set",
+        "bet_builder"
+      ],
+      "category": "set",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T18:40:17.057Z",
+      "description": "",
+      "display_order": 2209,
+      "display_type": "default",
+      "event_id": "45506098",
+      "hidden": false,
+      "id": "186119234",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "SET_ONE_OVER_UNDER",
+        "param": "9.5"
+      },
+      "modified": "2026-12-16T18:41:07.174Z",
+      "name": "Set 1 over/under 9.5",
+      "slug": "set-1-over-under-9.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner",
+        "popular",
+        "bet_builder"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-16T21:41:23.535Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45506116",
+      "hidden": false,
+      "id": "186149329",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_2_WAY"
+      },
+      "modified": "2026-12-16T22:46:28.747Z",
+      "name": "Match winner",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    }
+  ]
+}

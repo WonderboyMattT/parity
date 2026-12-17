@@ -1,0 +1,1168 @@
+{
+  "markets": [
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "winner"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918095",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_2_WAY"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Winner (including overtime & shootout)",
+      "slug": "winner-overtime-shootout",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:28:37.615Z",
+      "description": "",
+      "display_order": 1,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918029",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_3_WAY"
+      },
+      "modified": "2026-12-15T19:28:37.718Z",
+      "name": "Winner (only regular time)",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "other"
+      ],
+      "category": "other",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 351,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918104",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "NEXT_GOAL",
+        "param": "1"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Team to score first goal",
+      "slug": "team-to-score-first-goal",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 443,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918098",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "RT_HOME_TEAM_OVER_UNDER",
+        "param": "3.5"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Regular time Ilves Tampere over/under 3.5",
+      "slug": "regular-time-ilves-tampere-over-under-3.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 461,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918103",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "RT_AWAY_TEAM_OVER_UNDER",
+        "param": "1.5"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Regular time KooKoo over/under 1.5",
+      "slug": "regular-time-kookoo-over-under-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 497,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918105",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "REGULAR_TIME_HANDICAP",
+        "param": "-3.5"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Regular time Ilves Tampere -3.5 / KooKoo +3.5",
+      "slug": "regular-time-handicap-ilves-tampere-minus-3.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 498,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918099",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "REGULAR_TIME_HANDICAP",
+        "param": "-2.5"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Regular time Ilves Tampere -2.5 / KooKoo +2.5",
+      "slug": "regular-time-handicap-ilves-tampere-minus-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 499,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918094",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "REGULAR_TIME_HANDICAP",
+        "param": "-1.5"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Regular time Ilves Tampere -1.5 / KooKoo +1.5",
+      "slug": "regular-time-handicap-ilves-tampere-minus-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 605,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918096",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "REGULAR_TIME_OVER_UNDER",
+        "param": "5.5"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Regular time over/under 5.5",
+      "slug": "regular-time-over-under-5.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 750,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918100",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ODD_EVEN"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Odd or even score",
+      "slug": "odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 811,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918102",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PERIOD_WINNER_DNB",
+        "param": "1"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "First period draw no bet",
+      "slug": "first-period-draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 812,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918101",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PERIOD_WINNER_DNB",
+        "param": "2"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Second period draw no bet",
+      "slug": "second-period-draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-15T19:29:03.072Z",
+      "description": "",
+      "display_order": 813,
+      "display_type": "default",
+      "event_id": "45425185",
+      "hidden": false,
+      "id": "185918097",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PERIOD_WINNER_DNB",
+        "param": "3"
+      },
+      "modified": "2026-12-15T19:29:03.174Z",
+      "name": "Third period draw no bet",
+      "slug": "third-period-draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "winner"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.998Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722592",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_2_WAY"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Winner (including overtime & shootout)",
+      "slug": "winner-overtime-shootout",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:23:22.653Z",
+      "description": "",
+      "display_order": 1,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722079",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "WINNER_3_WAY"
+      },
+      "modified": "2026-12-14T19:23:22.746Z",
+      "name": "Winner (only regular time)",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "other"
+      ],
+      "category": "other",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.999Z",
+      "description": "",
+      "display_order": 351,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722596",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "NEXT_GOAL",
+        "param": "1"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Team to score first goal",
+      "slug": "team-to-score-first-goal",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.998Z",
+      "description": "",
+      "display_order": 442,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722591",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "RT_HOME_TEAM_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Regular time Karpat Oulu over/under 2.5",
+      "slug": "regular-time-karpat-oulu-over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.999Z",
+      "description": "",
+      "display_order": 462,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722599",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "RT_AWAY_TEAM_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Regular time Kiekko-Espoo over/under 2.5",
+      "slug": "regular-time-kiekko-espoo-over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.999Z",
+      "description": "",
+      "display_order": 499,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722600",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "REGULAR_TIME_HANDICAP",
+        "param": "-1.5"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Regular time Karpat Oulu -1.5 / Kiekko-Espoo +1.5",
+      "slug": "regular-time-handicap-karpat-oulu-minus-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.999Z",
+      "description": "",
+      "display_order": 500,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722597",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "REGULAR_TIME_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Regular time Karpat Oulu -0.5 / Kiekko-Espoo +0.5",
+      "slug": "regular-time-handicap-karpat-oulu-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.999Z",
+      "description": "",
+      "display_order": 501,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722593",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "REGULAR_TIME_HANDICAP",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Regular time Karpat Oulu +0.5 / Kiekko-Espoo -0.5",
+      "slug": "regular-time-handicap-karpat-oulu-plus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.999Z",
+      "description": "",
+      "display_order": 605,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722595",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "REGULAR_TIME_OVER_UNDER",
+        "param": "5.0"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Regular time over/under 5.0",
+      "slug": "regular-time-over-under-5.0",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.998Z",
+      "description": "",
+      "display_order": 750,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722590",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ODD_EVEN"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Odd or even score",
+      "slug": "odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.999Z",
+      "description": "",
+      "display_order": 811,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722601",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PERIOD_WINNER_DNB",
+        "param": "1"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "First period draw no bet",
+      "slug": "first-period-draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.999Z",
+      "description": "",
+      "display_order": 812,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722594",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PERIOD_WINNER_DNB",
+        "param": "2"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Second period draw no bet",
+      "slug": "second-period-draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T19:27:55.999Z",
+      "description": "",
+      "display_order": 813,
+      "display_type": "default",
+      "event_id": "45425186",
+      "hidden": false,
+      "id": "185722598",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": true,
+      "market_type": {
+        "name": "PERIOD_WINNER_DNB",
+        "param": "3"
+      },
+      "modified": "2026-12-14T19:27:56.112Z",
+      "name": "Third period draw no bet",
+      "slug": "third-period-draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "popular",
+        "winner"
+      ],
+      "category": "popular",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 0,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697024",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_2_WAY"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Winner (including overtime & shootout)",
+      "slug": "winner-overtime-shootout",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 1,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697023",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "WINNER_3_WAY"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Winner (only regular time)",
+      "slug": "winner",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "other"
+      ],
+      "category": "other",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 351,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697027",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "NEXT_GOAL",
+        "param": "1"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Team to score first goal",
+      "slug": "team-to-score-first-goal",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 442,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697021",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "RT_HOME_TEAM_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Regular time HC Vitkovice over/under 2.5",
+      "slug": "regular-time-hc-vitkovice-over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 462,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697028",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "RT_AWAY_TEAM_OVER_UNDER",
+        "param": "2.5"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Regular time HC Rytiri Kladno over/under 2.5",
+      "slug": "regular-time-hc-rytiri-kladno-over-under-2.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 500,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697025",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "REGULAR_TIME_HANDICAP",
+        "param": "-0.5"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Regular time HC Vitkovice -0.5 / HC Rytiri Kladno +0.5",
+      "slug": "regular-time-handicap-hc-vitkovice-minus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 501,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697029",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "REGULAR_TIME_HANDICAP",
+        "param": "0.5"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Regular time HC Vitkovice +0.5 / HC Rytiri Kladno -0.5",
+      "slug": "regular-time-handicap-hc-vitkovice-plus-0.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "handicap"
+      ],
+      "category": "handicap",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 502,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697031",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "REGULAR_TIME_HANDICAP",
+        "param": "1.5"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Regular time HC Vitkovice +1.5 / HC Rytiri Kladno -1.5",
+      "slug": "regular-time-handicap-hc-vitkovice-plus-1.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 604,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697030",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "REGULAR_TIME_OVER_UNDER",
+        "param": "4.5"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Regular time over/under 4.5",
+      "slug": "regular-time-over-under-4.5",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": true,
+      "categories": [
+        "totals"
+      ],
+      "category": "totals",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 750,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697022",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "ODD_EVEN"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Odd or even score",
+      "slug": "odd-even",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 811,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697032",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "PERIOD_WINNER_DNB",
+        "param": "1"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "First period draw no bet",
+      "slug": "first-period-draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 812,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697026",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "PERIOD_WINNER_DNB",
+        "param": "2"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Second period draw no bet",
+      "slug": "second-period-draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    },
+    {
+      "bet_delay": 0,
+      "cashout_enabled": false,
+      "categories": [
+        "winner"
+      ],
+      "category": "winner",
+      "complete": true,
+      "contract_selections": null,
+      "created": "2026-12-14T16:31:17.701Z",
+      "description": "",
+      "display_order": 813,
+      "display_type": "default",
+      "event_id": "45502202",
+      "hidden": false,
+      "id": "185697020",
+      "info": {
+        "reason": ""
+      },
+      "inplay_enabled": false,
+      "market_type": {
+        "name": "PERIOD_WINNER_DNB",
+        "param": "3"
+      },
+      "modified": "2026-12-14T16:31:17.836Z",
+      "name": "Third period draw no bet",
+      "slug": "third-period-draw-no-bet",
+      "state": "open",
+      "winner_count": 1
+    }
+  ]
+}

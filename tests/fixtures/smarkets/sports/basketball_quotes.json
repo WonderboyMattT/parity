@@ -1,0 +1,1895 @@
+{
+  "511511814": {
+    "bids": [
+      {
+        "price": 5556,
+        "quantity": 307504
+      },
+      {
+        "price": 5525,
+        "quantity": 294979
+      },
+      {
+        "price": 5376,
+        "quantity": 1119544
+      },
+      {
+        "price": 5348,
+        "quantity": 80358
+      },
+      {
+        "price": 5319,
+        "quantity": 4477700
+      }
+    ],
+    "offers": [
+      {
+        "price": 5650,
+        "quantity": 695700
+      },
+      {
+        "price": 5682,
+        "quantity": 1479099
+      },
+      {
+        "price": 5780,
+        "quantity": 4434700
+      }
+    ]
+  },
+  "511511815": {
+    "bids": [
+      {
+        "price": 4237,
+        "quantity": 6394496
+      },
+      {
+        "price": 4167,
+        "quantity": 82269
+      }
+    ],
+    "offers": [
+      {
+        "price": 4545,
+        "quantity": 2489906
+      },
+      {
+        "price": 4673,
+        "quantity": 4977900
+      }
+    ]
+  },
+  "511731290": {
+    "bids": [
+      {
+        "price": 5076,
+        "quantity": 976525
+      },
+      {
+        "price": 4902,
+        "quantity": 114022
+      }
+    ],
+    "offers": [
+      {
+        "price": 5435,
+        "quantity": 507700
+      },
+      {
+        "price": 5464,
+        "quantity": 1027096
+      },
+      {
+        "price": 5495,
+        "quantity": 951200
+      }
+    ]
+  },
+  "511731291": {
+    "bids": [
+      {
+        "price": 4505,
+        "quantity": 148584
+      },
+      {
+        "price": 4464,
+        "quantity": 951400
+      },
+      {
+        "price": 4386,
+        "quantity": 43553
+      },
+      {
+        "price": 4202,
+        "quantity": 25255
+      }
+    ],
+    "offers": [
+      {
+        "price": 4950,
+        "quantity": 886324
+      },
+      {
+        "price": 5000,
+        "quantity": 848700
+      }
+    ]
+  },
+  "511731494": {
+    "bids": [
+      {
+        "price": 3425,
+        "quantity": 2627737
+      }
+    ],
+    "offers": [
+      {
+        "price": 4132,
+        "quantity": 1533742
+      }
+    ]
+  },
+  "511731495": {
+    "bids": [
+      {
+        "price": 3125,
+        "quantity": 2880000
+      }
+    ],
+    "offers": [
+      {
+        "price": 3817,
+        "quantity": 1455604
+      }
+    ]
+  },
+  "511731496": {
+    "bids": [
+      {
+        "price": 2381,
+        "quantity": 3779924
+      }
+    ],
+    "offers": [
+      {
+        "price": 3077,
+        "quantity": 1300014
+      }
+    ]
+  },
+  "511731503": {
+    "bids": [
+      {
+        "price": 385,
+        "quantity": 23376623
+      }
+    ],
+    "offers": [
+      {
+        "price": 1190,
+        "quantity": 1021566
+      }
+    ]
+  },
+  "511731504": {
+    "bids": [
+      {
+        "price": 8772,
+        "quantity": 1025991
+      }
+    ],
+    "offers": [
+      {
+        "price": 9615,
+        "quantity": 23376623
+      }
+    ]
+  },
+  "511731505": {
+    "bids": [
+      {
+        "price": 4545,
+        "quantity": 1320132
+      },
+      {
+        "price": 4425,
+        "quantity": 1355932
+      }
+    ],
+    "offers": [
+      {
+        "price": 5495,
+        "quantity": 1331853
+      },
+      {
+        "price": 5618,
+        "quantity": 1369237
+      }
+    ]
+  },
+  "511731506": {
+    "bids": [
+      {
+        "price": 4505,
+        "quantity": 1331853
+      },
+      {
+        "price": 4348,
+        "quantity": 1379944
+      }
+    ],
+    "offers": [
+      {
+        "price": 5435,
+        "quantity": 1314348
+      },
+      {
+        "price": 5587,
+        "quantity": 1359619
+      }
+    ]
+  },
+  "511731507": {
+    "bids": [
+      {
+        "price": 4717,
+        "quantity": 1907992
+      }
+    ],
+    "offers": [
+      {
+        "price": 5714,
+        "quantity": 2099860
+      }
+    ]
+  },
+  "511731508": {
+    "bids": [
+      {
+        "price": 4274,
+        "quantity": 2105755
+      }
+    ],
+    "offers": [
+      {
+        "price": 5291,
+        "quantity": 1911233
+      },
+      {
+        "price": 5319,
+        "quantity": 1922666
+      }
+    ]
+  },
+  "511731509": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 2128,
+        "quantity": 1143292
+      }
+    ]
+  },
+  "511731510": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 2000,
+        "quantity": 1125000
+      }
+    ]
+  },
+  "511731511": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 1961,
+        "quantity": 1119542
+      }
+    ]
+  },
+  "511731512": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 1667,
+        "quantity": 1080043
+      }
+    ]
+  },
+  "511731513": {
+    "bids": [],
+    "offers": []
+  },
+  "511731514": {
+    "bids": [],
+    "offers": []
+  },
+  "511731515": {
+    "bids": [
+      {
+        "price": 4274,
+        "quantity": 2105755
+      },
+      {
+        "price": 4202,
+        "quantity": 2141837
+      }
+    ],
+    "offers": [
+      {
+        "price": 5319,
+        "quantity": 1922666
+      },
+      {
+        "price": 5405,
+        "quantity": 1958650
+      }
+    ]
+  },
+  "511731516": {
+    "bids": [
+      {
+        "price": 4673,
+        "quantity": 1925957
+      },
+      {
+        "price": 4587,
+        "quantity": 1962066
+      }
+    ],
+    "offers": [
+      {
+        "price": 5714,
+        "quantity": 2099860
+      },
+      {
+        "price": 5814,
+        "quantity": 2150023
+      }
+    ]
+  },
+  "511731517": {
+    "bids": [
+      {
+        "price": 3497,
+        "quantity": 2573634
+      },
+      {
+        "price": 3472,
+        "quantity": 2592165
+      }
+    ],
+    "offers": [
+      {
+        "price": 4202,
+        "quantity": 1552259
+      }
+    ]
+  },
+  "511731518": {
+    "bids": [
+      {
+        "price": 3125,
+        "quantity": 2880000
+      }
+    ],
+    "offers": [
+      {
+        "price": 3817,
+        "quantity": 1455604
+      }
+    ]
+  },
+  "511731519": {
+    "bids": [
+      {
+        "price": 2326,
+        "quantity": 3869303
+      }
+    ],
+    "offers": [
+      {
+        "price": 2985,
+        "quantity": 1282965
+      }
+    ]
+  },
+  "511731522": {
+    "bids": [
+      {
+        "price": 4717,
+        "quantity": 1907992
+      }
+    ],
+    "offers": [
+      {
+        "price": 5747,
+        "quantity": 2116153
+      }
+    ]
+  },
+  "511731523": {
+    "bids": [
+      {
+        "price": 4237,
+        "quantity": 2124144
+      }
+    ],
+    "offers": [
+      {
+        "price": 5263,
+        "quantity": 1899936
+      },
+      {
+        "price": 5319,
+        "quantity": 1922666
+      }
+    ]
+  },
+  "511731524": {
+    "bids": [
+      {
+        "price": 4808,
+        "quantity": 1871880
+      }
+    ],
+    "offers": [
+      {
+        "price": 5848,
+        "quantity": 2167630
+      }
+    ]
+  },
+  "511731525": {
+    "bids": [
+      {
+        "price": 4132,
+        "quantity": 2178121
+      }
+    ],
+    "offers": [
+      {
+        "price": 5181,
+        "quantity": 1867607
+      },
+      {
+        "price": 5208,
+        "quantity": 1878130
+      }
+    ]
+  },
+  "511731530": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 17999999
+      }
+    ],
+    "offers": [
+      {
+        "price": 100,
+        "quantity": 909090
+      }
+    ]
+  },
+  "511731531": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 17999999
+      }
+    ],
+    "offers": [
+      {
+        "price": 100,
+        "quantity": 909090
+      }
+    ]
+  },
+  "511731532": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 17999999
+      }
+    ],
+    "offers": [
+      {
+        "price": 100,
+        "quantity": 909090
+      }
+    ]
+  },
+  "511731533": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 17999999
+      }
+    ],
+    "offers": [
+      {
+        "price": 100,
+        "quantity": 909090
+      }
+    ]
+  },
+  "511731534": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 17999999
+      }
+    ],
+    "offers": [
+      {
+        "price": 182,
+        "quantity": 916683
+      }
+    ]
+  },
+  "511731535": {
+    "bids": [
+      {
+        "price": 238,
+        "quantity": 37815126
+      }
+    ],
+    "offers": [
+      {
+        "price": 714,
+        "quantity": 969200
+      }
+    ]
+  },
+  "511731536": {
+    "bids": [
+      {
+        "price": 1042,
+        "quantity": 8637236
+      }
+    ],
+    "offers": [
+      {
+        "price": 1754,
+        "quantity": 1091438
+      }
+    ]
+  },
+  "511731537": {
+    "bids": [
+      {
+        "price": 1852,
+        "quantity": 4859611
+      }
+    ],
+    "offers": [
+      {
+        "price": 2740,
+        "quantity": 1239669
+      }
+    ]
+  },
+  "511731538": {
+    "bids": [
+      {
+        "price": 2041,
+        "quantity": 4409603
+      }
+    ],
+    "offers": [
+      {
+        "price": 2941,
+        "quantity": 1274968
+      }
+    ]
+  },
+  "511731539": {
+    "bids": [
+      {
+        "price": 2703,
+        "quantity": 3329633
+      }
+    ],
+    "offers": [
+      {
+        "price": 3731,
+        "quantity": 1435635
+      }
+    ]
+  },
+  "511731540": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      }
+    ],
+    "offers": [
+      {
+        "price": 5618,
+        "quantity": 2053856
+      },
+      {
+        "price": 5714,
+        "quantity": 2099860
+      }
+    ]
+  },
+  "511731541": {
+    "bids": [
+      {
+        "price": 4348,
+        "quantity": 2069917
+      },
+      {
+        "price": 4274,
+        "quantity": 2105755
+      }
+    ],
+    "offers": [
+      {
+        "price": 5405,
+        "quantity": 1958650
+      },
+      {
+        "price": 5495,
+        "quantity": 1997780
+      }
+    ]
+  },
+  "511731542": {
+    "bids": [
+      {
+        "price": 4717,
+        "quantity": 1907992
+      }
+    ],
+    "offers": [
+      {
+        "price": 5747,
+        "quantity": 2116153
+      }
+    ]
+  },
+  "511731543": {
+    "bids": [
+      {
+        "price": 4237,
+        "quantity": 2124144
+      }
+    ],
+    "offers": [
+      {
+        "price": 5291,
+        "quantity": 1911233
+      },
+      {
+        "price": 5319,
+        "quantity": 1922666
+      }
+    ]
+  },
+  "511731544": {
+    "bids": [
+      {
+        "price": 2778,
+        "quantity": 3239740
+      }
+    ],
+    "offers": [
+      {
+        "price": 4464,
+        "quantity": 1625722
+      }
+    ]
+  },
+  "511731545": {
+    "bids": [
+      {
+        "price": 571,
+        "quantity": 15761821
+      }
+    ],
+    "offers": [
+      {
+        "price": 1471,
+        "quantity": 1055223
+      }
+    ]
+  },
+  "511731546": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 2147483646
+      }
+    ],
+    "offers": [
+      {
+        "price": 417,
+        "quantity": 939163
+      }
+    ]
+  },
+  "511731547": {
+    "bids": [
+      {
+        "price": 645,
+        "quantity": 13953488
+      }
+    ],
+    "offers": [
+      {
+        "price": 1667,
+        "quantity": 1080043
+      }
+    ]
+  },
+  "511731548": {
+    "bids": [
+      {
+        "price": 2000,
+        "quantity": 4500000
+      }
+    ],
+    "offers": [
+      {
+        "price": 3546,
+        "quantity": 1394484
+      },
+      {
+        "price": 3623,
+        "quantity": 1411321
+      }
+    ]
+  },
+  "511731549": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 2147483646
+      }
+    ],
+    "offers": [
+      {
+        "price": 417,
+        "quantity": 939163
+      }
+    ]
+  },
+  "511731550": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 54000000
+      }
+    ],
+    "offers": [
+      {
+        "price": 294,
+        "quantity": 927261
+      }
+    ]
+  },
+  "511731551": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 54000000
+      }
+    ],
+    "offers": [
+      {
+        "price": 250,
+        "quantity": 923076
+      }
+    ]
+  },
+  "511731552": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 54000000
+      }
+    ],
+    "offers": [
+      {
+        "price": 50,
+        "quantity": 904522
+      }
+    ]
+  },
+  "511731553": {
+    "bids": [
+      {
+        "price": 4464,
+        "quantity": 4305473
+      },
+      {
+        "price": 4348,
+        "quantity": 1164329
+      }
+    ],
+    "offers": [
+      {
+        "price": 5348,
+        "quantity": 3051900
+      },
+      {
+        "price": 5495,
+        "quantity": 1123751
+      },
+      {
+        "price": 5587,
+        "quantity": 1147180
+      }
+    ]
+  },
+  "511731554": {
+    "bids": [
+      {
+        "price": 4762,
+        "quantity": 5723100
+      },
+      {
+        "price": 4505,
+        "quantity": 1123752
+      },
+      {
+        "price": 4425,
+        "quantity": 1144068
+      }
+    ],
+    "offers": [
+      {
+        "price": 5495,
+        "quantity": 5750000
+      },
+      {
+        "price": 5525,
+        "quantity": 1131287
+      },
+      {
+        "price": 5618,
+        "quantity": 1155295
+      }
+    ]
+  },
+  "511731555": {
+    "bids": [
+      {
+        "price": 3472,
+        "quantity": 2592165
+      },
+      {
+        "price": 3448,
+        "quantity": 2610208
+      }
+    ],
+    "offers": [
+      {
+        "price": 4202,
+        "quantity": 1552259
+      }
+    ]
+  },
+  "511731556": {
+    "bids": [
+      {
+        "price": 3077,
+        "quantity": 2924926
+      }
+    ],
+    "offers": [
+      {
+        "price": 3759,
+        "quantity": 1442076
+      }
+    ]
+  },
+  "511731557": {
+    "bids": [
+      {
+        "price": 2381,
+        "quantity": 3779924
+      }
+    ],
+    "offers": [
+      {
+        "price": 3077,
+        "quantity": 1300014
+      }
+    ]
+  },
+  "511731558": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 2128,
+        "quantity": 1143292
+      }
+    ]
+  },
+  "511731559": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 1961,
+        "quantity": 1119542
+      }
+    ]
+  },
+  "511731560": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 1961,
+        "quantity": 1119542
+      }
+    ]
+  },
+  "511731561": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 1613,
+        "quantity": 1073089
+      }
+    ]
+  },
+  "511731562": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 1163,
+        "quantity": 1018445
+      }
+    ]
+  },
+  "511731563": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 909,
+        "quantity": 989990
+      }
+    ]
+  },
+  "511731564": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 800,
+        "quantity": 978260
+      }
+    ]
+  },
+  "511731565": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 556,
+        "quantity": 952986
+      }
+    ]
+  },
+  "511731566": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 400,
+        "quantity": 937500
+      }
+    ]
+  },
+  "511731567": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 263,
+        "quantity": 924309
+      }
+    ]
+  },
+  "511731568": {
+    "bids": [],
+    "offers": []
+  },
+  "511731569": {
+    "bids": [],
+    "offers": []
+  },
+  "511731572": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      }
+    ],
+    "offers": [
+      {
+        "price": 5405,
+        "quantity": 1958650
+      }
+    ]
+  },
+  "511731573": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      }
+    ],
+    "offers": [
+      {
+        "price": 5405,
+        "quantity": 1958650
+      }
+    ]
+  },
+  "511731574": {
+    "bids": [
+      {
+        "price": 4630,
+        "quantity": 1943844
+      }
+    ],
+    "offers": [
+      {
+        "price": 5682,
+        "quantity": 2084298
+      }
+    ]
+  },
+  "511731575": {
+    "bids": [
+      {
+        "price": 4310,
+        "quantity": 2088167
+      }
+    ],
+    "offers": [
+      {
+        "price": 5348,
+        "quantity": 1934651
+      }
+    ]
+  },
+  "511731582": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      }
+    ],
+    "offers": [
+      {
+        "price": 5405,
+        "quantity": 1958650
+      }
+    ]
+  },
+  "511731583": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      }
+    ],
+    "offers": [
+      {
+        "price": 5405,
+        "quantity": 1958650
+      }
+    ]
+  },
+  "511731584": {
+    "bids": [
+      {
+        "price": 1613,
+        "quantity": 5579665
+      }
+    ],
+    "offers": [
+      {
+        "price": 3077,
+        "quantity": 1300014
+      }
+    ]
+  },
+  "511731585": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 17999999
+      }
+    ],
+    "offers": [
+      {
+        "price": 278,
+        "quantity": 925735
+      }
+    ]
+  },
+  "511731586": {
+    "bids": [
+      {
+        "price": 1282,
+        "quantity": 7020280
+      }
+    ],
+    "offers": [
+      {
+        "price": 2667,
+        "quantity": 1227328
+      }
+    ]
+  },
+  "511731587": {
+    "bids": [
+      {
+        "price": 1613,
+        "quantity": 5579665
+      }
+    ],
+    "offers": [
+      {
+        "price": 3030,
+        "quantity": 1291248
+      }
+    ]
+  },
+  "511731588": {
+    "bids": [
+      {
+        "price": 1,
+        "quantity": 17999999
+      }
+    ],
+    "offers": [
+      {
+        "price": 278,
+        "quantity": 925735
+      }
+    ]
+  },
+  "511731589": {
+    "bids": [
+      {
+        "price": 1282,
+        "quantity": 7020280
+      }
+    ],
+    "offers": [
+      {
+        "price": 2667,
+        "quantity": 1227328
+      }
+    ]
+  },
+  "511731590": {
+    "bids": [
+      {
+        "price": 3472,
+        "quantity": 2592165
+      },
+      {
+        "price": 3448,
+        "quantity": 2610208
+      }
+    ],
+    "offers": [
+      {
+        "price": 4167,
+        "quantity": 1542945
+      }
+    ]
+  },
+  "511731591": {
+    "bids": [
+      {
+        "price": 3077,
+        "quantity": 2924926
+      }
+    ],
+    "offers": [
+      {
+        "price": 3759,
+        "quantity": 1442076
+      }
+    ]
+  },
+  "511731592": {
+    "bids": [
+      {
+        "price": 2381,
+        "quantity": 3779924
+      }
+    ],
+    "offers": [
+      {
+        "price": 3077,
+        "quantity": 1300014
+      }
+    ]
+  },
+  "511731593": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      }
+    ],
+    "offers": [
+      {
+        "price": 5525,
+        "quantity": 2011173
+      }
+    ]
+  },
+  "511731594": {
+    "bids": [
+      {
+        "price": 4464,
+        "quantity": 2016129
+      }
+    ],
+    "offers": [
+      {
+        "price": 5376,
+        "quantity": 1946366
+      }
+    ]
+  },
+  "511731597": {
+    "bids": [],
+    "offers": []
+  },
+  "511731598": {
+    "bids": [],
+    "offers": []
+  },
+  "511731599": {
+    "bids": [],
+    "offers": [
+      {
+        "price": 3759,
+        "quantity": 1442076
+      }
+    ]
+  },
+  "511732713": {
+    "bids": [
+      {
+        "price": 4464,
+        "quantity": 2016129
+      },
+      {
+        "price": 4348,
+        "quantity": 2069917
+      }
+    ],
+    "offers": [
+      {
+        "price": 5495,
+        "quantity": 1997780
+      },
+      {
+        "price": 5618,
+        "quantity": 2053856
+      }
+    ]
+  },
+  "511732714": {
+    "bids": [
+      {
+        "price": 4505,
+        "quantity": 1997780
+      },
+      {
+        "price": 4386,
+        "quantity": 2051983
+      }
+    ],
+    "offers": [
+      {
+        "price": 5525,
+        "quantity": 2011173
+      },
+      {
+        "price": 5618,
+        "quantity": 2053856
+      }
+    ]
+  },
+  "511732721": {
+    "bids": [
+      {
+        "price": 4630,
+        "quantity": 1295896
+      },
+      {
+        "price": 4464,
+        "quantity": 1344086
+      }
+    ],
+    "offers": [
+      {
+        "price": 5556,
+        "quantity": 1350135
+      },
+      {
+        "price": 5714,
+        "quantity": 1399906
+      }
+    ]
+  },
+  "511732722": {
+    "bids": [
+      {
+        "price": 4425,
+        "quantity": 1355932
+      },
+      {
+        "price": 4310,
+        "quantity": 1392111
+      }
+    ],
+    "offers": [
+      {
+        "price": 5348,
+        "quantity": 1289767
+      },
+      {
+        "price": 5525,
+        "quantity": 1340782
+      }
+    ]
+  },
+  "512007095": {
+    "bids": [
+      {
+        "price": 4464,
+        "quantity": 2016129
+      },
+      {
+        "price": 4310,
+        "quantity": 2088167
+      }
+    ],
+    "offers": [
+      {
+        "price": 5405,
+        "quantity": 1958650
+      },
+      {
+        "price": 5556,
+        "quantity": 2025202
+      }
+    ]
+  },
+  "512007096": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      },
+      {
+        "price": 4425,
+        "quantity": 2033898
+      }
+    ],
+    "offers": [
+      {
+        "price": 5525,
+        "quantity": 2011173
+      },
+      {
+        "price": 5682,
+        "quantity": 2084298
+      }
+    ]
+  },
+  "512009415": {
+    "bids": [
+      {
+        "price": 4464,
+        "quantity": 2016129
+      },
+      {
+        "price": 4310,
+        "quantity": 2088167
+      }
+    ],
+    "offers": [
+      {
+        "price": 5405,
+        "quantity": 1958650
+      },
+      {
+        "price": 5525,
+        "quantity": 2011173
+      }
+    ]
+  },
+  "512009416": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      },
+      {
+        "price": 4464,
+        "quantity": 2016129
+      }
+    ],
+    "offers": [
+      {
+        "price": 5525,
+        "quantity": 2011173
+      },
+      {
+        "price": 5682,
+        "quantity": 2084298
+      }
+    ]
+  },
+  "512030993": {
+    "bids": [
+      {
+        "price": 4545,
+        "quantity": 1980198
+      }
+    ],
+    "offers": [
+      {
+        "price": 5618,
+        "quantity": 2053856
+      },
+      {
+        "price": 5714,
+        "quantity": 2099860
+      }
+    ]
+  },
+  "512030994": {
+    "bids": [
+      {
+        "price": 4386,
+        "quantity": 2051983
+      },
+      {
+        "price": 4310,
+        "quantity": 2088167
+      }
+    ],
+    "offers": [
+      {
+        "price": 5435,
+        "quantity": 1971522
+      },
+      {
+        "price": 5525,
+        "quantity": 2011173
+      }
+    ]
+  },
+  "512030995": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      }
+    ],
+    "offers": [
+      {
+        "price": 5405,
+        "quantity": 1958650
+      }
+    ]
+  },
+  "512030996": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      }
+    ],
+    "offers": [
+      {
+        "price": 5405,
+        "quantity": 1958650
+      }
+    ]
+  },
+  "512030999": {
+    "bids": [
+      {
+        "price": 4762,
+        "quantity": 1889962
+      },
+      {
+        "price": 4630,
+        "quantity": 1943844
+      }
+    ],
+    "offers": [
+      {
+        "price": 5814,
+        "quantity": 2150023
+      },
+      {
+        "price": 5917,
+        "quantity": 2204261
+      }
+    ]
+  },
+  "512031000": {
+    "bids": [
+      {
+        "price": 4202,
+        "quantity": 2141837
+      },
+      {
+        "price": 4098,
+        "quantity": 2196193
+      }
+    ],
+    "offers": [
+      {
+        "price": 5236,
+        "quantity": 1889168
+      },
+      {
+        "price": 5348,
+        "quantity": 1934651
+      }
+    ]
+  },
+  "512031461": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 3586200
+      },
+      {
+        "price": 4545,
+        "quantity": 1113862
+      },
+      {
+        "price": 4464,
+        "quantity": 1134073
+      }
+    ],
+    "offers": [
+      {
+        "price": 5495,
+        "quantity": 3545200
+      },
+      {
+        "price": 5556,
+        "quantity": 1139177
+      },
+      {
+        "price": 5650,
+        "quantity": 1163793
+      }
+    ]
+  },
+  "512031462": {
+    "bids": [
+      {
+        "price": 4464,
+        "quantity": 960000
+      },
+      {
+        "price": 4425,
+        "quantity": 1144068
+      },
+      {
+        "price": 4348,
+        "quantity": 1164329
+      }
+    ],
+    "offers": [
+      {
+        "price": 5435,
+        "quantity": 2041781
+      },
+      {
+        "price": 5556,
+        "quantity": 1139177
+      }
+    ]
+  },
+  "512113610": {
+    "bids": [
+      {
+        "price": 4425,
+        "quantity": 2033898
+      },
+      {
+        "price": 4310,
+        "quantity": 2088167
+      }
+    ],
+    "offers": [
+      {
+        "price": 5464,
+        "quantity": 1984126
+      },
+      {
+        "price": 5556,
+        "quantity": 2025202
+      }
+    ]
+  },
+  "512113611": {
+    "bids": [
+      {
+        "price": 4505,
+        "quantity": 1997780
+      },
+      {
+        "price": 4425,
+        "quantity": 2033898
+      }
+    ],
+    "offers": [
+      {
+        "price": 5556,
+        "quantity": 2025202
+      },
+      {
+        "price": 5682,
+        "quantity": 2084298
+      }
+    ]
+  },
+  "512155240": {
+    "bids": [
+      {
+        "price": 4673,
+        "quantity": 1925957
+      },
+      {
+        "price": 4545,
+        "quantity": 1980198
+      }
+    ],
+    "offers": [
+      {
+        "price": 5714,
+        "quantity": 2099860
+      },
+      {
+        "price": 5780,
+        "quantity": 2132701
+      }
+    ]
+  },
+  "512155241": {
+    "bids": [
+      {
+        "price": 4310,
+        "quantity": 2088167
+      },
+      {
+        "price": 4202,
+        "quantity": 2141837
+      }
+    ],
+    "offers": [
+      {
+        "price": 5319,
+        "quantity": 1922666
+      },
+      {
+        "price": 5435,
+        "quantity": 1971522
+      }
+    ]
+  },
+  "512155242": {
+    "bids": [
+      {
+        "price": 4717,
+        "quantity": 476807
+      },
+      {
+        "price": 4673,
+        "quantity": 3028600
+      },
+      {
+        "price": 4545,
+        "quantity": 742276
+      }
+    ],
+    "offers": [
+      {
+        "price": 5128,
+        "quantity": 2176775
+      },
+      {
+        "price": 5155,
+        "quantity": 2932300
+      }
+    ]
+  },
+  "512155243": {
+    "bids": [
+      {
+        "price": 4854,
+        "quantity": 3578675
+      }
+    ],
+    "offers": [
+      {
+        "price": 5236,
+        "quantity": 251600
+      },
+      {
+        "price": 5263,
+        "quantity": 2376350
+      },
+      {
+        "price": 5291,
+        "quantity": 3015900
+      }
+    ]
+  },
+  "512155244": {
+    "bids": [
+      {
+        "price": 4673,
+        "quantity": 1052853
+      }
+    ],
+    "offers": [
+      {
+        "price": 5128,
+        "quantity": 764256
+      },
+      {
+        "price": 5155,
+        "quantity": 879700
+      }
+    ]
+  },
+  "512155245": {
+    "bids": [
+      {
+        "price": 4854,
+        "quantity": 1229401
+      }
+    ],
+    "offers": [
+      {
+        "price": 5236,
+        "quantity": 346700
+      },
+      {
+        "price": 5263,
+        "quantity": 851876
+      },
+      {
+        "price": 5291,
+        "quantity": 904800
+      }
+    ]
+  },
+  "512155246": {
+    "bids": [
+      {
+        "price": 4464,
+        "quantity": 3171400
+      },
+      {
+        "price": 4386,
+        "quantity": 511712
+      },
+      {
+        "price": 4274,
+        "quantity": 525122
+      }
+    ],
+    "offers": [
+      {
+        "price": 4902,
+        "quantity": 4763188
+      }
+    ]
+  },
+  "512155247": {
+    "bids": [
+      {
+        "price": 5102,
+        "quantity": 6040430
+      }
+    ],
+    "offers": [
+      {
+        "price": 5495,
+        "quantity": 3170700
+      },
+      {
+        "price": 5618,
+        "quantity": 2281483
+      }
+    ]
+  },
+  "512155248": {
+    "bids": [
+      {
+        "price": 4386,
+        "quantity": 2051983
+      },
+      {
+        "price": 4310,
+        "quantity": 2088167
+      }
+    ],
+    "offers": [
+      {
+        "price": 5405,
+        "quantity": 1958650
+      },
+      {
+        "price": 5495,
+        "quantity": 1997780
+      }
+    ]
+  },
+  "512155249": {
+    "bids": [
+      {
+        "price": 4587,
+        "quantity": 1962066
+      },
+      {
+        "price": 4505,
+        "quantity": 1997780
+      }
+    ],
+    "offers": [
+      {
+        "price": 5618,
+        "quantity": 2053856
+      },
+      {
+        "price": 5714,
+        "quantity": 2099860
+      }
+    ]
+  },
+  "512369376": {
+    "bids": [
+      {
+        "price": 4167,
+        "quantity": 2159827
+      }
+    ],
+    "offers": [
+      {
+        "price": 5208,
+        "quantity": 1878130
+      }
+    ]
+  },
+  "512369377": {
+    "bids": [
+      {
+        "price": 4808,
+        "quantity": 1871880
+      }
+    ],
+    "offers": [
+      {
+        "price": 5848,
+        "quantity": 2167630
+      }
+    ]
+  }
+}

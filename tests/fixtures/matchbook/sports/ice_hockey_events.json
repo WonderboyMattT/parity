@@ -1,0 +1,2277 @@
+{
+  "events": [
+    {
+      "allow-live-betting": true,
+      "category-id": [
+        6,
+        410468520880009,
+        1643523968820011,
+        1904152202480016,
+        33828672482300065
+      ],
+      "id": 35140848276400023,
+      "in-running-flag": false,
+      "markets": [
+        {
+          "allow-live-betting": true,
+          "back-overround": 100.21552,
+          "event-id": 35140848276400023,
+          "id": 35140848681000023,
+          "in-running-flag": false,
+          "lay-overround": 99.26238,
+          "live": false,
+          "market-type": "money_line",
+          "name": "Moneyline",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848276400023,
+              "event-participant-id": 35140848280001023,
+              "id": 35140848682001023,
+              "last-price-update-time": "2026-12-17T12:56:50.385Z",
+              "market-id": 35140848681000023,
+              "name": "Calgary Flames",
+              "prices": [
+                {
+                  "available-amount": 1.99932,
+                  "currency": "GBP",
+                  "decimal-odds": 3.15,
+                  "exchange-type": "back-lay",
+                  "odds": 3.15,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 30.00923,
+                  "currency": "GBP",
+                  "decimal-odds": 3.25,
+                  "exchange-type": "back-lay",
+                  "odds": 3.25,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848276400023,
+              "event-participant-id": 35140848279200023,
+              "id": 35140848681701023,
+              "last-price-update-time": "2026-12-17T12:56:50.385Z",
+              "market-id": 35140848681000023,
+              "name": "Tampa Bay Lightning",
+              "prices": [
+                {
+                  "available-amount": 623.52432,
+                  "currency": "GBP",
+                  "decimal-odds": 1.44,
+                  "exchange-type": "back-lay",
+                  "odds": 1.44,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 8.29717,
+                  "currency": "GBP",
+                  "decimal-odds": 1.47,
+                  "exchange-type": "back-lay",
+                  "odds": 1.47,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": false,
+          "back-overround": 104.34028,
+          "event-id": 35140848276400023,
+          "id": 35140848280800023,
+          "in-running-flag": false,
+          "lay-overround": 95.38622,
+          "live": false,
+          "market-type": "one_x_two",
+          "name": "Match Odds (Excluding OT)",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848276400023,
+              "event-participant-id": 35140848280001023,
+              "id": 35140848282501023,
+              "last-price-update-time": "2026-12-17T12:52:15.668Z",
+              "market-id": 35140848280800023,
+              "name": "Calgary Flames",
+              "prices": [
+                {
+                  "available-amount": 65.38263,
+                  "currency": "GBP",
+                  "decimal-odds": 4.2,
+                  "exchange-type": "back-lay",
+                  "odds": 4.2,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 40.68142,
+                  "currency": "GBP",
+                  "decimal-odds": 4.8,
+                  "exchange-type": "back-lay",
+                  "odds": 4.8,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848276400023,
+              "event-participant-id": 35140848279200023,
+              "id": 35140848282301023,
+              "last-price-update-time": "2026-12-17T12:55:22.635Z",
+              "market-id": 35140848280800023,
+              "name": "Tampa Bay Lightning",
+              "prices": [
+                {
+                  "available-amount": 276.85136,
+                  "currency": "GBP",
+                  "decimal-odds": 1.73,
+                  "exchange-type": "back-lay",
+                  "odds": 1.73,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 40.68142,
+                  "currency": "GBP",
+                  "decimal-odds": 1.82,
+                  "exchange-type": "back-lay",
+                  "odds": 1.82,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848276400023,
+              "id": 35140848282800023,
+              "last-price-update-time": "2026-12-17T12:50:35.718Z",
+              "market-id": 35140848280800023,
+              "name": "Draw",
+              "prices": [
+                {
+                  "available-amount": 61.53216,
+                  "currency": "GBP",
+                  "decimal-odds": 4.4,
+                  "exchange-type": "back-lay",
+                  "odds": 4.4,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 40.68142,
+                  "currency": "GBP",
+                  "decimal-odds": 5.1,
+                  "exchange-type": "back-lay",
+                  "odds": 5.1,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 103.17461,
+          "event-id": 35140848276400023,
+          "handicap": 4.5,
+          "id": 35148183267000002,
+          "in-running-flag": false,
+          "lay-overround": 96.16573,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848276400023,
+              "handicap": 4.5,
+              "id": 35148183269800002,
+              "last-price-update-time": "2026-12-17T12:50:35.706Z",
+              "market-id": 35148183267000002,
+              "name": "OVER 4.5",
+              "prices": [
+                {
+                  "available-amount": 306.02583,
+                  "currency": "GBP",
+                  "decimal-odds": 1.26,
+                  "exchange-type": "back-lay",
+                  "odds": 1.26,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 1218.47188,
+                  "currency": "GBP",
+                  "decimal-odds": 1.32,
+                  "exchange-type": "back-lay",
+                  "odds": 1.32,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848276400023,
+              "handicap": 4.5,
+              "id": 35148183270000002,
+              "last-price-update-time": "2026-12-17T12:50:35.706Z",
+              "market-id": 35148183267000002,
+              "name": "UNDER 4.5",
+              "prices": [
+                {
+                  "available-amount": 55.77246,
+                  "currency": "GBP",
+                  "decimal-odds": 4.2,
+                  "exchange-type": "back-lay",
+                  "odds": 4.2,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 200.73671,
+                  "currency": "GBP",
+                  "decimal-odds": 4.9,
+                  "exchange-type": "back-lay",
+                  "odds": 4.9,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": false,
+          "back-overround": 103.23887,
+          "event-id": 35140848276400023,
+          "handicap": 7.5,
+          "id": 35148183267400002,
+          "in-running-flag": false,
+          "lay-overround": 96.78522,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848276400023,
+              "handicap": 7.5,
+              "id": 35148183270601002,
+              "last-price-update-time": "2026-12-17T12:50:35.715Z",
+              "market-id": 35148183267400002,
+              "name": "OVER 7.5",
+              "prices": [
+                {
+                  "available-amount": 20.28,
+                  "currency": "GBP",
+                  "decimal-odds": 3.8,
+                  "exchange-type": "back-lay",
+                  "odds": 3.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 238.52,
+                  "currency": "GBP",
+                  "decimal-odds": 4.3,
+                  "exchange-type": "back-lay",
+                  "odds": 4.3,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848276400023,
+              "handicap": 7.5,
+              "id": 35148183270800002,
+              "last-price-update-time": "2026-12-17T12:50:35.715Z",
+              "market-id": 35148183267400002,
+              "name": "UNDER 7.5",
+              "prices": [
+                {
+                  "available-amount": 1138.81817,
+                  "currency": "GBP",
+                  "decimal-odds": 1.3,
+                  "exchange-type": "back-lay",
+                  "odds": 1.3,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 56.78401,
+                  "currency": "GBP",
+                  "decimal-odds": 1.36,
+                  "exchange-type": "back-lay",
+                  "odds": 1.36,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 102.90876,
+          "event-id": 35140848276400023,
+          "handicap": 6.5,
+          "id": 35148519274800002,
+          "in-running-flag": false,
+          "lay-overround": 96.66974,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848276400023,
+              "handicap": 6.5,
+              "id": 35148519275700002,
+              "last-price-update-time": "2026-12-17T12:55:22.645Z",
+              "market-id": 35148519274800002,
+              "name": "OVER 6.5",
+              "prices": [
+                {
+                  "available-amount": 134.19418,
+                  "currency": "GBP",
+                  "decimal-odds": 2.14,
+                  "exchange-type": "back-lay",
+                  "odds": 2.14,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 314.38769,
+                  "currency": "GBP",
+                  "decimal-odds": 2.3,
+                  "exchange-type": "back-lay",
+                  "odds": 2.3,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.19615
+            },
+            {
+              "event-id": 35140848276400023,
+              "handicap": 6.5,
+              "id": 35148519276001002,
+              "last-price-update-time": "2026-12-17T12:55:22.645Z",
+              "market-id": 35148519274800002,
+              "name": "UNDER 6.5",
+              "prices": [
+                {
+                  "available-amount": 67.66691,
+                  "currency": "GBP",
+                  "decimal-odds": 1.78,
+                  "exchange-type": "back-lay",
+                  "odds": 1.78,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 152.98136,
+                  "currency": "GBP",
+                  "decimal-odds": 1.88,
+                  "exchange-type": "back-lay",
+                  "odds": 1.88,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.15104
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.34719
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 102.7824,
+          "event-id": 35140848276400023,
+          "handicap": 5.5,
+          "id": 35148159278900002,
+          "in-running-flag": false,
+          "lay-overround": 96.91527,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848276400023,
+              "handicap": 5.5,
+              "id": 35148159279700002,
+              "last-price-update-time": "2026-12-17T12:55:35.711Z",
+              "market-id": 35148159278900002,
+              "name": "OVER 5.5",
+              "prices": [
+                {
+                  "available-amount": 193.71667,
+                  "currency": "GBP",
+                  "decimal-odds": 1.72,
+                  "exchange-type": "back-lay",
+                  "odds": 1.72,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 327.57203,
+                  "currency": "GBP",
+                  "decimal-odds": 1.81,
+                  "exchange-type": "back-lay",
+                  "odds": 1.81,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848276400023,
+              "handicap": 5.5,
+              "id": 35148159279901002,
+              "last-price-update-time": "2026-12-17T12:55:35.711Z",
+              "market-id": 35148159278900002,
+              "name": "UNDER 5.5",
+              "prices": [
+                {
+                  "available-amount": 264.17099,
+                  "currency": "GBP",
+                  "decimal-odds": 2.24,
+                  "exchange-type": "back-lay",
+                  "odds": 2.24,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 139.476,
+                  "currency": "GBP",
+                  "decimal-odds": 2.4,
+                  "exchange-type": "back-lay",
+                  "odds": 2.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 101.85186,
+          "event-id": 35140848276400023,
+          "handicap": 1.5,
+          "id": 35148183266600002,
+          "in-running-flag": false,
+          "lay-overround": 97.72371,
+          "live": false,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848276400023,
+              "event-participant-id": 35140848280001023,
+              "handicap": 1.5,
+              "id": 35148183269200002,
+              "last-price-update-time": "2026-12-17T12:55:35.710Z",
+              "market-id": 35148183266600002,
+              "name": "Calgary Flames +1.5",
+              "prices": [
+                {
+                  "available-amount": 69.66745,
+                  "currency": "GBP",
+                  "decimal-odds": 1.8,
+                  "exchange-type": "back-lay",
+                  "odds": 1.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 34.09093,
+                  "currency": "GBP",
+                  "decimal-odds": 1.87,
+                  "exchange-type": "back-lay",
+                  "odds": 1.87,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848276400023,
+              "event-participant-id": 35140848279200023,
+              "handicap": -1.5,
+              "id": 35148183268901002,
+              "last-price-update-time": "2026-12-17T12:55:35.710Z",
+              "market-id": 35148183266600002,
+              "name": "Tampa Bay Lightning -1.5",
+              "prices": [
+                {
+                  "available-amount": 29.38873,
+                  "currency": "GBP",
+                  "decimal-odds": 2.16,
+                  "exchange-type": "back-lay",
+                  "odds": 2.16,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 55.73396,
+                  "currency": "GBP",
+                  "decimal-odds": 2.26,
+                  "exchange-type": "back-lay",
+                  "odds": 2.26,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 103.84834,
+          "event-id": 35140848276400023,
+          "handicap": -1.5,
+          "id": 35148183266100002,
+          "in-running-flag": false,
+          "lay-overround": 95.83333,
+          "live": false,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848276400023,
+              "event-participant-id": 35140848280001023,
+              "handicap": -1.5,
+              "id": 35148183268300002,
+              "last-price-update-time": "2026-12-17T12:50:35.707Z",
+              "market-id": 35148183266100002,
+              "name": "Calgary Flames -1.5",
+              "prices": [
+                {
+                  "available-amount": 40.23687,
+                  "currency": "GBP",
+                  "decimal-odds": 6.2,
+                  "exchange-type": "back-lay",
+                  "odds": 6.2,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 42.95,
+                  "currency": "GBP",
+                  "decimal-odds": 8.0,
+                  "exchange-type": "back-lay",
+                  "odds": 8.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848276400023,
+              "event-participant-id": 35140848279200023,
+              "handicap": 1.5,
+              "id": 35148183268001002,
+              "last-price-update-time": "2026-12-17T12:50:35.707Z",
+              "market-id": 35148183266100002,
+              "name": "Tampa Bay Lightning +1.5",
+              "prices": [
+                {
+                  "available-amount": 796.58143,
+                  "currency": "GBP",
+                  "decimal-odds": 1.14,
+                  "exchange-type": "back-lay",
+                  "odds": 1.14,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 1209.23171,
+                  "currency": "GBP",
+                  "decimal-odds": 1.2,
+                  "exchange-type": "back-lay",
+                  "odds": 1.2,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        }
+      ],
+      "meta-tags": [
+        {
+          "id": 6,
+          "name": "Ice Hockey",
+          "type": "SPORT",
+          "url-name": "ice-hockey"
+        },
+        {
+          "id": 410468520880009,
+          "name": "Live Betting",
+          "type": "OTHER",
+          "url-name": "live-betting"
+        },
+        {
+          "id": 1643523968820011,
+          "name": "NHL",
+          "type": "COMPETITION",
+          "url-name": "nhl"
+        },
+        {
+          "id": 1904152202480016,
+          "name": "United States of America",
+          "type": "COUNTRY",
+          "url-name": "united-states-of-america"
+        },
+        {
+          "id": 33828672482300065,
+          "name": "December 18th 2026",
+          "type": "DATE",
+          "url-name": "december-18th-2026"
+        }
+      ],
+      "name": "Calgary Flames at Tampa Bay Lightning",
+      "round": "Regular Season",
+      "season": "2026/2027 NHL",
+      "sport-id": 6,
+      "start": "2026-12-18T00:00:00.000Z",
+      "status": "open",
+      "trendable": false,
+      "venue": {
+        "capacity": 19092,
+        "external-id": "4229",
+        "name": "Amalie Arena"
+      },
+      "volume": 0.34719
+    },
+    {
+      "allow-live-betting": true,
+      "category-id": [
+        6,
+        410468520880009,
+        1643523968820011,
+        1904152202480016,
+        33828672482300065
+      ],
+      "id": 35140848202300023,
+      "in-running-flag": false,
+      "markets": [
+        {
+          "allow-live-betting": true,
+          "back-overround": 100.86728,
+          "event-id": 35140848202300023,
+          "id": 35140848205700023,
+          "in-running-flag": false,
+          "lay-overround": 98.60736,
+          "live": false,
+          "market-type": "money_line",
+          "name": "Moneyline",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848202300023,
+              "event-participant-id": 35140848204800023,
+              "id": 35140848207000023,
+              "last-price-update-time": "2026-12-17T12:56:23.123Z",
+              "market-id": 35140848205700023,
+              "name": "Detroit Red Wings",
+              "prices": [
+                {
+                  "available-amount": 18.61248,
+                  "currency": "GBP",
+                  "decimal-odds": 2.72,
+                  "exchange-type": "back-lay",
+                  "odds": 2.72,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 49.14311,
+                  "currency": "GBP",
+                  "decimal-odds": 2.82,
+                  "exchange-type": "back-lay",
+                  "odds": 2.82,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848202300023,
+              "event-participant-id": 35140848204400023,
+              "id": 35140848206701023,
+              "last-price-update-time": "2026-12-17T12:56:23.123Z",
+              "market-id": 35140848205700023,
+              "name": "Washington Capitals",
+              "prices": [
+                {
+                  "available-amount": 51.3503,
+                  "currency": "GBP",
+                  "decimal-odds": 1.55,
+                  "exchange-type": "back-lay",
+                  "odds": 1.55,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 465.38076,
+                  "currency": "GBP",
+                  "decimal-odds": 1.59,
+                  "exchange-type": "back-lay",
+                  "odds": 1.59,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": false,
+          "back-overround": 103.60049,
+          "event-id": 35140848202300023,
+          "id": 35140848206100023,
+          "in-running-flag": false,
+          "lay-overround": 96.08458,
+          "live": false,
+          "market-type": "one_x_two",
+          "name": "Match Odds (Excluding OT)",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848202300023,
+              "event-participant-id": 35140848204800023,
+              "id": 35140848208001023,
+              "last-price-update-time": "2026-12-17T12:52:57.102Z",
+              "market-id": 35140848206100023,
+              "name": "Detroit Red Wings",
+              "prices": [
+                {
+                  "available-amount": 78.95868,
+                  "currency": "GBP",
+                  "decimal-odds": 3.65,
+                  "exchange-type": "back-lay",
+                  "odds": 3.65,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 40.68887,
+                  "currency": "GBP",
+                  "decimal-odds": 4.0,
+                  "exchange-type": "back-lay",
+                  "odds": 4.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848202300023,
+              "event-participant-id": 35140848204400023,
+              "id": 35140848207801023,
+              "last-price-update-time": "2026-12-17T12:54:12.107Z",
+              "market-id": 35140848206100023,
+              "name": "Washington Capitals",
+              "prices": [
+                {
+                  "available-amount": 438.80555,
+                  "currency": "GBP",
+                  "decimal-odds": 1.87,
+                  "exchange-type": "back-lay",
+                  "odds": 1.87,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 40.69103,
+                  "currency": "GBP",
+                  "decimal-odds": 1.99,
+                  "exchange-type": "back-lay",
+                  "odds": 1.99,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.13234
+            },
+            {
+              "event-id": 35140848202300023,
+              "id": 35140848208201023,
+              "last-price-update-time": "2026-12-17T12:54:12.107Z",
+              "market-id": 35140848206100023,
+              "name": "Draw",
+              "prices": [
+                {
+                  "available-amount": 215.44,
+                  "currency": "GBP",
+                  "decimal-odds": 4.4,
+                  "exchange-type": "back-lay",
+                  "odds": 4.4,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 40.68686,
+                  "currency": "GBP",
+                  "decimal-odds": 4.8,
+                  "exchange-type": "back-lay",
+                  "odds": 4.8,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.13234
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 104.10062,
+          "event-id": 35140848202300023,
+          "handicap": 5.5,
+          "id": 35148142803600002,
+          "in-running-flag": false,
+          "lay-overround": 95.54845,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848202300023,
+              "handicap": 5.5,
+              "id": 35148142805301002,
+              "last-price-update-time": "2026-12-17T12:54:58.942Z",
+              "market-id": 35148142803600002,
+              "name": "OVER 5.5",
+              "prices": [
+                {
+                  "available-amount": 474.18892,
+                  "currency": "GBP",
+                  "decimal-odds": 1.66,
+                  "exchange-type": "back-lay",
+                  "odds": 1.66,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 723.87903,
+                  "currency": "GBP",
+                  "decimal-odds": 1.79,
+                  "exchange-type": "back-lay",
+                  "odds": 1.79,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848202300023,
+              "handicap": 5.5,
+              "id": 35148142805501002,
+              "last-price-update-time": "2026-12-17T12:54:58.942Z",
+              "market-id": 35148142803600002,
+              "name": "UNDER 5.5",
+              "prices": [
+                {
+                  "available-amount": 565.53049,
+                  "currency": "GBP",
+                  "decimal-odds": 2.28,
+                  "exchange-type": "back-lay",
+                  "odds": 2.28,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 312.96469,
+                  "currency": "GBP",
+                  "decimal-odds": 2.52,
+                  "exchange-type": "back-lay",
+                  "odds": 2.52,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 102.59775,
+          "event-id": 35140848202300023,
+          "handicap": 6.5,
+          "id": 35148142804100002,
+          "in-running-flag": false,
+          "lay-overround": 97.1536,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848202300023,
+              "handicap": 6.5,
+              "id": 35148142806101002,
+              "last-price-update-time": "2026-12-17T12:52:57.100Z",
+              "market-id": 35148142804100002,
+              "name": "OVER 6.5",
+              "prices": [
+                {
+                  "available-amount": 143.02759,
+                  "currency": "GBP",
+                  "decimal-odds": 2.06,
+                  "exchange-type": "back-lay",
+                  "odds": 2.06,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 152.92621,
+                  "currency": "GBP",
+                  "decimal-odds": 2.18,
+                  "exchange-type": "back-lay",
+                  "odds": 2.18,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848202300023,
+              "handicap": 6.5,
+              "id": 35148142806301002,
+              "last-price-update-time": "2026-12-17T12:52:57.100Z",
+              "market-id": 35148142804100002,
+              "name": "UNDER 6.5",
+              "prices": [
+                {
+                  "available-amount": 179.91319,
+                  "currency": "GBP",
+                  "decimal-odds": 1.85,
+                  "exchange-type": "back-lay",
+                  "odds": 1.85,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 151.60924,
+                  "currency": "GBP",
+                  "decimal-odds": 1.95,
+                  "exchange-type": "back-lay",
+                  "odds": 1.95,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": false,
+          "back-overround": 104.03864,
+          "event-id": 35140848202300023,
+          "handicap": 7.5,
+          "id": 35148142804400002,
+          "in-running-flag": false,
+          "lay-overround": 96.23843,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848202300023,
+              "handicap": 7.5,
+              "id": 35148142806901002,
+              "last-price-update-time": "2026-12-17T12:51:39.177Z",
+              "market-id": 35148142804400002,
+              "name": "OVER 7.5",
+              "prices": [
+                {
+                  "available-amount": 513.85149,
+                  "currency": "GBP",
+                  "decimal-odds": 3.4,
+                  "exchange-type": "back-lay",
+                  "odds": 3.4,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 95.75332,
+                  "currency": "GBP",
+                  "decimal-odds": 3.95,
+                  "exchange-type": "back-lay",
+                  "odds": 3.95,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848202300023,
+              "handicap": 7.5,
+              "id": 35148142807101002,
+              "last-price-update-time": "2026-12-17T12:51:39.177Z",
+              "market-id": 35148142804400002,
+              "name": "UNDER 7.5",
+              "prices": [
+                {
+                  "available-amount": 281.62741,
+                  "currency": "GBP",
+                  "decimal-odds": 1.34,
+                  "exchange-type": "back-lay",
+                  "odds": 1.34,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 1000.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.41,
+                  "exchange-type": "back-lay",
+                  "odds": 1.41,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": false,
+          "back-overround": 102.13416,
+          "event-id": 35140848202300023,
+          "handicap": 8.5,
+          "id": 35148142804800002,
+          "in-running-flag": false,
+          "lay-overround": 97.25866,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848202300023,
+              "handicap": 8.5,
+              "id": 35148142807701002,
+              "last-price-update-time": "2026-12-17T12:51:39.193Z",
+              "market-id": 35148142804800002,
+              "name": "OVER 8.5",
+              "prices": [
+                {
+                  "available-amount": 54.78765,
+                  "currency": "GBP",
+                  "decimal-odds": 4.8,
+                  "exchange-type": "back-lay",
+                  "odds": 4.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 28.77468,
+                  "currency": "GBP",
+                  "decimal-odds": 5.4,
+                  "exchange-type": "back-lay",
+                  "odds": 5.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848202300023,
+              "handicap": 8.5,
+              "id": 35148142807900002,
+              "last-price-update-time": "2026-12-17T12:51:39.193Z",
+              "market-id": 35148142804800002,
+              "name": "UNDER 8.5",
+              "prices": [
+                {
+                  "available-amount": 125.10729,
+                  "currency": "GBP",
+                  "decimal-odds": 1.23,
+                  "exchange-type": "back-lay",
+                  "odds": 1.23,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 557.91389,
+                  "currency": "GBP",
+                  "decimal-odds": 1.27,
+                  "exchange-type": "back-lay",
+                  "odds": 1.27,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 102.80056,
+          "event-id": 35140848202300023,
+          "handicap": 4.5,
+          "id": 35150873724500002,
+          "in-running-flag": false,
+          "lay-overround": 96.92196,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848202300023,
+              "handicap": 4.5,
+              "id": 35150873726001002,
+              "last-price-update-time": "2026-12-17T12:51:39.183Z",
+              "market-id": 35150873724500002,
+              "name": "OVER 4.5",
+              "prices": [
+                {
+                  "available-amount": 554.39172,
+                  "currency": "GBP",
+                  "decimal-odds": 1.22,
+                  "exchange-type": "back-lay",
+                  "odds": 1.22,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 87.82134,
+                  "currency": "GBP",
+                  "decimal-odds": 1.27,
+                  "exchange-type": "back-lay",
+                  "odds": 1.27,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848202300023,
+              "handicap": 4.5,
+              "id": 35150873726301002,
+              "last-price-update-time": "2026-12-17T12:51:39.183Z",
+              "market-id": 35150873724500002,
+              "name": "UNDER 4.5",
+              "prices": [
+                {
+                  "available-amount": 23.11088,
+                  "currency": "GBP",
+                  "decimal-odds": 4.8,
+                  "exchange-type": "back-lay",
+                  "odds": 4.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 42.41,
+                  "currency": "GBP",
+                  "decimal-odds": 5.5,
+                  "exchange-type": "back-lay",
+                  "odds": 5.5,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 103.6137,
+          "event-id": 35140848202300023,
+          "handicap": -1.5,
+          "id": 35148183523500002,
+          "in-running-flag": false,
+          "lay-overround": 96.45232,
+          "live": false,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848202300023,
+              "event-participant-id": 35140848204800023,
+              "handicap": -1.5,
+              "id": 35148183524801002,
+              "last-price-update-time": "2026-12-17T12:51:39.176Z",
+              "market-id": 35148183523500002,
+              "name": "Detroit Red Wings -1.5",
+              "prices": [
+                {
+                  "available-amount": 272.72516,
+                  "currency": "GBP",
+                  "decimal-odds": 5.3,
+                  "exchange-type": "back-lay",
+                  "odds": 5.3,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 106.53734,
+                  "currency": "GBP",
+                  "decimal-odds": 6.6,
+                  "exchange-type": "back-lay",
+                  "odds": 6.6,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848202300023,
+              "event-participant-id": 35140848204400023,
+              "handicap": 1.5,
+              "id": 35148183524600002,
+              "last-price-update-time": "2026-12-17T12:51:39.176Z",
+              "market-id": 35148183523500002,
+              "name": "Washington Capitals +1.5",
+              "prices": [
+                {
+                  "available-amount": 591.87408,
+                  "currency": "GBP",
+                  "decimal-odds": 1.18,
+                  "exchange-type": "back-lay",
+                  "odds": 1.18,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 1000.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.23,
+                  "exchange-type": "back-lay",
+                  "odds": 1.23,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 102.61386,
+          "event-id": 35140848202300023,
+          "handicap": 1.5,
+          "id": 35148183524000002,
+          "in-running-flag": false,
+          "lay-overround": 97.15379,
+          "live": false,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140848202300023,
+              "event-participant-id": 35140848204800023,
+              "handicap": 1.5,
+              "id": 35148183525601002,
+              "last-price-update-time": "2026-12-17T12:54:12.113Z",
+              "market-id": 35148183524000002,
+              "name": "Detroit Red Wings +1.5",
+              "prices": [
+                {
+                  "available-amount": 67.67721,
+                  "currency": "GBP",
+                  "decimal-odds": 1.66,
+                  "exchange-type": "back-lay",
+                  "odds": 1.66,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 67.53626,
+                  "currency": "GBP",
+                  "decimal-odds": 1.74,
+                  "exchange-type": "back-lay",
+                  "odds": 1.74,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140848202300023,
+              "event-participant-id": 35140848204400023,
+              "handicap": -1.5,
+              "id": 35148183525401002,
+              "last-price-update-time": "2026-12-17T12:54:12.113Z",
+              "market-id": 35148183524000002,
+              "name": "Washington Capitals -1.5",
+              "prices": [
+                {
+                  "available-amount": 49.65901,
+                  "currency": "GBP",
+                  "decimal-odds": 2.36,
+                  "exchange-type": "back-lay",
+                  "odds": 2.36,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 44.66696,
+                  "currency": "GBP",
+                  "decimal-odds": 2.52,
+                  "exchange-type": "back-lay",
+                  "odds": 2.52,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        }
+      ],
+      "meta-tags": [
+        {
+          "id": 6,
+          "name": "Ice Hockey",
+          "type": "SPORT",
+          "url-name": "ice-hockey"
+        },
+        {
+          "id": 410468520880009,
+          "name": "Live Betting",
+          "type": "OTHER",
+          "url-name": "live-betting"
+        },
+        {
+          "id": 1643523968820011,
+          "name": "NHL",
+          "type": "COMPETITION",
+          "url-name": "nhl"
+        },
+        {
+          "id": 1904152202480016,
+          "name": "United States of America",
+          "type": "COUNTRY",
+          "url-name": "united-states-of-america"
+        },
+        {
+          "id": 33828672482300065,
+          "name": "December 18th 2026",
+          "type": "DATE",
+          "url-name": "december-18th-2026"
+        }
+      ],
+      "name": "Detroit Red Wings at Washington Capitals",
+      "round": "Regular Season",
+      "season": "2026/2027 NHL",
+      "sport-id": 6,
+      "start": "2026-12-18T00:00:00.000Z",
+      "status": "open",
+      "trendable": false,
+      "venue": {
+        "capacity": 20200,
+        "external-id": "287",
+        "name": "Capital One Arena"
+      },
+      "volume": 0.13234
+    },
+    {
+      "allow-live-betting": true,
+      "category-id": [
+        6,
+        410468520880009,
+        1643523968820011,
+        1904152202480016,
+        33828672482300065
+      ],
+      "id": 35140849848500023,
+      "in-running-flag": false,
+      "markets": [
+        {
+          "allow-live-betting": true,
+          "back-overround": 101.26842,
+          "event-id": 35140849848500023,
+          "id": 35140849857200023,
+          "in-running-flag": false,
+          "lay-overround": 98.54244,
+          "live": false,
+          "market-type": "money_line",
+          "name": "Moneyline",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140849848500023,
+              "event-participant-id": 35140849856301023,
+              "id": 35140849858601023,
+              "last-price-update-time": "2026-12-17T12:56:29.231Z",
+              "market-id": 35140849857200023,
+              "name": "Los Angeles Kings",
+              "prices": [
+                {
+                  "available-amount": 9.9881,
+                  "currency": "GBP",
+                  "decimal-odds": 2.08,
+                  "exchange-type": "back-lay",
+                  "odds": 2.08,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 36.79076,
+                  "currency": "GBP",
+                  "decimal-odds": 2.16,
+                  "exchange-type": "back-lay",
+                  "odds": 2.16,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140849848500023,
+              "event-participant-id": 35140849855600023,
+              "id": 35140849858401023,
+              "last-price-update-time": "2026-12-17T12:56:29.231Z",
+              "market-id": 35140849857200023,
+              "name": "Pittsburgh Penguins",
+              "prices": [
+                {
+                  "available-amount": 32.07184,
+                  "currency": "GBP",
+                  "decimal-odds": 1.87,
+                  "exchange-type": "back-lay",
+                  "odds": 1.87,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 942.26475,
+                  "currency": "GBP",
+                  "decimal-odds": 1.93,
+                  "exchange-type": "back-lay",
+                  "odds": 1.93,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": false,
+          "back-overround": 104.28585,
+          "event-id": 35140849848500023,
+          "id": 35140849857701023,
+          "in-running-flag": false,
+          "lay-overround": 95.52385,
+          "live": false,
+          "market-type": "one_x_two",
+          "name": "Match Odds (Excluding OT)",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140849848500023,
+              "event-participant-id": 35140849856301023,
+              "id": 35140849859801023,
+              "last-price-update-time": "2026-12-17T12:51:14.590Z",
+              "market-id": 35140849857701023,
+              "name": "Los Angeles Kings",
+              "prices": [
+                {
+                  "available-amount": 127.68161,
+                  "currency": "GBP",
+                  "decimal-odds": 2.64,
+                  "exchange-type": "back-lay",
+                  "odds": 2.64,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 40.68887,
+                  "currency": "GBP",
+                  "decimal-odds": 2.88,
+                  "exchange-type": "back-lay",
+                  "odds": 2.88,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140849848500023,
+              "event-participant-id": 35140849855600023,
+              "id": 35140849859501023,
+              "last-price-update-time": "2026-12-17T12:51:14.590Z",
+              "market-id": 35140849857701023,
+              "name": "Pittsburgh Penguins",
+              "prices": [
+                {
+                  "available-amount": 151.63917,
+                  "currency": "GBP",
+                  "decimal-odds": 2.38,
+                  "exchange-type": "back-lay",
+                  "odds": 2.38,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 40.71614,
+                  "currency": "GBP",
+                  "decimal-odds": 2.56,
+                  "exchange-type": "back-lay",
+                  "odds": 2.56,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.18694
+            },
+            {
+              "event-id": 35140849848500023,
+              "id": 35140849860100023,
+              "last-price-update-time": "2026-12-17T12:56:14.919Z",
+              "market-id": 35140849857701023,
+              "name": "Draw",
+              "prices": [
+                {
+                  "available-amount": 67.52899,
+                  "currency": "GBP",
+                  "decimal-odds": 4.1,
+                  "exchange-type": "back-lay",
+                  "odds": 4.1,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 40.68142,
+                  "currency": "GBP",
+                  "decimal-odds": 4.6,
+                  "exchange-type": "back-lay",
+                  "odds": 4.6,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.18694
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 103.52305,
+          "event-id": 35140849848500023,
+          "handicap": 4.5,
+          "id": 35148157808100002,
+          "in-running-flag": false,
+          "lay-overround": 96.64351,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140849848500023,
+              "handicap": 4.5,
+              "id": 35148157809801002,
+              "last-price-update-time": "2026-12-17T12:51:14.610Z",
+              "market-id": 35148157808100002,
+              "name": "OVER 4.5",
+              "prices": [
+                {
+                  "available-amount": 517.47996,
+                  "currency": "GBP",
+                  "decimal-odds": 1.23,
+                  "exchange-type": "back-lay",
+                  "odds": 1.23,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 1000.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.28,
+                  "exchange-type": "back-lay",
+                  "odds": 1.28,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140849848500023,
+              "handicap": 4.5,
+              "id": 35148157810101002,
+              "last-price-update-time": "2026-12-17T12:51:14.610Z",
+              "market-id": 35148157808100002,
+              "name": "UNDER 4.5",
+              "prices": [
+                {
+                  "available-amount": 349.68483,
+                  "currency": "GBP",
+                  "decimal-odds": 4.5,
+                  "exchange-type": "back-lay",
+                  "odds": 4.5,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 119.02039,
+                  "currency": "GBP",
+                  "decimal-odds": 5.4,
+                  "exchange-type": "back-lay",
+                  "odds": 5.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 102.30714,
+          "event-id": 35140849848500023,
+          "handicap": 6.5,
+          "id": 35148157808700002,
+          "in-running-flag": false,
+          "lay-overround": 97.1536,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140849848500023,
+              "handicap": 6.5,
+              "id": 35148157815401002,
+              "last-price-update-time": "2026-12-17T12:56:14.913Z",
+              "market-id": 35148157808700002,
+              "name": "OVER 6.5",
+              "prices": [
+                {
+                  "available-amount": 342.59,
+                  "currency": "GBP",
+                  "decimal-odds": 2.06,
+                  "exchange-type": "back-lay",
+                  "odds": 2.06,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 227.68375,
+                  "currency": "GBP",
+                  "decimal-odds": 2.18,
+                  "exchange-type": "back-lay",
+                  "odds": 2.18,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140849848500023,
+              "handicap": 6.5,
+              "id": 35148157815801002,
+              "last-price-update-time": "2026-12-17T12:56:14.913Z",
+              "market-id": 35148157808700002,
+              "name": "UNDER 6.5",
+              "prices": [
+                {
+                  "available-amount": 86.92736,
+                  "currency": "GBP",
+                  "decimal-odds": 1.86,
+                  "exchange-type": "back-lay",
+                  "odds": 1.86,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 363.1454,
+                  "currency": "GBP",
+                  "decimal-odds": 1.95,
+                  "exchange-type": "back-lay",
+                  "odds": 1.95,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": false,
+          "back-overround": 103.61238,
+          "event-id": 35140849848500023,
+          "handicap": 7.5,
+          "id": 35148157809200002,
+          "in-running-flag": false,
+          "lay-overround": 96.563,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140849848500023,
+              "handicap": 7.5,
+              "id": 35148157816501002,
+              "last-price-update-time": "2026-12-17T12:51:14.598Z",
+              "market-id": 35148157809200002,
+              "name": "OVER 7.5",
+              "prices": [
+                {
+                  "available-amount": 473.46989,
+                  "currency": "GBP",
+                  "decimal-odds": 3.45,
+                  "exchange-type": "back-lay",
+                  "odds": 3.45,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 105.62,
+                  "currency": "GBP",
+                  "decimal-odds": 3.9,
+                  "exchange-type": "back-lay",
+                  "odds": 3.9,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140849848500023,
+              "handicap": 7.5,
+              "id": 35148157816801002,
+              "last-price-update-time": "2026-12-17T12:51:14.598Z",
+              "market-id": 35148157809200002,
+              "name": "UNDER 7.5",
+              "prices": [
+                {
+                  "available-amount": 585.54647,
+                  "currency": "GBP",
+                  "decimal-odds": 1.34,
+                  "exchange-type": "back-lay",
+                  "odds": 1.34,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 1160.00124,
+                  "currency": "GBP",
+                  "decimal-odds": 1.41,
+                  "exchange-type": "back-lay",
+                  "odds": 1.41,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 102.64987,
+          "event-id": 35140849848500023,
+          "handicap": 5.5,
+          "id": 35148170338900002,
+          "in-running-flag": false,
+          "lay-overround": 97.14757,
+          "live": false,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140849848500023,
+              "handicap": 5.5,
+              "id": 35148170339701002,
+              "last-price-update-time": "2026-12-17T12:56:14.933Z",
+              "market-id": 35148170338900002,
+              "name": "OVER 5.5",
+              "prices": [
+                {
+                  "available-amount": 89.85703,
+                  "currency": "GBP",
+                  "decimal-odds": 1.69,
+                  "exchange-type": "back-lay",
+                  "odds": 1.69,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 427.81162,
+                  "currency": "GBP",
+                  "decimal-odds": 1.77,
+                  "exchange-type": "back-lay",
+                  "odds": 1.77,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140849848500023,
+              "handicap": 5.5,
+              "id": 35148170340001002,
+              "last-price-update-time": "2026-12-17T12:56:14.933Z",
+              "market-id": 35148170338900002,
+              "name": "UNDER 5.5",
+              "prices": [
+                {
+                  "available-amount": 329.08586,
+                  "currency": "GBP",
+                  "decimal-odds": 2.3,
+                  "exchange-type": "back-lay",
+                  "odds": 2.3,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 62.00135,
+                  "currency": "GBP",
+                  "decimal-odds": 2.46,
+                  "exchange-type": "back-lay",
+                  "odds": 2.46,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 104.32901,
+          "event-id": 35140849848500023,
+          "handicap": -1.5,
+          "id": 35148182927600002,
+          "in-running-flag": false,
+          "lay-overround": 95.81881,
+          "live": false,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140849848500023,
+              "event-participant-id": 35140849856301023,
+              "handicap": -1.5,
+              "id": 35148182928801002,
+              "last-price-update-time": "2026-12-17T12:55:31.020Z",
+              "market-id": 35148182927600002,
+              "name": "Los Angeles Kings -1.5",
+              "prices": [
+                {
+                  "available-amount": 76.3722,
+                  "currency": "GBP",
+                  "decimal-odds": 3.5,
+                  "exchange-type": "back-lay",
+                  "odds": 3.5,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 322.58,
+                  "currency": "GBP",
+                  "decimal-odds": 4.1,
+                  "exchange-type": "back-lay",
+                  "odds": 4.1,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140849848500023,
+              "event-participant-id": 35140849855600023,
+              "handicap": 1.5,
+              "id": 35148182928501002,
+              "last-price-update-time": "2026-12-17T12:55:31.020Z",
+              "market-id": 35148182927600002,
+              "name": "Pittsburgh Penguins +1.5",
+              "prices": [
+                {
+                  "available-amount": 1201.20115,
+                  "currency": "GBP",
+                  "decimal-odds": 1.32,
+                  "exchange-type": "back-lay",
+                  "odds": 1.32,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 190.9305,
+                  "currency": "GBP",
+                  "decimal-odds": 1.4,
+                  "exchange-type": "back-lay",
+                  "odds": 1.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 102.71696,
+          "event-id": 35140849848500023,
+          "handicap": 1.5,
+          "id": 35148189301300002,
+          "in-running-flag": false,
+          "lay-overround": 96.96483,
+          "live": false,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35140849848500023,
+              "event-participant-id": 35140849856301023,
+              "handicap": 1.5,
+              "id": 35148189302701002,
+              "last-price-update-time": "2026-12-17T12:56:14.924Z",
+              "market-id": 35148189301300002,
+              "name": "Los Angeles Kings +1.5",
+              "prices": [
+                {
+                  "available-amount": 295.1443,
+                  "currency": "GBP",
+                  "decimal-odds": 1.43,
+                  "exchange-type": "back-lay",
+                  "odds": 1.43,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 183.28172,
+                  "currency": "GBP",
+                  "decimal-odds": 1.49,
+                  "exchange-type": "back-lay",
+                  "odds": 1.49,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35140849848500023,
+              "event-participant-id": 35140849855600023,
+              "handicap": -1.5,
+              "id": 35148189302500002,
+              "last-price-update-time": "2026-12-17T12:56:14.924Z",
+              "market-id": 35148189301300002,
+              "name": "Pittsburgh Penguins -1.5",
+              "prices": [
+                {
+                  "available-amount": 89.40572,
+                  "currency": "GBP",
+                  "decimal-odds": 3.05,
+                  "exchange-type": "back-lay",
+                  "odds": 3.05,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 126.91205,
+                  "currency": "GBP",
+                  "decimal-odds": 3.35,
+                  "exchange-type": "back-lay",
+                  "odds": 3.35,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T00:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        }
+      ],
+      "meta-tags": [
+        {
+          "id": 6,
+          "name": "Ice Hockey",
+          "type": "SPORT",
+          "url-name": "ice-hockey"
+        },
+        {
+          "id": 410468520880009,
+          "name": "Live Betting",
+          "type": "OTHER",
+          "url-name": "live-betting"
+        },
+        {
+          "id": 1643523968820011,
+          "name": "NHL",
+          "type": "COMPETITION",
+          "url-name": "nhl"
+        },
+        {
+          "id": 1904152202480016,
+          "name": "United States of America",
+          "type": "COUNTRY",
+          "url-name": "united-states-of-america"
+        },
+        {
+          "id": 33828672482300065,
+          "name": "December 18th 2026",
+          "type": "DATE",
+          "url-name": "december-18th-2026"
+        }
+      ],
+      "name": "Los Angeles Kings at Pittsburgh Penguins",
+      "round": "Regular Season",
+      "season": "2026/2027 NHL",
+      "sport-id": 6,
+      "start": "2026-12-18T00:00:00.000Z",
+      "status": "open",
+      "trendable": false,
+      "venue": {
+        "capacity": 18387,
+        "external-id": "4232",
+        "name": "PPG Paints Arena"
+      },
+      "volume": 0.18694
+    }
+  ],
+  "offset": 0,
+  "per-page": 3,
+  "total": 9
+}

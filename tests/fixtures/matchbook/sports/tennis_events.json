@@ -1,0 +1,429 @@
+{
+  "events": [
+    {
+      "allow-live-betting": true,
+      "category-id": [
+        9,
+        292957063910136,
+        410468520880009,
+        647093922800012,
+        1307059787210017,
+        34955923709500105
+      ],
+      "id": 35132768120900002,
+      "in-running-flag": true,
+      "markets": [
+        {
+          "allow-live-betting": true,
+          "back-overround": 100.90867,
+          "event-id": 35132768120900002,
+          "id": 35132768127700002,
+          "in-running-flag": true,
+          "lay-overround": 99.51308,
+          "live": true,
+          "market-type": "money_line",
+          "name": "Moneyline",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35132768120900002,
+              "event-participant-id": 35132768126600002,
+              "id": 35132768128100002,
+              "last-price-update-time": "2026-12-17T12:56:43.029Z",
+              "market-id": 35132768127700002,
+              "name": "Aneta Kucmova",
+              "prices": [
+                {
+                  "available-amount": 300.1444,
+                  "currency": "GBP",
+                  "decimal-odds": 5.1,
+                  "exchange-type": "back-lay",
+                  "odds": 5.1,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 28.5,
+                  "currency": "GBP",
+                  "decimal-odds": 5.3,
+                  "exchange-type": "back-lay",
+                  "odds": 5.3,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 39.16373,
+              "withdrawn": false
+            },
+            {
+              "event-id": 35132768120900002,
+              "event-participant-id": 35132768127000002,
+              "id": 35132768128401002,
+              "last-price-update-time": "2026-12-17T12:56:43.029Z",
+              "market-id": 35132768127700002,
+              "name": "Jenny Lim",
+              "prices": [
+                {
+                  "available-amount": 244.55001,
+                  "currency": "GBP",
+                  "decimal-odds": 1.23,
+                  "exchange-type": "back-lay",
+                  "odds": 1.23,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 170.81,
+                  "currency": "GBP",
+                  "decimal-odds": 1.24,
+                  "exchange-type": "back-lay",
+                  "odds": 1.24,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 249.53715,
+              "withdrawn": false
+            }
+          ],
+          "start": "2026-12-17T12:28:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 288.70088
+        }
+      ],
+      "meta-tags": [
+        {
+          "id": 9,
+          "name": "Tennis",
+          "type": "SPORT",
+          "url-name": "tennis"
+        },
+        {
+          "id": 292957063910136,
+          "name": "France",
+          "type": "COUNTRY",
+          "url-name": "france"
+        },
+        {
+          "id": 410468520880009,
+          "name": "Live Betting",
+          "type": "OTHER",
+          "url-name": "live-betting"
+        },
+        {
+          "id": 647093922800012,
+          "name": "R2",
+          "type": "OTHER",
+          "url-name": "r2"
+        },
+        {
+          "id": 1307059787210017,
+          "name": "WTA Limoges 125K Series",
+          "type": "COMPETITION",
+          "url-name": "wta-limoges-125k-series"
+        },
+        {
+          "id": 34955923709500105,
+          "name": "December 16th 2026",
+          "type": "DATE",
+          "url-name": "december-16th-2026"
+        }
+      ],
+      "name": "Aneta Kucmova vs Jenny Lim",
+      "round": "Round 2",
+      "season": "2026 Open BLS De LIMOGES",
+      "sport-id": 9,
+      "start": "2026-12-17T12:28:00.000Z",
+      "status": "open",
+      "trendable": false,
+      "volume": 288.70088
+    },
+    {
+      "allow-live-betting": true,
+      "category-id": [
+        9,
+        410444698700010,
+        410468520880009,
+        647093922800012,
+        34855730178100004,
+        35118142735500031
+      ],
+      "id": 35146562756600002,
+      "in-running-flag": false,
+      "markets": [
+        {
+          "allow-live-betting": true,
+          "back-overround": 101.10111,
+          "event-id": 35146562756600002,
+          "id": 35146562759900002,
+          "in-running-flag": false,
+          "lay-overround": 98.63372,
+          "live": false,
+          "market-type": "money_line",
+          "name": "Moneyline",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35146562756600002,
+              "event-participant-id": 35146562759000002,
+              "id": 35146562760400002,
+              "last-price-update-time": "2026-12-17T12:56:44.002Z",
+              "market-id": 35146562759900002,
+              "name": "Stefano Travaglia",
+              "prices": [
+                {
+                  "available-amount": 110.99708,
+                  "currency": "GBP",
+                  "decimal-odds": 1.35,
+                  "exchange-type": "back-lay",
+                  "odds": 1.35,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 53.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.37,
+                  "exchange-type": "back-lay",
+                  "odds": 1.37,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 139.8809
+            },
+            {
+              "event-id": 35146562756600002,
+              "event-participant-id": 35146562759300002,
+              "id": 35146562760800002,
+              "last-price-update-time": "2026-12-17T12:56:44.002Z",
+              "market-id": 35146562759900002,
+              "name": "Oliver Bonding",
+              "prices": [
+                {
+                  "available-amount": 35.61,
+                  "currency": "GBP",
+                  "decimal-odds": 3.7,
+                  "exchange-type": "back-lay",
+                  "odds": 3.7,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 38.84898,
+                  "currency": "GBP",
+                  "decimal-odds": 3.9,
+                  "exchange-type": "back-lay",
+                  "odds": 3.9,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 30.55093
+            }
+          ],
+          "start": "2026-12-17T13:13:19.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 170.43183
+        }
+      ],
+      "meta-tags": [
+        {
+          "id": 9,
+          "name": "Tennis",
+          "type": "SPORT",
+          "url-name": "tennis"
+        },
+        {
+          "id": 410444698700010,
+          "name": "Italy",
+          "type": "COUNTRY",
+          "url-name": "italy"
+        },
+        {
+          "id": 410468520880009,
+          "name": "Live Betting",
+          "type": "OTHER",
+          "url-name": "live-betting"
+        },
+        {
+          "id": 647093922800012,
+          "name": "R2",
+          "type": "OTHER",
+          "url-name": "r2"
+        },
+        {
+          "id": 34855730178100004,
+          "name": "December 17th 2026",
+          "type": "DATE",
+          "url-name": "december-17th-2026"
+        },
+        {
+          "id": 35118142735500031,
+          "name": "ATP Guanzate Challenger",
+          "type": "COMPETITION",
+          "url-name": "atp-guanzate-challenger"
+        }
+      ],
+      "name": "Stefano Travaglia vs Oliver Bonding",
+      "round": "Round 2",
+      "season": "2026 ATP Guanzate Challenger",
+      "sport-id": 9,
+      "start": "2026-12-17T13:13:19.000Z",
+      "status": "open",
+      "trendable": false,
+      "volume": 170.43183
+    },
+    {
+      "allow-live-betting": true,
+      "category-id": [
+        9,
+        410468520880009,
+        414996609190010,
+        647093922800012,
+        1957267172690016,
+        34855730178100004
+      ],
+      "id": 35149935251400002,
+      "in-running-flag": false,
+      "markets": [
+        {
+          "allow-live-betting": true,
+          "back-overround": 106.93115,
+          "event-id": 35149935251400002,
+          "id": 35149935256000002,
+          "in-running-flag": false,
+          "lay-overround": 93.1442,
+          "live": false,
+          "market-type": "money_line",
+          "name": "Moneyline",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149935251400002,
+              "event-participant-id": 35149935254900002,
+              "id": 35149935256600002,
+              "last-price-update-time": "2026-12-17T12:56:53.013Z",
+              "market-id": 35149935256000002,
+              "name": "Francisco Fontes Damorim",
+              "prices": [
+                {
+                  "available-amount": 819.80669,
+                  "currency": "GBP",
+                  "decimal-odds": 3.4,
+                  "exchange-type": "back-lay",
+                  "odds": 3.4,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 539.87269,
+                  "currency": "GBP",
+                  "decimal-odds": 4.8,
+                  "exchange-type": "back-lay",
+                  "odds": 4.8,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 3.14938
+            },
+            {
+              "event-id": 35149935251400002,
+              "event-participant-id": 35149935255400002,
+              "id": 35149935256901002,
+              "last-price-update-time": "2026-12-17T12:56:53.013Z",
+              "market-id": 35149935256000002,
+              "name": "Thiago Cigarran",
+              "prices": [
+                {
+                  "available-amount": 2.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.29,
+                  "exchange-type": "back-lay",
+                  "odds": 1.29,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 1999.5285,
+                  "currency": "GBP",
+                  "decimal-odds": 1.41,
+                  "exchange-type": "back-lay",
+                  "odds": 1.41,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 3.34819
+            }
+          ],
+          "start": "2026-12-17T14:05:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 6.49756
+        }
+      ],
+      "meta-tags": [
+        {
+          "id": 9,
+          "name": "Tennis",
+          "type": "SPORT",
+          "url-name": "tennis"
+        },
+        {
+          "id": 410468520880009,
+          "name": "Live Betting",
+          "type": "OTHER",
+          "url-name": "live-betting"
+        },
+        {
+          "id": 414996609190010,
+          "name": "Brazil",
+          "type": "COUNTRY",
+          "url-name": "brazil"
+        },
+        {
+          "id": 647093922800012,
+          "name": "R2",
+          "type": "OTHER",
+          "url-name": "r2"
+        },
+        {
+          "id": 1957267172690016,
+          "name": "ATP Blumenau Challenger",
+          "type": "COMPETITION",
+          "url-name": "atp-blumenau-challenger"
+        },
+        {
+          "id": 34855730178100004,
+          "name": "December 17th 2026",
+          "type": "DATE",
+          "url-name": "december-17th-2026"
+        }
+      ],
+      "name": "Francisco Fontes Damorim vs Thiago Cigarran",
+      "round": "Round 2",
+      "season": "2026 Circuito Dove Men Care",
+      "sport-id": 9,
+      "start": "2026-12-17T14:05:00.000Z",
+      "status": "open",
+      "trendable": false,
+      "volume": 6.49756
+    }
+  ],
+  "offset": 0,
+  "per-page": 3,
+  "total": 26
+}

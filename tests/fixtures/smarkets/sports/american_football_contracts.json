@@ -1,0 +1,2990 @@
+{
+  "contracts": [
+    {
+      "competitor_id": 150032,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-08T18:30:08.386Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "507517670",
+      "info": {},
+      "market_id": "184376215",
+      "modified": "2026-12-08T18:30:08.386Z",
+      "name": "49ers",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 150042,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-08T18:30:08.386Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "507517669",
+      "info": {},
+      "market_id": "184376215",
+      "modified": "2026-12-08T18:30:08.386Z",
+      "name": "Chargers",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "507582756",
+      "info": {},
+      "market_id": "184403629",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Under 47.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "507582757",
+      "info": {},
+      "market_id": "184403629",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Over 47.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "507582766",
+      "info": {},
+      "market_id": "184403634",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Under 46.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "507582767",
+      "info": {},
+      "market_id": "184403634",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Over 46.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "507582770",
+      "info": {},
+      "market_id": "184403636",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Under 45.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "507582771",
+      "info": {},
+      "market_id": "184403636",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Over 45.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "507582772",
+      "info": {},
+      "market_id": "184403637",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Under 48.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "507582773",
+      "info": {},
+      "market_id": "184403637",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Over 48.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "507582780",
+      "info": {},
+      "market_id": "184403641",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Under 49.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "507582781",
+      "info": {},
+      "market_id": "184403641",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Over 49.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "507582784",
+      "info": {},
+      "market_id": "184403643",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Under 48.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "507582785",
+      "info": {},
+      "market_id": "184403643",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Over 48.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "507582788",
+      "info": {},
+      "market_id": "184403645",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Under 46.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "507582789",
+      "info": {},
+      "market_id": "184403645",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Over 46.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "507582790",
+      "info": {},
+      "market_id": "184403646",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Under 47.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "507582791",
+      "info": {},
+      "market_id": "184403646",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Over 47.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "507582794",
+      "info": {},
+      "market_id": "184403648",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Under 49.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-08T20:20:15.907Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "507582795",
+      "info": {},
+      "market_id": "184403648",
+      "modified": "2026-12-08T20:20:15.907Z",
+      "name": "Over 49.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-13T01:15:12.614Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510104203",
+      "info": {},
+      "market_id": "185330817",
+      "modified": "2026-12-13T01:15:12.614Z",
+      "name": "Under 50.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-13T01:15:12.614Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510104204",
+      "info": {},
+      "market_id": "185330817",
+      "modified": "2026-12-13T01:15:12.614Z",
+      "name": "Over 50.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-13T01:15:12.614Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510104207",
+      "info": {},
+      "market_id": "185330819",
+      "modified": "2026-12-13T01:15:12.614Z",
+      "name": "Under 51.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-13T01:15:12.614Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510104208",
+      "info": {},
+      "market_id": "185330819",
+      "modified": "2026-12-13T01:15:12.614Z",
+      "name": "Over 51.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-13T01:15:12.614Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510104211",
+      "info": {},
+      "market_id": "185330821",
+      "modified": "2026-12-13T01:15:12.614Z",
+      "name": "Under 51.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-13T01:15:12.614Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510104212",
+      "info": {},
+      "market_id": "185330821",
+      "modified": "2026-12-13T01:15:12.614Z",
+      "name": "Over 51.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-13T01:15:12.614Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510104221",
+      "info": {},
+      "market_id": "185330826",
+      "modified": "2026-12-13T01:15:12.614Z",
+      "name": "Under 50.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-13T01:15:12.614Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510104222",
+      "info": {},
+      "market_id": "185330826",
+      "modified": "2026-12-13T01:15:12.614Z",
+      "name": "Over 50.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-13T17:17:00.516Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510587284",
+      "info": {},
+      "market_id": "185507775",
+      "modified": "2026-12-13T17:17:00.516Z",
+      "name": "Under 52.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-13T17:17:00.516Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510587285",
+      "info": {},
+      "market_id": "185507775",
+      "modified": "2026-12-13T17:17:00.516Z",
+      "name": "Over 52.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "946541"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779350",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Luke Farrell",
+      "outcome_timestamp": null,
+      "slug": "luke-farrell",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1228632"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780032",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-16T18:57:53.510Z",
+      "name": "Marlowe Wax",
+      "outcome_timestamp": null,
+      "slug": "marlowe-wax",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1242808"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780057",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T22:28:32.084Z",
+      "name": "Marques Sigle",
+      "outcome_timestamp": null,
+      "slug": "marques-sigle",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "593587"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779340",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Mike Evans",
+      "outcome_timestamp": null,
+      "slug": "mike-evans",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1398572"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779342",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Omarion Hampton",
+      "outcome_timestamp": null,
+      "slug": "omarion-hampton",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1325624"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779335",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Oronde Gadsden II",
+      "outcome_timestamp": null,
+      "slug": "oronde-gadsden-ii",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1125589"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779353",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Brayden Willis",
+      "outcome_timestamp": null,
+      "slug": "brayden-willis",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1121761"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779361",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Brock Purdy",
+      "outcome_timestamp": null,
+      "slug": "brock-purdy",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1183519"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780060",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-15T02:12:03.044Z",
+      "name": "Cam Hart",
+      "outcome_timestamp": null,
+      "slug": "cam-hart",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1058648"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779352",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Charlie Kolar",
+      "outcome_timestamp": null,
+      "slug": "charlie-kolar",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "830517"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779338",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Christian McCaffrey",
+      "outcome_timestamp": null,
+      "slug": "christian-mccaffrey",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "832098"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779360",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "David Njoku",
+      "outcome_timestamp": null,
+      "slug": "david-njoku",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "835749"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779355",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Deebo Samuel Sr.",
+      "outcome_timestamp": null,
+      "slug": "deebo-samuel-sr",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "689690"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780049",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T22:30:50.879Z",
+      "name": "DeForest Buckner",
+      "outcome_timestamp": null,
+      "slug": "deforest-buckner",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "821487"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780054",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-16T18:58:05.114Z",
+      "name": "Del'Shawn Phillips",
+      "outcome_timestamp": null,
+      "slug": "del-shawn-phillips",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "727279"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779346",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Demarcus Robinson",
+      "outcome_timestamp": null,
+      "slug": "demarcus-robinson",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1113477"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779341",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Derius Davis",
+      "outcome_timestamp": null,
+      "slug": "derius-davis",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "882298"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780058",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T22:28:25.927Z",
+      "name": "Dre Greenlaw",
+      "outcome_timestamp": null,
+      "slug": "dre-greenlaw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1049260"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780038",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-15T02:07:57.589Z",
+      "name": "Elijah Molden",
+      "outcome_timestamp": null,
+      "slug": "elijah-molden",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "839576"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780029",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T22:28:20.112Z",
+      "name": "Fred Warner",
+      "outcome_timestamp": null,
+      "slug": "fred-warner",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "733672"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779358",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "George Kittle",
+      "outcome_timestamp": null,
+      "slug": "george-kittle",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1181861"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779339",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Jacob Cowing",
+      "outcome_timestamp": null,
+      "slug": "jacob-cowing",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1271738"
+      },
+      "created": "2026-12-14T16:30:54.987Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037328",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Jaleel McLaughlin",
+      "outcome_timestamp": null,
+      "slug": "jaleel-mclaughlin",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1229073"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780031",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T22:28:25.927Z",
+      "name": "Ji'Ayir Brown",
+      "outcome_timestamp": null,
+      "slug": "ji-ayir-brown",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1400657"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779344",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-15T04:36:14.015Z",
+      "name": "Jordan James",
+      "outcome_timestamp": null,
+      "slug": "jordan-james",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1222835"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779357",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-15T04:36:14.015Z",
+      "name": "Jordan Watkins",
+      "outcome_timestamp": null,
+      "slug": "jordan-watkins",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "910562"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779359",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Justin Herbert",
+      "outcome_timestamp": null,
+      "slug": "justin-herbert",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1215772"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779333",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Kaelon Black",
+      "outcome_timestamp": null,
+      "slug": "kaelon-black",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1214405"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779345",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "KeAndre Lambert-Smith",
+      "outcome_timestamp": null,
+      "slug": "keandre-lambert-smith",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1222789"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779348",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Keaton Mitchell",
+      "outcome_timestamp": null,
+      "slug": "keaton-mitchell",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "557210"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779336",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Keenan Allen",
+      "outcome_timestamp": null,
+      "slug": "keenan-allen",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "506500"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780047",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-15T02:10:51.331Z",
+      "name": "Khalil Mack",
+      "outcome_timestamp": null,
+      "slug": "khalil-mack",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1214824"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779337",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T23:12:41.166Z",
+      "name": "Kimani Vidal",
+      "outcome_timestamp": null,
+      "slug": "kimani-vidal",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "501150"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779343",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Kyle Juszczyk",
+      "outcome_timestamp": null,
+      "slug": "kyle-juszczyk",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1218643"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779356",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Ladd McConkey",
+      "outcome_timestamp": null,
+      "slug": "ladd-mcconkey",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1213865"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779349",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Quentin Johnston",
+      "outcome_timestamp": null,
+      "slug": "quentin-johnston",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1176383"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780028",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T22:28:38.799Z",
+      "name": "Renardo Green",
+      "outcome_timestamp": null,
+      "slug": "renardo-green",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1130595"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779347",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Scott Matlock",
+      "outcome_timestamp": null,
+      "slug": "scott-matlock",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1226348"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780064",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-15T02:13:13.411Z",
+      "name": "Tarheeb Still",
+      "outcome_timestamp": null,
+      "slug": "tarheeb-still",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1214633"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779354",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Tre' Harris",
+      "outcome_timestamp": null,
+      "slug": "tre-harris",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1248757"
+      },
+      "created": "2026-12-14T00:25:04.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780056",
+      "info": {},
+      "market_id": "185585864",
+      "modified": "2026-12-17T02:04:52.357Z",
+      "name": "Tuli Tuipulotu",
+      "outcome_timestamp": null,
+      "slug": "tuli-tuipulotu",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1125589"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779381",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Brayden Willis",
+      "outcome_timestamp": null,
+      "slug": "brayden-willis",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1121761"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779392",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Brock Purdy",
+      "outcome_timestamp": null,
+      "slug": "brock-purdy",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1058648"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779389",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Charlie Kolar",
+      "outcome_timestamp": null,
+      "slug": "charlie-kolar",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "830517"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779386",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Christian McCaffrey",
+      "outcome_timestamp": null,
+      "slug": "christian-mccaffrey",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "832098"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779388",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "David Njoku",
+      "outcome_timestamp": null,
+      "slug": "david-njoku",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "835749"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779406",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Deebo Samuel Sr.",
+      "outcome_timestamp": null,
+      "slug": "deebo-samuel-sr",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "727279"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779401",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Demarcus Robinson",
+      "outcome_timestamp": null,
+      "slug": "demarcus-robinson",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1113477"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779394",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Derius Davis",
+      "outcome_timestamp": null,
+      "slug": "derius-davis",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "733672"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779390",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "George Kittle",
+      "outcome_timestamp": null,
+      "slug": "george-kittle",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1181861"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779398",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Jacob Cowing",
+      "outcome_timestamp": null,
+      "slug": "jacob-cowing",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1271738"
+      },
+      "created": "2026-12-14T16:30:54.975Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037327",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:31:10.441Z",
+      "name": "Jaleel McLaughlin",
+      "outcome_timestamp": null,
+      "slug": "jaleel-mclaughlin",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1400657"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779399",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-15T04:36:14.015Z",
+      "name": "Jordan James",
+      "outcome_timestamp": null,
+      "slug": "jordan-james",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1222835"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779384",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-15T04:36:14.015Z",
+      "name": "Jordan Watkins",
+      "outcome_timestamp": null,
+      "slug": "jordan-watkins",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "910562"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779407",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Justin Herbert",
+      "outcome_timestamp": null,
+      "slug": "justin-herbert",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1215772"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779397",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Kaelon Black",
+      "outcome_timestamp": null,
+      "slug": "kaelon-black",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1214405"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779404",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "KeAndre Lambert-Smith",
+      "outcome_timestamp": null,
+      "slug": "keandre-lambert-smith",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1222789"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779382",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Keaton Mitchell",
+      "outcome_timestamp": null,
+      "slug": "keaton-mitchell",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "557210"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779402",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Keenan Allen",
+      "outcome_timestamp": null,
+      "slug": "keenan-allen",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "501150"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779385",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Kyle Juszczyk",
+      "outcome_timestamp": null,
+      "slug": "kyle-juszczyk",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1218643"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779408",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Ladd McConkey",
+      "outcome_timestamp": null,
+      "slug": "ladd-mcconkey",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "946541"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779387",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Luke Farrell",
+      "outcome_timestamp": null,
+      "slug": "luke-farrell",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "593587"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779393",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Mike Evans",
+      "outcome_timestamp": null,
+      "slug": "mike-evans",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1398572"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779405",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Omarion Hampton",
+      "outcome_timestamp": null,
+      "slug": "omarion-hampton",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1325624"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779395",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Oronde Gadsden II",
+      "outcome_timestamp": null,
+      "slug": "oronde-gadsden-ii",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1213865"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779383",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Quentin Johnston",
+      "outcome_timestamp": null,
+      "slug": "quentin-johnston",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1130595"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779391",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Scott Matlock",
+      "outcome_timestamp": null,
+      "slug": "scott-matlock",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1214633"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779400",
+      "info": {},
+      "market_id": "185585874",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Tre' Harris",
+      "outcome_timestamp": null,
+      "slug": "tre-harris",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1125589"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779440",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Brayden Willis",
+      "outcome_timestamp": null,
+      "slug": "brayden-willis",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1121761"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779438",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Brock Purdy",
+      "outcome_timestamp": null,
+      "slug": "brock-purdy",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1058648"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779451",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Charlie Kolar",
+      "outcome_timestamp": null,
+      "slug": "charlie-kolar",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "830517"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779436",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Christian McCaffrey",
+      "outcome_timestamp": null,
+      "slug": "christian-mccaffrey",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "832098"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779437",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "David Njoku",
+      "outcome_timestamp": null,
+      "slug": "david-njoku",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "835749"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779439",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Deebo Samuel Sr.",
+      "outcome_timestamp": null,
+      "slug": "deebo-samuel-sr",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "727279"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779463",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Demarcus Robinson",
+      "outcome_timestamp": null,
+      "slug": "demarcus-robinson",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1113477"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779455",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Derius Davis",
+      "outcome_timestamp": null,
+      "slug": "derius-davis",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "733672"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779456",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "George Kittle",
+      "outcome_timestamp": null,
+      "slug": "george-kittle",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1181861"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779443",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Jacob Cowing",
+      "outcome_timestamp": null,
+      "slug": "jacob-cowing",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1271738"
+      },
+      "created": "2026-12-14T16:30:54.961Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511037326",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Jaleel McLaughlin",
+      "outcome_timestamp": null,
+      "slug": "jaleel-mclaughlin",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1400657"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779460",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-16T00:02:35.642Z",
+      "name": "Jordan James",
+      "outcome_timestamp": null,
+      "slug": "jordan-james",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1222835"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779442",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-15T04:36:14.015Z",
+      "name": "Jordan Watkins",
+      "outcome_timestamp": null,
+      "slug": "jordan-watkins",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "910562"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779457",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Justin Herbert",
+      "outcome_timestamp": null,
+      "slug": "justin-herbert",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1215772"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779453",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Kaelon Black",
+      "outcome_timestamp": null,
+      "slug": "kaelon-black",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1214405"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779458",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "KeAndre Lambert-Smith",
+      "outcome_timestamp": null,
+      "slug": "keandre-lambert-smith",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1222789"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779444",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Keaton Mitchell",
+      "outcome_timestamp": null,
+      "slug": "keaton-mitchell",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "557210"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779435",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Keenan Allen",
+      "outcome_timestamp": null,
+      "slug": "keenan-allen",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1214824"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779449",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T23:12:41.166Z",
+      "name": "Kimani Vidal",
+      "outcome_timestamp": null,
+      "slug": "kimani-vidal",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "501150"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779452",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Kyle Juszczyk",
+      "outcome_timestamp": null,
+      "slug": "kyle-juszczyk",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1218643"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779447",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Ladd McConkey",
+      "outcome_timestamp": null,
+      "slug": "ladd-mcconkey",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "946541"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779448",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Luke Farrell",
+      "outcome_timestamp": null,
+      "slug": "luke-farrell",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "593587"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779446",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Mike Evans",
+      "outcome_timestamp": null,
+      "slug": "mike-evans",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1398572"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779461",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Omarion Hampton",
+      "outcome_timestamp": null,
+      "slug": "omarion-hampton",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1325624"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779450",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Oronde Gadsden II",
+      "outcome_timestamp": null,
+      "slug": "oronde-gadsden-ii",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1213865"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779441",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Quentin Johnston",
+      "outcome_timestamp": null,
+      "slug": "quentin-johnston",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1130595"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779454",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Scott Matlock",
+      "outcome_timestamp": null,
+      "slug": "scott-matlock",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NAMED_COMPETITOR",
+        "param": "1214633"
+      },
+      "created": "2026-12-14T00:24:59.452Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510779462",
+      "info": {},
+      "market_id": "185585887",
+      "modified": "2026-12-14T16:52:43.247Z",
+      "name": "Tre' Harris",
+      "outcome_timestamp": null,
+      "slug": "tre-harris",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780205",
+      "info": {},
+      "market_id": "185586172",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Under 249.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780206",
+      "info": {},
+      "market_id": "185586172",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Over 249.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780207",
+      "info": {},
+      "market_id": "185586173",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Under 274.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780208",
+      "info": {},
+      "market_id": "185586173",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Over 274.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780217",
+      "info": {},
+      "market_id": "185586178",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Under 349.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780218",
+      "info": {},
+      "market_id": "185586178",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Over 349.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780277",
+      "info": {},
+      "market_id": "185586208",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Under 299.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780278",
+      "info": {},
+      "market_id": "185586208",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Over 299.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780299",
+      "info": {},
+      "market_id": "185586219",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Under 324.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780300",
+      "info": {},
+      "market_id": "185586219",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Over 324.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780371",
+      "info": {},
+      "market_id": "185586255",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Under 149.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780372",
+      "info": {},
+      "market_id": "185586255",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Over 149.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780377",
+      "info": {},
+      "market_id": "185586258",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Under 124.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780378",
+      "info": {},
+      "market_id": "185586258",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Over 124.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780383",
+      "info": {},
+      "market_id": "185586261",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Under 299.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.758Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780384",
+      "info": {},
+      "market_id": "185586261",
+      "modified": "2026-12-14T00:25:05.758Z",
+      "name": "Over 299.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780427",
+      "info": {},
+      "market_id": "185586283",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Under 224.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780428",
+      "info": {},
+      "market_id": "185586283",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Over 224.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780441",
+      "info": {},
+      "market_id": "185586290",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Under 249.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780442",
+      "info": {},
+      "market_id": "185586290",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Over 249.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780457",
+      "info": {},
+      "market_id": "185586298",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Under 399.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780458",
+      "info": {},
+      "market_id": "185586298",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Over 399.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780503",
+      "info": {},
+      "market_id": "185586321",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Under 174.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780504",
+      "info": {},
+      "market_id": "185586321",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Over 174.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780521",
+      "info": {},
+      "market_id": "185586330",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Under 174.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780522",
+      "info": {},
+      "market_id": "185586330",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Over 174.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780563",
+      "info": {},
+      "market_id": "185586351",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Under 224.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780564",
+      "info": {},
+      "market_id": "185586351",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Over 224.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510780573",
+      "info": {},
+      "market_id": "185586356",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Under 324.5 yards",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T00:25:05.955Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510780574",
+      "info": {},
+      "market_id": "185586356",
+      "modified": "2026-12-14T00:25:05.955Z",
+      "name": "Over 324.5 yards",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T02:03:43.203Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510814519",
+      "info": {},
+      "market_id": "185599219",
+      "modified": "2026-12-14T02:03:43.203Z",
+      "name": "Under 52.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T02:03:43.203Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510814520",
+      "info": {},
+      "market_id": "185599219",
+      "modified": "2026-12-14T02:03:43.203Z",
+      "name": "Over 52.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T02:19:26.423Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "510817222",
+      "info": {},
+      "market_id": "185600396",
+      "modified": "2026-12-14T02:19:26.423Z",
+      "name": "Under 53.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T02:19:26.423Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "510817223",
+      "info": {},
+      "market_id": "185600396",
+      "modified": "2026-12-14T02:19:26.423Z",
+      "name": "Over 53.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T16:03:11.338Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511030096",
+      "info": {},
+      "market_id": "185693628",
+      "modified": "2026-12-14T16:03:11.338Z",
+      "name": "Under 53.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T16:03:11.338Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511030097",
+      "info": {},
+      "market_id": "185693628",
+      "modified": "2026-12-14T16:03:11.338Z",
+      "name": "Over 53.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-14T16:07:22.295Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511031356",
+      "info": {},
+      "market_id": "185694207",
+      "modified": "2026-12-14T16:07:22.295Z",
+      "name": "Under 54.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-14T16:07:22.295Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511031357",
+      "info": {},
+      "market_id": "185694207",
+      "modified": "2026-12-14T16:07:22.295Z",
+      "name": "Over 54.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-15T02:51:09.341Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511236065",
+      "info": {},
+      "market_id": "185782351",
+      "modified": "2026-12-15T02:51:09.341Z",
+      "name": "Under 54.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-15T02:51:09.341Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511236066",
+      "info": {},
+      "market_id": "185782351",
+      "modified": "2026-12-15T02:51:09.341Z",
+      "name": "Over 54.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-15T15:16:43.258Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511458831",
+      "info": {},
+      "market_id": "185876625",
+      "modified": "2026-12-15T15:16:43.258Z",
+      "name": "Under 55.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-15T15:16:43.258Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511458832",
+      "info": {},
+      "market_id": "185876625",
+      "modified": "2026-12-15T15:16:43.258Z",
+      "name": "Over 55.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-15T17:11:11.650Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511494401",
+      "info": {},
+      "market_id": "185892366",
+      "modified": "2026-12-15T17:11:11.650Z",
+      "name": "Under 55.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-15T17:11:11.650Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511494402",
+      "info": {},
+      "market_id": "185892366",
+      "modified": "2026-12-15T17:11:11.650Z",
+      "name": "Over 55.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    }
+  ]
+}

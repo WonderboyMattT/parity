@@ -1,0 +1,18 @@
+[
+  {
+    "marketCount": 16,
+    "marketType": "COMBINED_TOTAL"
+  },
+  {
+    "marketCount": 16,
+    "marketType": "RT_MATCH_ODDS"
+  },
+  {
+    "marketCount": 16,
+    "marketType": "MONEY_LINE"
+  },
+  {
+    "marketCount": 16,
+    "marketType": "HANDICAP"
+  }
+]

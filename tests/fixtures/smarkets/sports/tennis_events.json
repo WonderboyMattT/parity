@@ -1,0 +1,103 @@
+{
+  "events": [
+    {
+      "bet_allowed": true,
+      "bettable": true,
+      "chart_time_period": null,
+      "created": "2026-12-16T17:51:59.812863Z",
+      "description": null,
+      "display_order": 0,
+      "end_date": null,
+      "full_slug": "/sport/tennis/challenger/atp-challenger-guanzate-italy-men-doubles/2026/12/17/13-10/vega-hernandez-d-wehnelt-k-vs-hrazdil-j-pecak-s",
+      "hidden": false,
+      "id": "45506116",
+      "inplay_enabled": true,
+      "modified": "2026-12-17T12:50:39.983082Z",
+      "name": "Vega Hernandez D / Wehnelt K vs Hrazdil J / Pecak S",
+      "parent_id": "45498684",
+      "seo_description": null,
+      "short_name": null,
+      "slug": "vega-hernandez-d-wehnelt-k-vs-hrazdil-j-pecak-s",
+      "special_rules": null,
+      "start_date": "2026-12-17",
+      "start_datetime": "2026-12-17T13:10:00Z",
+      "state": "upcoming",
+      "super_sub_enabled": false,
+      "type": "tennis_match",
+      "venue": {
+        "city": "Guanzate",
+        "country_code": "ITA",
+        "country_name": "Italy",
+        "name": "Court 6",
+        "neutral": true
+      }
+    },
+    {
+      "bet_allowed": true,
+      "bettable": true,
+      "chart_time_period": null,
+      "created": "2026-12-16T16:52:59.732226Z",
+      "description": null,
+      "display_order": 0,
+      "end_date": null,
+      "full_slug": "/sport/tennis/wta-125k/wta-125k-limoges-france-women-singles/2026/12/17/13-40/jessika-ponchet-vs-anna-lena-friedsam",
+      "hidden": false,
+      "id": "45506098",
+      "inplay_enabled": true,
+      "modified": "2026-12-17T12:11:35.439669Z",
+      "name": "Jessika Ponchet vs Anna-Lena Friedsam",
+      "parent_id": "34041003",
+      "seo_description": null,
+      "short_name": null,
+      "slug": "jessika-ponchet-vs-anna-lena-friedsam",
+      "special_rules": null,
+      "start_date": "2026-12-17",
+      "start_datetime": "2026-12-17T13:40:00Z",
+      "state": "upcoming",
+      "super_sub_enabled": false,
+      "type": "tennis_match",
+      "venue": {
+        "city": "Limoges",
+        "country_code": "FRA",
+        "country_name": "France",
+        "name": "Centre",
+        "neutral": true
+      }
+    },
+    {
+      "bet_allowed": true,
+      "bettable": true,
+      "chart_time_period": null,
+      "created": "2026-12-15T17:52:05.482201Z",
+      "description": null,
+      "display_order": 10,
+      "end_date": null,
+      "full_slug": "/sport/tennis/challenger/atp-challenger-blumenau-brazil-men-singles/2026/12/17/14-00/santiago-rodriguez-taverna-vs-federico-aguilar-cardozo",
+      "hidden": false,
+      "id": "45504337",
+      "inplay_enabled": true,
+      "modified": "2026-12-17T08:00:29.845070Z",
+      "name": "Santiago Rodriguez Taverna vs Federico Aguilar Cardozo",
+      "parent_id": "42553863",
+      "seo_description": null,
+      "short_name": null,
+      "slug": "santiago-rodriguez-taverna-vs-federico-aguilar-cardozo",
+      "special_rules": null,
+      "start_date": "2026-12-17",
+      "start_datetime": "2026-12-17T14:00:00Z",
+      "state": "upcoming",
+      "super_sub_enabled": false,
+      "type": "tennis_match",
+      "venue": {
+        "city": "Blumenau",
+        "country_code": "BRA",
+        "country_name": "Brazil",
+        "name": "Quadra 2",
+        "neutral": true
+      }
+    }
+  ],
+  "pagination": {
+    "next_page": "?state=upcoming&type=tennis_match&sort=start_datetime%2Cid&limit=3&with_new_type=False&include_hidden=False&pagination_last_id=45504337&pagination_last_start_datetime=2026-12-17T14%3A00%3A00Z"
+  }
+}

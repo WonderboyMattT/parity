@@ -1,0 +1,1688 @@
+[
+  {
+    "competition": {
+      "id": "10546028",
+      "name": "Finnish SM-Liiga"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ASIAN_HANDICAP_DOUBLE_LINE",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "lineRangeInfo": {
+        "interval": 1.0,
+        "marketUnit": "Goals",
+        "maxUnitValue": 15.5,
+        "minUnitValue": 0.5
+      },
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-17T16:30:00.000Z",
+      "marketType": "COMBINED_TOTAL",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>How many goals in total will be scored in this match? At the scheduled start time all unmatched bets will be cancelled and the market <b>turned in play</b>. This market does not include any overtime or penalty shoot-out that may be played. This market will NOT be actively managed and it is the customers' responsibility to manage their own positions.<br><br><font color=\"red\">In the event of the total goals being equal to the Total Goals market, a \"Push\" rule applies and the market will be voided/pushed.</font><br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-17T16:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36442738",
+      "name": "Ilves Tampere v KooKoo",
+      "openDate": "2026-12-17T16:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266966880",
+    "marketName": "60 Minute Total Goals",
+    "marketStartTime": "2026-12-17T16:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 2
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 3
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 4
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 5
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 6
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 7
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 8
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 9
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 10
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 11
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 12
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 13
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 14
+      },
+      {
+        "handicap": 7.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 15
+      },
+      {
+        "handicap": 7.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 16
+      },
+      {
+        "handicap": 8.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 17
+      },
+      {
+        "handicap": 8.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 18
+      },
+      {
+        "handicap": 9.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 19
+      },
+      {
+        "handicap": 9.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 20
+      },
+      {
+        "handicap": 10.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 21
+      },
+      {
+        "handicap": 10.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 22
+      },
+      {
+        "handicap": 11.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 23
+      },
+      {
+        "handicap": 11.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 24
+      },
+      {
+        "handicap": 12.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 25
+      },
+      {
+        "handicap": 12.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 26
+      },
+      {
+        "handicap": 13.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 27
+      },
+      {
+        "handicap": 13.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 28
+      },
+      {
+        "handicap": 14.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 29
+      },
+      {
+        "handicap": 14.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 30
+      },
+      {
+        "handicap": 15.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 31
+      },
+      {
+        "handicap": 15.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 32
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "10546028",
+      "name": "Finnish SM-Liiga"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ASIAN_HANDICAP_DOUBLE_LINE",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "lineRangeInfo": {
+        "interval": 1.0,
+        "marketUnit": "Goals",
+        "maxUnitValue": 15.5,
+        "minUnitValue": 0.5
+      },
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-17T16:30:00.000Z",
+      "marketType": "COMBINED_TOTAL",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>How many goals in total will be scored in this match? At the scheduled start time all unmatched bets will be cancelled and the market <b>turned in play</b>. This market does not include any overtime or penalty shoot-out that may be played. This market will NOT be actively managed and it is the customers' responsibility to manage their own positions.<br><br><font color=\"red\">In the event of the total goals being equal to the Total Goals market, a \"Push\" rule applies and the market will be voided/pushed.</font><br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-17T16:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36438994",
+      "name": "Karpat Oulu v Kiekko-Espoo",
+      "openDate": "2026-12-17T16:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266912479",
+    "marketName": "60 Minute Total Goals",
+    "marketStartTime": "2026-12-17T16:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 2
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 3
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 4
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 5
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 6
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 7
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 8
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 9
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 10
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 11
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 12
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 13
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 14
+      },
+      {
+        "handicap": 7.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 15
+      },
+      {
+        "handicap": 7.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 16
+      },
+      {
+        "handicap": 8.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 17
+      },
+      {
+        "handicap": 8.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 18
+      },
+      {
+        "handicap": 9.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 19
+      },
+      {
+        "handicap": 9.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 20
+      },
+      {
+        "handicap": 10.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 21
+      },
+      {
+        "handicap": 10.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 22
+      },
+      {
+        "handicap": 11.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 23
+      },
+      {
+        "handicap": 11.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 24
+      },
+      {
+        "handicap": 12.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 25
+      },
+      {
+        "handicap": 12.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 26
+      },
+      {
+        "handicap": 13.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 27
+      },
+      {
+        "handicap": 13.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 28
+      },
+      {
+        "handicap": 14.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 29
+      },
+      {
+        "handicap": 14.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 30
+      },
+      {
+        "handicap": 15.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 31
+      },
+      {
+        "handicap": 15.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 32
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "10546028",
+      "name": "Finnish SM-Liiga"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-17T16:30:00.000Z",
+      "marketType": "RT_MATCH_ODDS",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>Who will win this match? At the scheduled start time all unmatched bets will be cancelled and the market <b>turned in play</b>. All bets apply to the full 60 minutes, OVERTIME IS NOT INCLUDED. This market will NOT be actively managed and it is the customers responsibility to manage their own positions.<br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": true,
+      "suspendTime": "2026-12-17T16:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36442738",
+      "name": "Ilves Tampere v KooKoo",
+      "openDate": "2026-12-17T16:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266966897",
+    "marketName": "60 Minute 3 Way Match Odds",
+    "marketStartTime": "2026-12-17T16:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 2
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Tie",
+        "selectionId": 60104,
+        "sortPriority": 3
+      }
+    ],
+    "totalMatched": 3.34
+  },
+  {
+    "competition": {
+      "id": "10546028",
+      "name": "Finnish SM-Liiga"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-17T16:30:00.000Z",
+      "marketType": "MONEY_LINE",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>Who will win this match? This market WILL INCLUDE ANY OVERTIME AND SHOOTOUTS THAT MAY BE PLAYED. At the scheduled start time all unmatched bets will be cancelled and the market <b>turned in play</b>. This market will NOT be actively managed and it is the customers responsibility to manage their own positions. Dead heat rules apply. <br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-17T16:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36442738",
+      "name": "Ilves Tampere v KooKoo",
+      "openDate": "2026-12-17T16:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266966898",
+    "marketName": "Moneyline",
+    "marketStartTime": "2026-12-17T16:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 2
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "10546028",
+      "name": "Finnish SM-Liiga"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ASIAN_HANDICAP_DOUBLE_LINE",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "lineRangeInfo": {
+        "interval": 1.0,
+        "marketUnit": "Goals",
+        "maxUnitValue": 6.5,
+        "minUnitValue": -6.5
+      },
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-17T16:30:00.000Z",
+      "marketType": "HANDICAP",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "FINEST"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>Who will win this match with the stated goals handicap applied?At scheduled off all unmatched bets will be cancelled and the market <b>turned in play</b>. This market will be settled according to the score at the end of the match, including overtime and any shootouts that may be played. This market will NOT be actively managed and it is the customers responsibility to manage their own positions.<br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-17T16:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36442738",
+      "name": "Ilves Tampere v KooKoo",
+      "openDate": "2026-12-17T16:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266966865",
+    "marketName": "Handicap",
+    "marketStartTime": "2026-12-17T16:30:00.000Z",
+    "runners": [
+      {
+        "handicap": -6.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 2
+      },
+      {
+        "handicap": -5.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 3
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 4
+      },
+      {
+        "handicap": -4.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 5
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 6
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 7
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 8
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 9
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 10
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 11
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 12
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 13
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 14
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 15
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 16
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 17
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 18
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 19
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 20
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 21
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 22
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 23
+      },
+      {
+        "handicap": -4.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 24
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 25
+      },
+      {
+        "handicap": -5.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 26
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Ilves Tampere",
+        "selectionId": 261249,
+        "sortPriority": 27
+      },
+      {
+        "handicap": -6.5,
+        "runnerName": "KooKoo",
+        "selectionId": 272751,
+        "sortPriority": 28
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "10546028",
+      "name": "Finnish SM-Liiga"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ASIAN_HANDICAP_DOUBLE_LINE",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "lineRangeInfo": {
+        "interval": 1.0,
+        "marketUnit": "Goals",
+        "maxUnitValue": 6.5,
+        "minUnitValue": -6.5
+      },
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-17T16:30:00.000Z",
+      "marketType": "HANDICAP",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "FINEST"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>Who will win this match with the stated goals handicap applied?At scheduled off all unmatched bets will be cancelled and the market <b>turned in play</b>. This market will be settled according to the score at the end of the match, including overtime and any shootouts that may be played. This market will NOT be actively managed and it is the customers responsibility to manage their own positions.<br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-17T16:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36438994",
+      "name": "Karpat Oulu v Kiekko-Espoo",
+      "openDate": "2026-12-17T16:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266912464",
+    "marketName": "Handicap",
+    "marketStartTime": "2026-12-17T16:30:00.000Z",
+    "runners": [
+      {
+        "handicap": -6.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 2
+      },
+      {
+        "handicap": -5.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 3
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 4
+      },
+      {
+        "handicap": -4.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 5
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 6
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 7
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 8
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 9
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 10
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 11
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 12
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 13
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 14
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 15
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 16
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 17
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 18
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 19
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 20
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 21
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 22
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 23
+      },
+      {
+        "handicap": -4.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 24
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 25
+      },
+      {
+        "handicap": -5.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 26
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 27
+      },
+      {
+        "handicap": -6.5,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 28
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "10546028",
+      "name": "Finnish SM-Liiga"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-17T16:30:00.000Z",
+      "marketType": "MONEY_LINE",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>Who will win this match? This market WILL INCLUDE ANY OVERTIME AND SHOOTOUTS THAT MAY BE PLAYED. At the scheduled start time all unmatched bets will be cancelled and the market <b>turned in play</b>. This market will NOT be actively managed and it is the customers responsibility to manage their own positions. Dead heat rules apply. <br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-17T16:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36438994",
+      "name": "Karpat Oulu v Kiekko-Espoo",
+      "openDate": "2026-12-17T16:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266912497",
+    "marketName": "Moneyline",
+    "marketStartTime": "2026-12-17T16:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 2
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "10546028",
+      "name": "Finnish SM-Liiga"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-17T16:30:00.000Z",
+      "marketType": "RT_MATCH_ODDS",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>Who will win this match? At the scheduled start time all unmatched bets will be cancelled and the market <b>turned in play</b>. All bets apply to the full 60 minutes, OVERTIME IS NOT INCLUDED. This market will NOT be actively managed and it is the customers responsibility to manage their own positions.<br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": true,
+      "suspendTime": "2026-12-17T16:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36438994",
+      "name": "Karpat Oulu v Kiekko-Espoo",
+      "openDate": "2026-12-17T16:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266912496",
+    "marketName": "60 Minute 3 Way Match Odds",
+    "marketStartTime": "2026-12-17T16:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "Karpat Oulu",
+        "selectionId": 3411785,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Kiekko-Espoo",
+        "selectionId": 40960627,
+        "sortPriority": 2
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Tie",
+        "selectionId": 60104,
+        "sortPriority": 3
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "12550521",
+      "name": "NHL"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ASIAN_HANDICAP_DOUBLE_LINE",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "lineRangeInfo": {
+        "interval": 1.0,
+        "marketUnit": "Goals",
+        "maxUnitValue": 6.5,
+        "minUnitValue": -6.5
+      },
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-18T00:09:00.000Z",
+      "marketType": "HANDICAP",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "FINEST"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>Who will win this match with the stated goals handicap applied?At scheduled off all unmatched bets will be cancelled and the market <b>turned in play</b>. This market will be settled according to the score at the end of the match, including overtime and any shootouts that may be played. This market will NOT be actively managed and it is the customers responsibility to manage their own positions.<br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-18T00:09:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36445083",
+      "name": "Detroit Red Wings @ Washington Capitals",
+      "openDate": "2026-12-18T00:09:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266993203",
+    "marketName": "Handicap",
+    "marketStartTime": "2026-12-18T00:09:00.000Z",
+    "runners": [
+      {
+        "handicap": -6.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 2
+      },
+      {
+        "handicap": -5.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 3
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 4
+      },
+      {
+        "handicap": -4.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 5
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 6
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 7
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 8
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 9
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 10
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 11
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 12
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 13
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 14
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 15
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 16
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 17
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 18
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 19
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 20
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 21
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 22
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 23
+      },
+      {
+        "handicap": -4.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 24
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 25
+      },
+      {
+        "handicap": -5.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 26
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 27
+      },
+      {
+        "handicap": -6.5,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 28
+      }
+    ],
+    "totalMatched": 16.56
+  },
+  {
+    "competition": {
+      "id": "12550521",
+      "name": "NHL"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ASIAN_HANDICAP_DOUBLE_LINE",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "lineRangeInfo": {
+        "interval": 1.0,
+        "marketUnit": "Goals",
+        "maxUnitValue": 15.5,
+        "minUnitValue": 0.5
+      },
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-18T00:09:00.000Z",
+      "marketType": "COMBINED_TOTAL",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>How many goals in total will be scored in this match? At the scheduled start time all unmatched bets will be cancelled and the market <b>turned in play</b>. This market includes any overtime or penalty shoot-out that may be played. <FONT COLOR = \"RED\">For the avoidance of doubt, a shoot-out victory will count as one goal.</FONT>. This market will NOT be actively managed and it is the customers' responsibility to manage their own positions.<br><br><font color=\"red\">In the event of the total goals being equal to the Total Goals market, a \"Push\" rule applies and the market will be voided/pushed.</font><br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-18T00:09:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36445083",
+      "name": "Detroit Red Wings @ Washington Capitals",
+      "openDate": "2026-12-18T00:09:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266993218",
+    "marketName": "Total Goals",
+    "marketStartTime": "2026-12-18T00:09:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 2
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 3
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 4
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 5
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 6
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 7
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 8
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 9
+      },
+      {
+        "handicap": 4.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 10
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 11
+      },
+      {
+        "handicap": 5.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 12
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 13
+      },
+      {
+        "handicap": 6.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 14
+      },
+      {
+        "handicap": 7.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 15
+      },
+      {
+        "handicap": 7.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 16
+      },
+      {
+        "handicap": 8.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 17
+      },
+      {
+        "handicap": 8.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 18
+      },
+      {
+        "handicap": 9.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 19
+      },
+      {
+        "handicap": 9.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 20
+      },
+      {
+        "handicap": 10.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 21
+      },
+      {
+        "handicap": 10.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 22
+      },
+      {
+        "handicap": 11.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 23
+      },
+      {
+        "handicap": 11.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 24
+      },
+      {
+        "handicap": 12.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 25
+      },
+      {
+        "handicap": 12.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 26
+      },
+      {
+        "handicap": 13.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 27
+      },
+      {
+        "handicap": 13.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 28
+      },
+      {
+        "handicap": 14.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 29
+      },
+      {
+        "handicap": 14.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 30
+      },
+      {
+        "handicap": 15.5,
+        "runnerName": "Under",
+        "selectionId": 7017912,
+        "sortPriority": 31
+      },
+      {
+        "handicap": 15.5,
+        "runnerName": "Over",
+        "selectionId": 7017911,
+        "sortPriority": 32
+      }
+    ],
+    "totalMatched": 218.78
+  },
+  {
+    "competition": {
+      "id": "12550521",
+      "name": "NHL"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-18T00:09:00.000Z",
+      "marketType": "MONEY_LINE",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>Who will win this match? This market WILL INCLUDE ANY OVERTIME AND SHOOTOUTS THAT MAY BE PLAYED. At the scheduled start time all unmatched bets will be cancelled and the market <b>turned in play</b>. This market will NOT be actively managed and it is the customers responsibility to manage their own positions. Dead heat rules apply. <br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-18T00:09:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36445083",
+      "name": "Detroit Red Wings @ Washington Capitals",
+      "openDate": "2026-12-18T00:09:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266993236",
+    "marketName": "Moneyline",
+    "marketStartTime": "2026-12-18T00:09:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 2
+      }
+    ],
+    "totalMatched": 13.98
+  },
+  {
+    "competition": {
+      "id": "12550521",
+      "name": "NHL"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-18T00:09:00.000Z",
+      "marketType": "RT_MATCH_ODDS",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<br><br><b>MARKET INFORMATION</b><br><br>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs</a>.<br><br>Who will win this match? At the scheduled start time all unmatched bets will be cancelled and the market <b>turned in play</b>. All bets apply to the full 60 minutes, OVERTIME IS NOT INCLUDED. This market will NOT be actively managed and it is the customers responsibility to manage their own positions.<br><br>Customers should be aware that:<b><br><br><li>Transmissions described as \u201clive\u201d by some broadcasters may actually be delayed and that all in-play matches are not necessarily televised.</li><br><li>The extent of any such delay may vary, depending on the set-up through which they are receiving pictures or data.</li><br></b><br>",
+      "rulesHasDate": true,
+      "suspendTime": "2026-12-18T00:09:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36445083",
+      "name": "Detroit Red Wings @ Washington Capitals",
+      "openDate": "2026-12-18T00:09:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266993235",
+    "marketName": "60 Minute 3 Way Match Odds",
+    "marketStartTime": "2026-12-18T00:09:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "Detroit Red Wings",
+        "selectionId": 25593,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Washington Capitals",
+        "selectionId": 25610,
+        "sortPriority": 2
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Tie",
+        "selectionId": 60104,
+        "sortPriority": 3
+      }
+    ],
+    "totalMatched": 0.0
+  }
+]

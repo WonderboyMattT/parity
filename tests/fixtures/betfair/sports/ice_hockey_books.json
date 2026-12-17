@@ -1,0 +1,3713 @@
+[
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": false,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "keyLineDescription": {
+      "keyLine": [
+        {
+          "handicap": -0.5,
+          "selectionId": 3411785
+        },
+        {
+          "handicap": 0.5,
+          "selectionId": 40960627
+        }
+      ]
+    },
+    "marketId": "1.266912464",
+    "numberOfActiveRunners": 28,
+    "numberOfRunners": 28,
+    "numberOfWinners": 0,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -6.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -5.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -4.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -3.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -2.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.8,
+              "size": 120.56
+            },
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -1.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -0.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.8,
+              "size": 120.56
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.65,
+              "size": 120.56
+            },
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -0.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 3.3,
+              "size": 120.56
+            },
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -1.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -2.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -3.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -4.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -5.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "selectionId": 3411785,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -6.5,
+        "selectionId": 40960627,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 542.5,
+    "totalMatched": 0.0,
+    "version": 7830628670
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "keyLineDescription": {
+      "keyLine": [
+        {
+          "handicap": 5.5,
+          "selectionId": 7017912
+        },
+        {
+          "handicap": 5.5,
+          "selectionId": 7017911
+        }
+      ]
+    },
+    "marketId": "1.266912479",
+    "numberOfActiveRunners": 32,
+    "numberOfRunners": 32,
+    "numberOfWinners": 0,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.68,
+              "size": 2.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.9,
+              "size": 2.23
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.12,
+              "size": 2.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.48,
+              "size": 1.35
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 7.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 7.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 8.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 8.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 9.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 9.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 10.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 10.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 11.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 11.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 12.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 12.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 13.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 13.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 14.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 14.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 15.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 15.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 10.69,
+    "totalMatched": 0.0,
+    "version": 7830628672
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "marketId": "1.266912496",
+    "numberOfActiveRunners": 3,
+    "numberOfRunners": 3,
+    "numberOfWinners": 1,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.16,
+              "size": 27.11
+            },
+            {
+              "price": 2.14,
+              "size": 20.93
+            },
+            {
+              "price": 1.97,
+              "size": 14.45
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.6,
+              "size": 16.74
+            },
+            {
+              "price": 3.1,
+              "size": 12.48
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.52,
+              "size": 18.74
+            },
+            {
+              "price": 2.5,
+              "size": 25.11
+            },
+            {
+              "price": 2.4,
+              "size": 17.44
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 3.7,
+              "size": 10.49
+            },
+            {
+              "price": 3.9,
+              "size": 7.73
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 40960627,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 3.6,
+              "size": 10.37
+            },
+            {
+              "price": 1.62,
+              "size": 18.48
+            },
+            {
+              "price": 1.01,
+              "size": 10.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 7.2,
+              "size": 15.24
+            },
+            {
+              "price": 7.6,
+              "size": 7.38
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 60104,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 264.44,
+    "totalMatched": 0.0,
+    "version": 7830628674
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "marketId": "1.266912497",
+    "numberOfActiveRunners": 2,
+    "numberOfRunners": 2,
+    "numberOfWinners": 1,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.68,
+              "size": 28.29
+            },
+            {
+              "price": 1.01,
+              "size": 10.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.0,
+              "size": 19.97
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 3411785,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.0,
+              "size": 19.73
+            },
+            {
+              "price": 1.01,
+              "size": 10.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.48,
+              "size": 19.21
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 40960627,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 107.38,
+    "totalMatched": 0.0,
+    "version": 7830628676
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": false,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "keyLineDescription": {
+      "keyLine": [
+        {
+          "handicap": -1.5,
+          "selectionId": 261249
+        },
+        {
+          "handicap": 1.5,
+          "selectionId": 272751
+        }
+      ]
+    },
+    "marketId": "1.266966865",
+    "numberOfActiveRunners": 28,
+    "numberOfRunners": 28,
+    "numberOfWinners": 0,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -6.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "selectionId": 272751,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -5.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 272751,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -4.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 272751,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 3.0,
+              "size": 120.56
+            },
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -3.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 272751,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.7,
+              "size": 120.56
+            },
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -2.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 272751,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.4,
+              "size": 120.56
+            },
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -1.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -0.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 4.0,
+              "size": 120.56
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.1,
+              "size": 464.67
+            },
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -0.5,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -1.5,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -2.5,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -3.5,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -4.5,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -5.5,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "selectionId": 261249,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -6.5,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 1010.18,
+    "totalMatched": 0.0,
+    "version": 7832134444
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "keyLineDescription": {
+      "keyLine": [
+        {
+          "handicap": 5.5,
+          "selectionId": 7017912
+        },
+        {
+          "handicap": 5.5,
+          "selectionId": 7017911
+        }
+      ]
+    },
+    "marketId": "1.266966880",
+    "numberOfActiveRunners": 32,
+    "numberOfRunners": 32,
+    "numberOfWinners": 0,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.02,
+              "size": 2.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.36,
+              "size": 1.47
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.74,
+              "size": 2.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.99,
+              "size": 2.03
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 7.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 7.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 8.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 8.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 9.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 9.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 10.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 10.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 11.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 11.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 12.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 12.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 13.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 13.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 14.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 14.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 15.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 15.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 10.6,
+    "totalMatched": 0.0,
+    "version": 7832134446
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "lastMatchTime": "2026-12-17T11:17:09.959Z",
+    "marketId": "1.266966897",
+    "numberOfActiveRunners": 3,
+    "numberOfRunners": 3,
+    "numberOfWinners": 1,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.3,
+              "size": 36.09
+            },
+            {
+              "price": 1.26,
+              "size": 26.57
+            },
+            {
+              "price": 1.25,
+              "size": 41.86
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.45,
+              "size": 7.72
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "lastPriceTraded": 1.32,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 6.0,
+              "size": 31.3
+            },
+            {
+              "price": 1.14,
+              "size": 29.37
+            },
+            {
+              "price": 1.01,
+              "size": 10.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1000.0,
+              "size": 4.86
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.09,
+              "size": 55.61
+            },
+            {
+              "price": 1.01,
+              "size": 10.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1000.0,
+              "size": 9.99
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 60104,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 288.73,
+    "totalMatched": 3.34,
+    "version": 7832134448
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "marketId": "1.266966898",
+    "numberOfActiveRunners": 2,
+    "numberOfRunners": 2,
+    "numberOfWinners": 1,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.11,
+              "size": 41.77
+            },
+            {
+              "price": 1.01,
+              "size": 10.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 110.0,
+              "size": 8.42
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 261249,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 19.74
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 110.0,
+              "size": 5.0
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 272751,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 84.93,
+    "totalMatched": 0.0,
+    "version": 7832134450
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "keyLineDescription": {
+      "keyLine": [
+        {
+          "handicap": 1.5,
+          "selectionId": 25593
+        },
+        {
+          "handicap": -1.5,
+          "selectionId": 25610
+        }
+      ]
+    },
+    "lastMatchTime": "2026-12-17T11:07:08.363Z",
+    "marketId": "1.266993203",
+    "numberOfActiveRunners": 28,
+    "numberOfRunners": 28,
+    "numberOfWinners": 0,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 11.38
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -6.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [
+            {
+              "price": 1.99,
+              "size": 8.37
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 11.38
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -5.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [
+            {
+              "price": 1.99,
+              "size": 8.37
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 11.38
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -4.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [
+            {
+              "price": 1.99,
+              "size": 8.37
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 15.28,
+              "size": 12.7
+            },
+            {
+              "price": 14.0,
+              "size": 28.85
+            },
+            {
+              "price": 2.01,
+              "size": 16.66
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -3.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [
+            {
+              "price": 1.07,
+              "size": 185.53
+            },
+            {
+              "price": 1.08,
+              "size": 373.98
+            },
+            {
+              "price": 1.81,
+              "size": 10.36
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 8.0,
+              "size": 12.41
+            },
+            {
+              "price": 7.8,
+              "size": 97.48
+            },
+            {
+              "price": 7.25,
+              "size": 13.7
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 11.0,
+              "size": 17.93
+            },
+            {
+              "price": 13.5,
+              "size": 7.36
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": -2.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.1,
+              "size": 179.3
+            },
+            {
+              "price": 1.08,
+              "size": 91.96
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.15,
+              "size": 747.5
+            },
+            {
+              "price": 1.16,
+              "size": 85.62
+            },
+            {
+              "price": 1.81,
+              "size": 10.36
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 4.9,
+              "size": 21.52
+            },
+            {
+              "price": 4.84,
+              "size": 20.52
+            },
+            {
+              "price": 4.8,
+              "size": 657.68
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 6.4,
+              "size": 40.32
+            },
+            {
+              "price": 6.56,
+              "size": 15.14
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": -1.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.18,
+              "size": 302.85
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.26,
+              "size": 162.66
+            },
+            {
+              "price": 1.27,
+              "size": 2485.72
+            },
+            {
+              "price": 1.81,
+              "size": 10.36
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.62,
+              "size": 153.75
+            },
+            {
+              "price": 2.61,
+              "size": 155.22
+            },
+            {
+              "price": 2.01,
+              "size": 16.66
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.89,
+              "size": 161.29
+            },
+            {
+              "price": 2.93,
+              "size": 206.35
+            },
+            {
+              "price": 2.94,
+              "size": 33.7
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": -0.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.53,
+              "size": 304.65
+            },
+            {
+              "price": 1.51,
+              "size": 531.93
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.62,
+              "size": 498.73
+            },
+            {
+              "price": 1.81,
+              "size": 10.36
+            },
+            {
+              "price": 101.0,
+              "size": 8.4
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.66,
+              "size": 37.43
+            },
+            {
+              "price": 2.64,
+              "size": 36.98
+            },
+            {
+              "price": 2.63,
+              "size": 107.69
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.86,
+              "size": 11.42
+            },
+            {
+              "price": 2.89,
+              "size": 129.52
+            },
+            {
+              "price": 2.93,
+              "size": 206.35
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.55,
+              "size": 10.83
+            },
+            {
+              "price": 1.54,
+              "size": 10.15
+            },
+            {
+              "price": 1.53,
+              "size": 244.65
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.61,
+              "size": 122.48
+            },
+            {
+              "price": 1.62,
+              "size": 424.9
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": -0.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.67,
+              "size": 563.21
+            },
+            {
+              "price": 1.66,
+              "size": 1675.42
+            },
+            {
+              "price": 1.65,
+              "size": 240.37
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.72,
+              "size": 214.15
+            },
+            {
+              "price": 1.73,
+              "size": 171.97
+            },
+            {
+              "price": 1.76,
+              "size": 477.43
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.4,
+              "size": 10.14
+            },
+            {
+              "price": 2.38,
+              "size": 269.54
+            },
+            {
+              "price": 2.32,
+              "size": 175.7
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.48,
+              "size": 122.0
+            },
+            {
+              "price": 2.5,
+              "size": 369.2
+            },
+            {
+              "price": 2.51,
+              "size": 492.41
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": -1.5,
+        "lastPriceTraded": 2.42,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.37,
+              "size": 152.48
+            },
+            {
+              "price": 1.36,
+              "size": 163.51
+            },
+            {
+              "price": 1.35,
+              "size": 98.8
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.44,
+              "size": 81.57
+            },
+            {
+              "price": 1.46,
+              "size": 68.8
+            },
+            {
+              "price": 1.48,
+              "size": 67.11
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 3.3,
+              "size": 35.59
+            },
+            {
+              "price": 3.2,
+              "size": 31.39
+            },
+            {
+              "price": 3.08,
+              "size": 32.25
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 3.7,
+              "size": 26.86
+            },
+            {
+              "price": 3.71,
+              "size": 29.52
+            },
+            {
+              "price": 3.75,
+              "size": 59.3
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": -2.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.13,
+              "size": 87.89
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.18,
+              "size": 55.03
+            },
+            {
+              "price": 1.19,
+              "size": 83.51
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 5.8,
+              "size": 17.12
+            },
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 9.2,
+              "size": 10.79
+            },
+            {
+              "price": 9.8,
+              "size": 7.52
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": -3.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.03,
+              "size": 96.43
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.1,
+              "size": 90.29
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 11.28
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 65.0,
+              "size": 1.52
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": -4.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [
+            {
+              "price": 1.05,
+              "size": 94.59
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 6.98
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -5.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "selectionId": 25593,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.01,
+              "size": 3.01
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": -6.5,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 18846.48,
+    "totalMatched": 16.55,
+    "version": 7834578879
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "keyLineDescription": {
+      "keyLine": [
+        {
+          "handicap": 6.5,
+          "selectionId": 7017911
+        },
+        {
+          "handicap": 6.5,
+          "selectionId": 7017912
+        }
+      ]
+    },
+    "lastMatchTime": "2026-12-17T12:38:19.631Z",
+    "marketId": "1.266993218",
+    "numberOfActiveRunners": 32,
+    "numberOfRunners": 32,
+    "numberOfWinners": 0,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 0.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 1.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 34.0,
+              "size": 13.64
+            },
+            {
+              "price": 1.01,
+              "size": 4.75
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [
+            {
+              "price": 1.06,
+              "size": 93.7
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 2.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 7.0,
+              "size": 14.21
+            },
+            {
+              "price": 6.8,
+              "size": 161.63
+            },
+            {
+              "price": 6.4,
+              "size": 15.52
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 9.8,
+              "size": 146.56
+            },
+            {
+              "price": 10.5,
+              "size": 14.48
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.11,
+              "size": 1428.65
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.17,
+              "size": 85.02
+            },
+            {
+              "price": 1.18,
+              "size": 1015.6
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 3.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 4.4,
+              "size": 194.38
+            },
+            {
+              "price": 4.3,
+              "size": 23.09
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 5.6,
+              "size": 86.88
+            },
+            {
+              "price": 5.8,
+              "size": 17.12
+            },
+            {
+              "price": 5.9,
+              "size": 5.02
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.22,
+              "size": 398.81
+            },
+            {
+              "price": 1.2,
+              "size": 107.43
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.29,
+              "size": 662.99
+            },
+            {
+              "price": 1.31,
+              "size": 75.79
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 4.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.36,
+              "size": 263.69
+            },
+            {
+              "price": 2.34,
+              "size": 270.36
+            },
+            {
+              "price": 2.32,
+              "size": 314.24
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.46,
+              "size": 128.49
+            },
+            {
+              "price": 2.48,
+              "size": 234.61
+            },
+            {
+              "price": 2.52,
+              "size": 192.57
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.68,
+              "size": 368.83
+            },
+            {
+              "price": 1.67,
+              "size": 166.32
+            },
+            {
+              "price": 1.66,
+              "size": 59.83
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.73,
+              "size": 166.0
+            },
+            {
+              "price": 1.74,
+              "size": 362.6
+            },
+            {
+              "price": 1.75,
+              "size": 415.0
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 5.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.87,
+              "size": 131.76
+            },
+            {
+              "price": 1.86,
+              "size": 346.03
+            },
+            {
+              "price": 1.85,
+              "size": 353.02
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.91,
+              "size": 21.27
+            },
+            {
+              "price": 1.92,
+              "size": 131.0
+            },
+            {
+              "price": 1.93,
+              "size": 326.53
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "lastPriceTraded": 1.87,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.1,
+              "size": 19.35
+            },
+            {
+              "price": 2.08,
+              "size": 307.92
+            },
+            {
+              "price": 2.06,
+              "size": 117.11
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.16,
+              "size": 294.07
+            },
+            {
+              "price": 2.18,
+              "size": 590.47
+            },
+            {
+              "price": 2.2,
+              "size": 298.29
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 6.5,
+        "lastPriceTraded": 2.12,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.32,
+              "size": 150.46
+            },
+            {
+              "price": 1.3,
+              "size": 527.88
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.41,
+              "size": 70.42
+            },
+            {
+              "price": 1.42,
+              "size": 2191.25
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 7.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 3.45,
+              "size": 28.78
+            },
+            {
+              "price": 3.4,
+              "size": 885.96
+            },
+            {
+              "price": 3.35,
+              "size": 29.65
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 4.1,
+              "size": 24.22
+            },
+            {
+              "price": 4.2,
+              "size": 23.64
+            },
+            {
+              "price": 4.4,
+              "size": 155.96
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 7.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.2,
+              "size": 2016.94
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.27,
+              "size": 78.2
+            },
+            {
+              "price": 1.28,
+              "size": 617.84
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 8.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 4.6,
+              "size": 21.59
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 6.0,
+              "size": 16.55
+            },
+            {
+              "price": 6.2,
+              "size": 5.02
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 8.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.08,
+              "size": 166.06
+            },
+            {
+              "price": 1.07,
+              "size": 92.82
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.12,
+              "size": 88.68
+            },
+            {
+              "price": 1.13,
+              "size": 2499.81
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 9.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 9.2,
+              "size": 10.79
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 23.0,
+              "size": 4.3
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 9.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.03,
+              "size": 96.43
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.08,
+              "size": 157.9
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 10.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 13.0,
+              "size": 7.64
+            }
+          ],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 10.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 11.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 11.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 12.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 12.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 13.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 13.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 14.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 14.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 15.5,
+        "selectionId": 7017912,
+        "status": "ACTIVE"
+      },
+      {
+        "ex": {
+          "availableToBack": [],
+          "availableToLay": [],
+          "tradedVolume": []
+        },
+        "handicap": 15.5,
+        "selectionId": 7017911,
+        "status": "ACTIVE"
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 27790.62,
+    "totalMatched": 218.78,
+    "version": 7834578909
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "marketId": "1.266993235",
+    "numberOfActiveRunners": 3,
+    "numberOfRunners": 3,
+    "numberOfWinners": 1,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 3.65,
+              "size": 79.28
+            },
+            {
+              "price": 3.5,
+              "size": 51.34
+            },
+            {
+              "price": 3.45,
+              "size": 77.96
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 3.95,
+              "size": 69.7
+            },
+            {
+              "price": 4.0,
+              "size": 59.77
+            },
+            {
+              "price": 4.2,
+              "size": 56.14
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.88,
+              "size": 125.29
+            },
+            {
+              "price": 1.87,
+              "size": 99.04
+            },
+            {
+              "price": 1.85,
+              "size": 148.82
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.99,
+              "size": 139.68
+            },
+            {
+              "price": 2.0,
+              "size": 99.95
+            },
+            {
+              "price": 2.02,
+              "size": 132.68
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 4.4,
+              "size": 62.91
+            },
+            {
+              "price": 4.3,
+              "size": 65.08
+            },
+            {
+              "price": 4.0,
+              "size": 117.22
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 4.8,
+              "size": 64.39
+            },
+            {
+              "price": 5.0,
+              "size": 35.83
+            },
+            {
+              "price": 5.2,
+              "size": 45.31
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 60104,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 1976.47,
+    "totalMatched": 0.0,
+    "version": 7834578943
+  },
+  {
+    "betDelay": 0,
+    "betDelayModels": [
+      "PASSIVE"
+    ],
+    "bspReconciled": false,
+    "complete": true,
+    "crossMatching": true,
+    "inplay": false,
+    "isMarketDataDelayed": true,
+    "lastMatchTime": "2026-12-17T12:00:16.834Z",
+    "marketId": "1.266993236",
+    "numberOfActiveRunners": 2,
+    "numberOfRunners": 2,
+    "numberOfWinners": 1,
+    "runners": [
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 2.72,
+              "size": 15.96
+            },
+            {
+              "price": 2.7,
+              "size": 278.08
+            },
+            {
+              "price": 2.68,
+              "size": 334.92
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 2.82,
+              "size": 138.67
+            },
+            {
+              "price": 2.84,
+              "size": 115.03
+            },
+            {
+              "price": 2.86,
+              "size": 264.85
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "lastPriceTraded": 2.84,
+        "selectionId": 25593,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      },
+      {
+        "ex": {
+          "availableToBack": [
+            {
+              "price": 1.55,
+              "size": 252.26
+            },
+            {
+              "price": 1.54,
+              "size": 703.99
+            },
+            {
+              "price": 1.53,
+              "size": 20.0
+            }
+          ],
+          "availableToLay": [
+            {
+              "price": 1.59,
+              "size": 979.77
+            },
+            {
+              "price": 1.6,
+              "size": 120.14
+            },
+            {
+              "price": 1.61,
+              "size": 634.14
+            }
+          ],
+          "tradedVolume": []
+        },
+        "handicap": 0.0,
+        "selectionId": 25610,
+        "status": "ACTIVE",
+        "totalMatched": 0.0
+      }
+    ],
+    "runnersVoidable": false,
+    "status": "OPEN",
+    "totalAvailable": 8391.6,
+    "totalMatched": 13.97,
+    "version": 7834578945
+  }
+]

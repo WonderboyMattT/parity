@@ -1,0 +1,2048 @@
+{
+  "contracts": [
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-15T18:03:39.781Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511511814",
+      "info": {},
+      "market_id": "185900262",
+      "modified": "2026-12-15T18:03:39.781Z",
+      "name": "Hapoel Tel-Aviv",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-15T18:03:39.781Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511511815",
+      "info": {},
+      "market_id": "185900262",
+      "modified": "2026-12-15T18:03:39.781Z",
+      "name": "BC Zalgiris Kaunas",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T06:10:16.800Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731290",
+      "info": {},
+      "market_id": "185998457",
+      "modified": "2026-12-16T06:10:16.800Z",
+      "name": "Hapoel Tel-Aviv -1.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T06:10:16.800Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731291",
+      "info": {},
+      "market_id": "185998457",
+      "modified": "2026-12-16T06:10:16.800Z",
+      "name": "BC Zalgiris Kaunas +1.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "3+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731494",
+      "info": {},
+      "market_id": "185998531",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 3+",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-3-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "3+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 200,
+      "hidden": false,
+      "id": "511731495",
+      "info": {},
+      "market_id": "185998531",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 3+",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-3-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ANY_OTHER_WIN_MARGIN"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 201,
+      "hidden": false,
+      "id": "511731496",
+      "info": {},
+      "market_id": "185998531",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Any other win margin",
+      "outcome_timestamp": null,
+      "slug": "any-other-win-margin",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "YES"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731503",
+      "info": {},
+      "market_id": "185998534",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Yes",
+      "outcome_timestamp": null,
+      "slug": "yes",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NO"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731504",
+      "info": {},
+      "market_id": "185998534",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "No",
+      "outcome_timestamp": null,
+      "slug": "no",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731505",
+      "info": {},
+      "market_id": "185998535",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Under 43.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731506",
+      "info": {},
+      "market_id": "185998535",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Over 43.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731507",
+      "info": {},
+      "market_id": "185998536",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731508",
+      "info": {},
+      "market_id": "185998536",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "1-5"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731509",
+      "info": {},
+      "market_id": "185998537",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 1-5",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-1-5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "6-10"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 1,
+      "hidden": false,
+      "id": "511731511",
+      "info": {},
+      "market_id": "185998537",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 6-10",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-6-10",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "11+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 2,
+      "hidden": false,
+      "id": "511731513",
+      "info": {},
+      "market_id": "185998537",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 11+",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-11-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "11+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 198,
+      "hidden": false,
+      "id": "511731514",
+      "info": {},
+      "market_id": "185998537",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 11+",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-11-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "6-10"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 199,
+      "hidden": false,
+      "id": "511731512",
+      "info": {},
+      "market_id": "185998537",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 6-10",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-6-10",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "1-5"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 200,
+      "hidden": false,
+      "id": "511731510",
+      "info": {},
+      "market_id": "185998537",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 1-5",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-1-5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731515",
+      "info": {},
+      "market_id": "185998538",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Under 87.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731516",
+      "info": {},
+      "market_id": "185998538",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Over 87.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "3+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731517",
+      "info": {},
+      "market_id": "185998539",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 3+",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-3-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "3+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 200,
+      "hidden": false,
+      "id": "511731518",
+      "info": {},
+      "market_id": "185998539",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 3+",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-3-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ANY_OTHER_WIN_MARGIN"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 201,
+      "hidden": false,
+      "id": "511731519",
+      "info": {},
+      "market_id": "185998539",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Any other win margin",
+      "outcome_timestamp": null,
+      "slug": "any-other-win-margin",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731522",
+      "info": {},
+      "market_id": "185998541",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731523",
+      "info": {},
+      "market_id": "185998541",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731524",
+      "info": {},
+      "market_id": "185998542",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731525",
+      "info": {},
+      "market_id": "185998542",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "RANGE",
+        "param": "0-100"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731530",
+      "info": {},
+      "market_id": "185998545",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "From 0 to 100 pointss",
+      "outcome_timestamp": null,
+      "slug": "0-to-100-points",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "RANGE",
+        "param": "101-110"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 101,
+      "hidden": false,
+      "id": "511731531",
+      "info": {},
+      "market_id": "185998545",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "From 101 to 110 pointss",
+      "outcome_timestamp": null,
+      "slug": "101-to-110-points",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "RANGE",
+        "param": "111-120"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 111,
+      "hidden": false,
+      "id": "511731532",
+      "info": {},
+      "market_id": "185998545",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "From 111 to 120 pointss",
+      "outcome_timestamp": null,
+      "slug": "111-to-120-points",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "RANGE",
+        "param": "121-130"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 121,
+      "hidden": false,
+      "id": "511731533",
+      "info": {},
+      "market_id": "185998545",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "From 121 to 130 pointss",
+      "outcome_timestamp": null,
+      "slug": "121-to-130-points",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "RANGE",
+        "param": "131-140"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 131,
+      "hidden": false,
+      "id": "511731534",
+      "info": {},
+      "market_id": "185998545",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "From 131 to 140 pointss",
+      "outcome_timestamp": null,
+      "slug": "131-to-140-points",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "RANGE",
+        "param": "141-150"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 141,
+      "hidden": false,
+      "id": "511731535",
+      "info": {},
+      "market_id": "185998545",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "From 141 to 150 pointss",
+      "outcome_timestamp": null,
+      "slug": "141-to-150-points",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "RANGE",
+        "param": "151-160"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 151,
+      "hidden": false,
+      "id": "511731536",
+      "info": {},
+      "market_id": "185998545",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "From 151 to 160 pointss",
+      "outcome_timestamp": null,
+      "slug": "151-to-160-points",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "RANGE",
+        "param": "161-170"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 161,
+      "hidden": false,
+      "id": "511731537",
+      "info": {},
+      "market_id": "185998545",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "From 161 to 170 pointss",
+      "outcome_timestamp": null,
+      "slug": "161-to-170-points",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "RANGE",
+        "param": "171-180"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 171,
+      "hidden": false,
+      "id": "511731538",
+      "info": {},
+      "market_id": "185998545",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "From 171 to 180 pointss",
+      "outcome_timestamp": null,
+      "slug": "171-to-180-points",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "RANGE",
+        "param": "181+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 181,
+      "hidden": false,
+      "id": "511731539",
+      "info": {},
+      "market_id": "185998545",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "181 or more pointss",
+      "outcome_timestamp": null,
+      "slug": "181-or-more-pointss",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731540",
+      "info": {},
+      "market_id": "185998546",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv -0.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731541",
+      "info": {},
+      "market_id": "185998546",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas +0.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731542",
+      "info": {},
+      "market_id": "185998547",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731543",
+      "info": {},
+      "market_id": "185998547",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "HOME_HOME"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731544",
+      "info": {},
+      "market_id": "185998548",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv / Hapoel Tel-Aviv",
+      "outcome_timestamp": null,
+      "slug": "home-home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "HOME_AWAY"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 10,
+      "hidden": false,
+      "id": "511731545",
+      "info": {},
+      "market_id": "185998548",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv / BC Zalgiris Kaunas",
+      "outcome_timestamp": null,
+      "slug": "home-away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "HOME_DRAW"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 20,
+      "hidden": false,
+      "id": "511731546",
+      "info": {},
+      "market_id": "185998548",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv / Draw",
+      "outcome_timestamp": null,
+      "slug": "home-draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "AWAY_HOME"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 30,
+      "hidden": false,
+      "id": "511731547",
+      "info": {},
+      "market_id": "185998548",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas / Hapoel Tel-Aviv",
+      "outcome_timestamp": null,
+      "slug": "away-home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "AWAY_AWAY"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 40,
+      "hidden": false,
+      "id": "511731548",
+      "info": {},
+      "market_id": "185998548",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas / BC Zalgiris Kaunas",
+      "outcome_timestamp": null,
+      "slug": "away-away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "AWAY_DRAW"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "511731549",
+      "info": {},
+      "market_id": "185998548",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas / Draw",
+      "outcome_timestamp": null,
+      "slug": "away-draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW_HOME"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 60,
+      "hidden": false,
+      "id": "511731550",
+      "info": {},
+      "market_id": "185998548",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Draw / Hapoel Tel-Aviv",
+      "outcome_timestamp": null,
+      "slug": "draw-home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW_AWAY"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 70,
+      "hidden": false,
+      "id": "511731551",
+      "info": {},
+      "market_id": "185998548",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Draw / BC Zalgiris Kaunas",
+      "outcome_timestamp": null,
+      "slug": "draw-away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW_DRAW"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 80,
+      "hidden": false,
+      "id": "511731552",
+      "info": {},
+      "market_id": "185998548",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Draw / Draw",
+      "outcome_timestamp": null,
+      "slug": "draw-draw",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731553",
+      "info": {},
+      "market_id": "185998549",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Under 174.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731554",
+      "info": {},
+      "market_id": "185998549",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Over 174.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "3+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731555",
+      "info": {},
+      "market_id": "185998550",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 3+",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-3-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "3+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 200,
+      "hidden": false,
+      "id": "511731556",
+      "info": {},
+      "market_id": "185998550",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 3+",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-3-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ANY_OTHER_WIN_MARGIN"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 201,
+      "hidden": false,
+      "id": "511731557",
+      "info": {},
+      "market_id": "185998550",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Any other win margin",
+      "outcome_timestamp": null,
+      "slug": "any-other-win-margin",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "1-5"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731558",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 1-5",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-1-5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "6-10"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 1,
+      "hidden": false,
+      "id": "511731560",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 6-10",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-6-10",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "11-15"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 2,
+      "hidden": false,
+      "id": "511731562",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 11-15",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-11-15",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "16-20"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 3,
+      "hidden": false,
+      "id": "511731564",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 16-20",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-16-20",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "21-25"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 4,
+      "hidden": false,
+      "id": "511731566",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 21-25",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-21-25",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "26+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 5,
+      "hidden": false,
+      "id": "511731568",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 26+",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-26-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "26+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 195,
+      "hidden": false,
+      "id": "511731569",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 26+",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-26-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "21-25"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 196,
+      "hidden": false,
+      "id": "511731567",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 21-25",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-21-25",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "16-20"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 197,
+      "hidden": false,
+      "id": "511731565",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 16-20",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-16-20",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "11-15"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 198,
+      "hidden": false,
+      "id": "511731563",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 11-15",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-11-15",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "6-10"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 199,
+      "hidden": false,
+      "id": "511731561",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 6-10",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-6-10",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "1-5"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 200,
+      "hidden": false,
+      "id": "511731559",
+      "info": {},
+      "market_id": "185998551",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 1-5",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-1-5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ODD"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731572",
+      "info": {},
+      "market_id": "185998553",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Odd",
+      "outcome_timestamp": null,
+      "slug": "odd",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EVEN"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731573",
+      "info": {},
+      "market_id": "185998553",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Even",
+      "outcome_timestamp": null,
+      "slug": "even",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731574",
+      "info": {},
+      "market_id": "185998554",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731575",
+      "info": {},
+      "market_id": "185998554",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ODD"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731582",
+      "info": {},
+      "market_id": "185998558",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Odd",
+      "outcome_timestamp": null,
+      "slug": "odd",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EVEN"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731583",
+      "info": {},
+      "market_id": "185998558",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Even",
+      "outcome_timestamp": null,
+      "slug": "even",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "HOME_OVER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731584",
+      "info": {},
+      "market_id": "185998559",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv / over 87.5 points",
+      "outcome_timestamp": null,
+      "slug": "home-over-87.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW_OVER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 10,
+      "hidden": false,
+      "id": "511731585",
+      "info": {},
+      "market_id": "185998559",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Draw / over 87.5 points",
+      "outcome_timestamp": null,
+      "slug": "draw-over-87.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "AWAY_OVER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 20,
+      "hidden": false,
+      "id": "511731586",
+      "info": {},
+      "market_id": "185998559",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas / over 87.5 points",
+      "outcome_timestamp": null,
+      "slug": "away-over-87.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "HOME_UNDER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 30,
+      "hidden": false,
+      "id": "511731587",
+      "info": {},
+      "market_id": "185998559",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv / under 87.5 points",
+      "outcome_timestamp": null,
+      "slug": "home-under-87.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "DRAW_UNDER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 40,
+      "hidden": false,
+      "id": "511731588",
+      "info": {},
+      "market_id": "185998559",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Draw / under 87.5 points",
+      "outcome_timestamp": null,
+      "slug": "draw-under-87.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "AWAY_UNDER"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "511731589",
+      "info": {},
+      "market_id": "185998559",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas / under 87.5 points",
+      "outcome_timestamp": null,
+      "slug": "away-under-87.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "3+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731590",
+      "info": {},
+      "market_id": "185998560",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 3+",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-3-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "3+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 200,
+      "hidden": false,
+      "id": "511731591",
+      "info": {},
+      "market_id": "185998560",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 3+",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-3-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ANY_OTHER_WIN_MARGIN"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 201,
+      "hidden": false,
+      "id": "511731592",
+      "info": {},
+      "market_id": "185998560",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Any other win margin",
+      "outcome_timestamp": null,
+      "slug": "any-other-win-margin",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ODD"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731593",
+      "info": {},
+      "market_id": "185998561",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Odd",
+      "outcome_timestamp": null,
+      "slug": "odd",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EVEN"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511731594",
+      "info": {},
+      "market_id": "185998561",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Even",
+      "outcome_timestamp": null,
+      "slug": "even",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME",
+        "param": "6+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511731597",
+      "info": {},
+      "market_id": "185998563",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Hapoel Tel-Aviv by 6+",
+      "outcome_timestamp": null,
+      "slug": "hapoel-tel-aviv-by-6-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY",
+        "param": "6+"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 200,
+      "hidden": false,
+      "id": "511731598",
+      "info": {},
+      "market_id": "185998563",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "BC Zalgiris Kaunas by 6+",
+      "outcome_timestamp": null,
+      "slug": "bc-zalgiris-kaunas-by-6-or-more",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ANY_OTHER_WIN_MARGIN"
+      },
+      "created": "2026-12-16T06:10:56.033Z",
+      "display_order": 201,
+      "hidden": false,
+      "id": "511731599",
+      "info": {},
+      "market_id": "185998563",
+      "modified": "2026-12-16T06:10:56.033Z",
+      "name": "Any other win margin",
+      "outcome_timestamp": null,
+      "slug": "any-other-win-margin",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-16T06:13:02.580Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511732713",
+      "info": {},
+      "market_id": "185999011",
+      "modified": "2026-12-16T06:13:02.580Z",
+      "name": "Under 87.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-16T06:13:02.580Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511732714",
+      "info": {},
+      "market_id": "185999011",
+      "modified": "2026-12-16T06:13:02.580Z",
+      "name": "Over 87.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-16T06:13:12.673Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511732721",
+      "info": {},
+      "market_id": "185999015",
+      "modified": "2026-12-16T06:13:12.673Z",
+      "name": "Under 44.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-16T06:13:12.673Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511732722",
+      "info": {},
+      "market_id": "185999015",
+      "modified": "2026-12-16T06:13:12.673Z",
+      "name": "Over 44.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T17:05:18.008Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512007095",
+      "info": {},
+      "market_id": "186100029",
+      "modified": "2026-12-16T17:05:18.008Z",
+      "name": "Hapoel Tel-Aviv -0.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T17:05:18.008Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512007096",
+      "info": {},
+      "market_id": "186100029",
+      "modified": "2026-12-16T17:05:18.008Z",
+      "name": "BC Zalgiris Kaunas +0.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T17:10:39.460Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512009415",
+      "info": {},
+      "market_id": "186101061",
+      "modified": "2026-12-16T17:10:39.460Z",
+      "name": "Hapoel Tel-Aviv -0.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T17:10:39.460Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512009416",
+      "info": {},
+      "market_id": "186101061",
+      "modified": "2026-12-16T17:10:39.460Z",
+      "name": "BC Zalgiris Kaunas +0.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T18:03:01.711Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512030993",
+      "info": {},
+      "market_id": "186110599",
+      "modified": "2026-12-16T18:03:01.711Z",
+      "name": "Hapoel Tel-Aviv -0.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T18:03:01.711Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512030994",
+      "info": {},
+      "market_id": "186110599",
+      "modified": "2026-12-16T18:03:01.711Z",
+      "name": "BC Zalgiris Kaunas +0.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ODD"
+      },
+      "created": "2026-12-16T18:03:01.711Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512030995",
+      "info": {},
+      "market_id": "186110600",
+      "modified": "2026-12-16T18:03:01.711Z",
+      "name": "Odd",
+      "outcome_timestamp": null,
+      "slug": "odd",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EVEN"
+      },
+      "created": "2026-12-16T18:03:01.711Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512030996",
+      "info": {},
+      "market_id": "186110600",
+      "modified": "2026-12-16T18:03:01.711Z",
+      "name": "Even",
+      "outcome_timestamp": null,
+      "slug": "even",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T18:03:01.711Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512030999",
+      "info": {},
+      "market_id": "186110602",
+      "modified": "2026-12-16T18:03:01.711Z",
+      "name": "Hapoel Tel-Aviv",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T18:03:01.711Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512031000",
+      "info": {},
+      "market_id": "186110602",
+      "modified": "2026-12-16T18:03:01.711Z",
+      "name": "BC Zalgiris Kaunas",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-16T18:04:08.713Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512031461",
+      "info": {},
+      "market_id": "186110817",
+      "modified": "2026-12-16T18:04:08.713Z",
+      "name": "Hapoel Tel-Aviv -2.0",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-16T18:04:08.713Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512031462",
+      "info": {},
+      "market_id": "186110817",
+      "modified": "2026-12-16T18:04:08.713Z",
+      "name": "BC Zalgiris Kaunas +2.0",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-16T21:27:50.016Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512113610",
+      "info": {},
+      "market_id": "186147497",
+      "modified": "2026-12-16T21:27:50.016Z",
+      "name": "Under 85.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-16T21:27:50.016Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512113611",
+      "info": {},
+      "market_id": "186147497",
+      "modified": "2026-12-16T21:27:50.016Z",
+      "name": "Over 85.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-17T00:01:28.679Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512155240",
+      "info": {},
+      "market_id": "186165907",
+      "modified": "2026-12-17T00:01:28.679Z",
+      "name": "Under 88.0 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-17T00:01:28.679Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512155241",
+      "info": {},
+      "market_id": "186165907",
+      "modified": "2026-12-17T00:01:28.679Z",
+      "name": "Over 88.0 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-17T00:01:28.679Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512155242",
+      "info": {},
+      "market_id": "186165908",
+      "modified": "2026-12-17T00:01:28.679Z",
+      "name": "Under 174.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-17T00:01:28.679Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512155243",
+      "info": {},
+      "market_id": "186165908",
+      "modified": "2026-12-17T00:01:28.679Z",
+      "name": "Over 174.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-17T00:01:28.679Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512155244",
+      "info": {},
+      "market_id": "186165909",
+      "modified": "2026-12-17T00:01:28.679Z",
+      "name": "Hapoel Tel-Aviv -2.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-17T00:01:28.679Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512155245",
+      "info": {},
+      "market_id": "186165909",
+      "modified": "2026-12-17T00:01:28.679Z",
+      "name": "BC Zalgiris Kaunas +2.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-17T00:01:28.679Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512155246",
+      "info": {},
+      "market_id": "186165910",
+      "modified": "2026-12-17T00:01:28.679Z",
+      "name": "Under 173.5 points",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-17T00:01:28.679Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512155247",
+      "info": {},
+      "market_id": "186165910",
+      "modified": "2026-12-17T00:01:28.679Z",
+      "name": "Over 173.5 points",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-17T00:01:28.679Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512155248",
+      "info": {},
+      "market_id": "186165911",
+      "modified": "2026-12-17T00:01:28.679Z",
+      "name": "Hapoel Tel-Aviv -1.0",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-17T00:01:28.679Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512155249",
+      "info": {},
+      "market_id": "186165911",
+      "modified": "2026-12-17T00:01:28.679Z",
+      "name": "BC Zalgiris Kaunas +1.0",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26804188,
+      "contract_type": {
+        "name": "HOME"
+      },
+      "created": "2026-12-17T11:09:10.660Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512369376",
+      "info": {},
+      "market_id": "186257153",
+      "modified": "2026-12-17T11:09:10.660Z",
+      "name": "Hapoel Tel-Aviv -1.5",
+      "outcome_timestamp": null,
+      "slug": "home",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": 26803498,
+      "contract_type": {
+        "name": "AWAY"
+      },
+      "created": "2026-12-17T11:09:10.660Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512369377",
+      "info": {},
+      "market_id": "186257153",
+      "modified": "2026-12-17T11:09:10.660Z",
+      "name": "BC Zalgiris Kaunas +1.5",
+      "outcome_timestamp": null,
+      "slug": "away",
+      "state_or_outcome": "open"
+    }
+  ]
+}

@@ -1,0 +1,1750 @@
+{
+  "contracts": [
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-15T18:31:34.182Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "511524285",
+      "info": {},
+      "market_id": "185905853",
+      "modified": "2026-12-15T18:31:34.182Z",
+      "name": "Santiago Rodriguez Taverna",
+      "outcome_timestamp": null,
+      "slug": "santiago-rodriguez-taverna",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-15T18:31:34.182Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "511524286",
+      "info": {},
+      "market_id": "185905853",
+      "modified": "2026-12-15T18:31:34.182Z",
+      "name": "Federico Aguilar Cardozo",
+      "outcome_timestamp": null,
+      "slug": "federico-aguilar-cardozo",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-16T17:43:18.599Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512022644",
+      "info": {},
+      "market_id": "186106885",
+      "modified": "2026-12-16T17:43:18.599Z",
+      "name": "Jessika Ponchet",
+      "outcome_timestamp": null,
+      "slug": "jessika-ponchet",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-16T17:43:18.599Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512022645",
+      "info": {},
+      "market_id": "186106885",
+      "modified": "2026-12-16T17:43:18.599Z",
+      "name": "Anna-Lena Friedsam",
+      "outcome_timestamp": null,
+      "slug": "anna-lena-friedsam",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512050678",
+      "info": {},
+      "market_id": "186119231",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Jessika Ponchet -1.5",
+      "outcome_timestamp": null,
+      "slug": "jessika-ponchet",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512050679",
+      "info": {},
+      "market_id": "186119231",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Anna-Lena Friedsam +1.5",
+      "outcome_timestamp": null,
+      "slug": "anna-lena-friedsam",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512050682",
+      "info": {},
+      "market_id": "186119233",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Jessika Ponchet",
+      "outcome_timestamp": null,
+      "slug": "jessika-ponchet",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512050683",
+      "info": {},
+      "market_id": "186119233",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Anna-Lena Friedsam",
+      "outcome_timestamp": null,
+      "slug": "anna-lena-friedsam",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512050684",
+      "info": {},
+      "market_id": "186119234",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Under 9.5 games",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512050685",
+      "info": {},
+      "market_id": "186119234",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Over 9.5 games",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_0"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512050688",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Jessika Ponchet 6 - 0",
+      "outcome_timestamp": null,
+      "slug": "6-0",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_1"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 5,
+      "hidden": false,
+      "id": "512050690",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Jessika Ponchet 6 - 1",
+      "outcome_timestamp": null,
+      "slug": "6-1",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_2"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 10,
+      "hidden": false,
+      "id": "512050692",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Jessika Ponchet 6 - 2",
+      "outcome_timestamp": null,
+      "slug": "6-2",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_3"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 15,
+      "hidden": false,
+      "id": "512050694",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Jessika Ponchet 6 - 3",
+      "outcome_timestamp": null,
+      "slug": "6-3",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_4"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 20,
+      "hidden": false,
+      "id": "512050696",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Jessika Ponchet 6 - 4",
+      "outcome_timestamp": null,
+      "slug": "6-4",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_7_5"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 25,
+      "hidden": false,
+      "id": "512050698",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Jessika Ponchet 7 - 5",
+      "outcome_timestamp": null,
+      "slug": "7-5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_7_6"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 30,
+      "hidden": false,
+      "id": "512050700",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Jessika Ponchet 7 - 6",
+      "outcome_timestamp": null,
+      "slug": "7-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_0_6"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 35,
+      "hidden": false,
+      "id": "512050689",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Anna-Lena Friedsam 6 - 0",
+      "outcome_timestamp": null,
+      "slug": "0-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_1_6"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 40,
+      "hidden": false,
+      "id": "512050691",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Anna-Lena Friedsam 6 - 1",
+      "outcome_timestamp": null,
+      "slug": "1-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_2_6"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 45,
+      "hidden": false,
+      "id": "512050693",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Anna-Lena Friedsam 6 - 2",
+      "outcome_timestamp": null,
+      "slug": "2-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_3_6"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "512050695",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Anna-Lena Friedsam 6 - 3",
+      "outcome_timestamp": null,
+      "slug": "3-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_4_6"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 55,
+      "hidden": false,
+      "id": "512050697",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Anna-Lena Friedsam 6 - 4",
+      "outcome_timestamp": null,
+      "slug": "4-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_5_7"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 60,
+      "hidden": false,
+      "id": "512050699",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Anna-Lena Friedsam 7 - 5",
+      "outcome_timestamp": null,
+      "slug": "5-7",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_7"
+      },
+      "created": "2026-12-16T18:40:17.063Z",
+      "display_order": 65,
+      "hidden": false,
+      "id": "512050701",
+      "info": {},
+      "market_id": "186119236",
+      "modified": "2026-12-16T18:40:17.063Z",
+      "name": "Anna-Lena Friedsam 7 - 6",
+      "outcome_timestamp": null,
+      "slug": "6-7",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_0"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512088418",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna 6 - 0",
+      "outcome_timestamp": null,
+      "slug": "6-0",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_1"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 5,
+      "hidden": false,
+      "id": "512088420",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna 6 - 1",
+      "outcome_timestamp": null,
+      "slug": "6-1",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_2"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 10,
+      "hidden": false,
+      "id": "512088422",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna 6 - 2",
+      "outcome_timestamp": null,
+      "slug": "6-2",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_3"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 15,
+      "hidden": false,
+      "id": "512088424",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna 6 - 3",
+      "outcome_timestamp": null,
+      "slug": "6-3",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_4"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 20,
+      "hidden": false,
+      "id": "512088426",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna 6 - 4",
+      "outcome_timestamp": null,
+      "slug": "6-4",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_7_5"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 25,
+      "hidden": false,
+      "id": "512088428",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna 7 - 5",
+      "outcome_timestamp": null,
+      "slug": "7-5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_7_6"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 30,
+      "hidden": false,
+      "id": "512088430",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna 7 - 6",
+      "outcome_timestamp": null,
+      "slug": "7-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_0_6"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 35,
+      "hidden": false,
+      "id": "512088419",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo 6 - 0",
+      "outcome_timestamp": null,
+      "slug": "0-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_1_6"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 40,
+      "hidden": false,
+      "id": "512088421",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo 6 - 1",
+      "outcome_timestamp": null,
+      "slug": "1-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_2_6"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 45,
+      "hidden": false,
+      "id": "512088423",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo 6 - 2",
+      "outcome_timestamp": null,
+      "slug": "2-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_3_6"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 50,
+      "hidden": false,
+      "id": "512088425",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo 6 - 3",
+      "outcome_timestamp": null,
+      "slug": "3-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_4_6"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 55,
+      "hidden": false,
+      "id": "512088427",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo 6 - 4",
+      "outcome_timestamp": null,
+      "slug": "4-6",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_5_7"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 60,
+      "hidden": false,
+      "id": "512088429",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo 7 - 5",
+      "outcome_timestamp": null,
+      "slug": "5-7",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE_6_7"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 65,
+      "hidden": false,
+      "id": "512088431",
+      "info": {},
+      "market_id": "186136370",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo 7 - 6",
+      "outcome_timestamp": null,
+      "slug": "6-7",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512088434",
+      "info": {},
+      "market_id": "186136372",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna -3.5",
+      "outcome_timestamp": null,
+      "slug": "santiago-rodriguez-taverna",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512088435",
+      "info": {},
+      "market_id": "186136372",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo +3.5",
+      "outcome_timestamp": null,
+      "slug": "federico-aguilar-cardozo",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512088436",
+      "info": {},
+      "market_id": "186136373",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna",
+      "outcome_timestamp": null,
+      "slug": "santiago-rodriguez-taverna",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512088437",
+      "info": {},
+      "market_id": "186136373",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo",
+      "outcome_timestamp": null,
+      "slug": "federico-aguilar-cardozo",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512088442",
+      "info": {},
+      "market_id": "186136376",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Under 9.5 games",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512088443",
+      "info": {},
+      "market_id": "186136376",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Over 9.5 games",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512088444",
+      "info": {},
+      "market_id": "186136377",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Under 21.5 games",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512088445",
+      "info": {},
+      "market_id": "186136377",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Over 21.5 games",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512088446",
+      "info": {},
+      "market_id": "186136378",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna -1.5 games",
+      "outcome_timestamp": null,
+      "slug": "santiago-rodriguez-taverna",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512088447",
+      "info": {},
+      "market_id": "186136378",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo +1.5 games",
+      "outcome_timestamp": null,
+      "slug": "federico-aguilar-cardozo",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512088454",
+      "info": {},
+      "market_id": "186136382",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Santiago Rodriguez Taverna -1.5",
+      "outcome_timestamp": null,
+      "slug": "santiago-rodriguez-taverna",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-16T20:02:32.871Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512088455",
+      "info": {},
+      "market_id": "186136382",
+      "modified": "2026-12-16T20:02:32.871Z",
+      "name": "Federico Aguilar Cardozo +1.5",
+      "outcome_timestamp": null,
+      "slug": "federico-aguilar-cardozo",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-16T21:41:23.538Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512117940",
+      "info": {},
+      "market_id": "186149329",
+      "modified": "2026-12-16T21:41:23.538Z",
+      "name": "Vega Hernandez D / Wehnelt K",
+      "outcome_timestamp": null,
+      "slug": "vega-hernandez-d-wehnelt-k",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-16T21:41:23.538Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512117941",
+      "info": {},
+      "market_id": "186149329",
+      "modified": "2026-12-16T21:41:23.538Z",
+      "name": "Hrazdil J / Pecak S",
+      "outcome_timestamp": null,
+      "slug": "hrazdil-j-pecak-s",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-16T23:41:40.516Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512146096",
+      "info": {},
+      "market_id": "186161514",
+      "modified": "2026-12-16T23:41:40.516Z",
+      "name": "Jessika Ponchet -2.5",
+      "outcome_timestamp": null,
+      "slug": "jessika-ponchet",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-16T23:41:40.516Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512146097",
+      "info": {},
+      "market_id": "186161514",
+      "modified": "2026-12-16T23:41:40.516Z",
+      "name": "Anna-Lena Friedsam +2.5",
+      "outcome_timestamp": null,
+      "slug": "anna-lena-friedsam",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A"
+      },
+      "created": "2026-12-17T00:18:57.032Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512162826",
+      "info": {},
+      "market_id": "186169255",
+      "modified": "2026-12-17T00:18:57.032Z",
+      "name": "Jessika Ponchet -1.5 games",
+      "outcome_timestamp": null,
+      "slug": "jessika-ponchet",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B"
+      },
+      "created": "2026-12-17T00:18:57.032Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512162827",
+      "info": {},
+      "market_id": "186169255",
+      "modified": "2026-12-17T00:18:57.032Z",
+      "name": "Anna-Lena Friedsam +1.5 games",
+      "outcome_timestamp": null,
+      "slug": "anna-lena-friedsam",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-17T00:35:23.984Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512177748",
+      "info": {},
+      "market_id": "186175499",
+      "modified": "2026-12-17T00:35:23.984Z",
+      "name": "Under 22.0 games",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-17T00:35:23.984Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512177749",
+      "info": {},
+      "market_id": "186175499",
+      "modified": "2026-12-17T00:35:23.984Z",
+      "name": "Over 22.0 games",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512291655",
+      "info": {},
+      "market_id": "186223730",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Under 12.0 games",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512291656",
+      "info": {},
+      "market_id": "186223730",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Over 12.0 games",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EXACT_SET",
+        "param": "2"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 20,
+      "hidden": false,
+      "id": "512291657",
+      "info": {},
+      "market_id": "186223731",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "2 sets",
+      "outcome_timestamp": null,
+      "slug": "2-sets",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EXACT_SET",
+        "param": "3"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 30,
+      "hidden": false,
+      "id": "512291658",
+      "info": {},
+      "market_id": "186223731",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "3 sets",
+      "outcome_timestamp": null,
+      "slug": "3-sets",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ODD"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512291659",
+      "info": {},
+      "market_id": "186223732",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Odd",
+      "outcome_timestamp": null,
+      "slug": "odd",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EVEN"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512291660",
+      "info": {},
+      "market_id": "186223732",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Even",
+      "outcome_timestamp": null,
+      "slug": "even",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "YES"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512291661",
+      "info": {},
+      "market_id": "186223733",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Yes",
+      "outcome_timestamp": null,
+      "slug": "yes",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NO"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512291662",
+      "info": {},
+      "market_id": "186223733",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "No",
+      "outcome_timestamp": null,
+      "slug": "no",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512291663",
+      "info": {},
+      "market_id": "186223734",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Under 12.5 games",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512291664",
+      "info": {},
+      "market_id": "186223734",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Over 12.5 games",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "YES"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512291665",
+      "info": {},
+      "market_id": "186223735",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Yes",
+      "outcome_timestamp": null,
+      "slug": "yes",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NO"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512291666",
+      "info": {},
+      "market_id": "186223735",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "No",
+      "outcome_timestamp": null,
+      "slug": "no",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "YES"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512291667",
+      "info": {},
+      "market_id": "186223736",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Yes",
+      "outcome_timestamp": null,
+      "slug": "yes",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NO"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512291668",
+      "info": {},
+      "market_id": "186223736",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "No",
+      "outcome_timestamp": null,
+      "slug": "no",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE",
+        "param": "2-0"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512291669",
+      "info": {},
+      "market_id": "186223737",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Jessika Ponchet 2 - 0",
+      "outcome_timestamp": null,
+      "slug": "2-0",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE",
+        "param": "2-1"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 1,
+      "hidden": false,
+      "id": "512291671",
+      "info": {},
+      "market_id": "186223737",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Jessika Ponchet 2 - 1",
+      "outcome_timestamp": null,
+      "slug": "2-1",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE",
+        "param": "0-2"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 2,
+      "hidden": false,
+      "id": "512291670",
+      "info": {},
+      "market_id": "186223737",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Anna-Lena Friedsam 2 - 0",
+      "outcome_timestamp": null,
+      "slug": "0-2",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE",
+        "param": "1-2"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 3,
+      "hidden": false,
+      "id": "512291672",
+      "info": {},
+      "market_id": "186223737",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Anna-Lena Friedsam 2 - 1",
+      "outcome_timestamp": null,
+      "slug": "1-2",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A_OVER"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512291673",
+      "info": {},
+      "market_id": "186223738",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Jessika Ponchet / over 22.5 games",
+      "outcome_timestamp": null,
+      "slug": "a-over-22.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A_UNDER"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 10,
+      "hidden": false,
+      "id": "512291674",
+      "info": {},
+      "market_id": "186223738",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Jessika Ponchet / under 22.5 games",
+      "outcome_timestamp": null,
+      "slug": "a-under-22.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B_OVER"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 20,
+      "hidden": false,
+      "id": "512291675",
+      "info": {},
+      "market_id": "186223738",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Anna-Lena Friedsam / over 22.5 games",
+      "outcome_timestamp": null,
+      "slug": "b-over-22.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B_UNDER"
+      },
+      "created": "2026-12-17T06:40:20.749Z",
+      "display_order": 30,
+      "hidden": false,
+      "id": "512291676",
+      "info": {},
+      "market_id": "186223738",
+      "modified": "2026-12-17T06:40:20.749Z",
+      "name": "Anna-Lena Friedsam / under 22.5 games",
+      "outcome_timestamp": null,
+      "slug": "b-under-22.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512308287",
+      "info": {},
+      "market_id": "186231514",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Under 12.5 games",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512308288",
+      "info": {},
+      "market_id": "186231514",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Over 12.5 games",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "UNDER"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512308289",
+      "info": {},
+      "market_id": "186231515",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Under 11.5 games",
+      "outcome_timestamp": null,
+      "slug": "under",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "OVER"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512308290",
+      "info": {},
+      "market_id": "186231515",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Over 11.5 games",
+      "outcome_timestamp": null,
+      "slug": "over",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "ODD"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512308291",
+      "info": {},
+      "market_id": "186231516",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Odd",
+      "outcome_timestamp": null,
+      "slug": "odd",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EVEN"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512308292",
+      "info": {},
+      "market_id": "186231516",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Even",
+      "outcome_timestamp": null,
+      "slug": "even",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE",
+        "param": "2-0"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512308293",
+      "info": {},
+      "market_id": "186231517",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Santiago Rodriguez Taverna 2 - 0",
+      "outcome_timestamp": null,
+      "slug": "2-0",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE",
+        "param": "2-1"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 1,
+      "hidden": false,
+      "id": "512308295",
+      "info": {},
+      "market_id": "186231517",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Santiago Rodriguez Taverna 2 - 1",
+      "outcome_timestamp": null,
+      "slug": "2-1",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE",
+        "param": "0-2"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 2,
+      "hidden": false,
+      "id": "512308294",
+      "info": {},
+      "market_id": "186231517",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Federico Aguilar Cardozo 2 - 0",
+      "outcome_timestamp": null,
+      "slug": "0-2",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "SCORE",
+        "param": "1-2"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 3,
+      "hidden": false,
+      "id": "512308296",
+      "info": {},
+      "market_id": "186231517",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Federico Aguilar Cardozo 2 - 1",
+      "outcome_timestamp": null,
+      "slug": "1-2",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EXACT_SET",
+        "param": "2"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 20,
+      "hidden": false,
+      "id": "512308297",
+      "info": {},
+      "market_id": "186231518",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "2 sets",
+      "outcome_timestamp": null,
+      "slug": "2-sets",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "EXACT_SET",
+        "param": "3"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 30,
+      "hidden": false,
+      "id": "512308298",
+      "info": {},
+      "market_id": "186231518",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "3 sets",
+      "outcome_timestamp": null,
+      "slug": "3-sets",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A_OVER"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512308299",
+      "info": {},
+      "market_id": "186231519",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Santiago Rodriguez Taverna / over 21.5 games",
+      "outcome_timestamp": null,
+      "slug": "a-over-21.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_A_UNDER"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 10,
+      "hidden": false,
+      "id": "512308300",
+      "info": {},
+      "market_id": "186231519",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Santiago Rodriguez Taverna / under 21.5 games",
+      "outcome_timestamp": null,
+      "slug": "a-under-21.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B_OVER"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 20,
+      "hidden": false,
+      "id": "512308301",
+      "info": {},
+      "market_id": "186231519",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Federico Aguilar Cardozo / over 21.5 games",
+      "outcome_timestamp": null,
+      "slug": "b-over-21.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "PLAYER_B_UNDER"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 30,
+      "hidden": false,
+      "id": "512308302",
+      "info": {},
+      "market_id": "186231519",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Federico Aguilar Cardozo / under 21.5 games",
+      "outcome_timestamp": null,
+      "slug": "b-under-21.5",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "YES"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512308303",
+      "info": {},
+      "market_id": "186231520",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Yes",
+      "outcome_timestamp": null,
+      "slug": "yes",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NO"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512308304",
+      "info": {},
+      "market_id": "186231520",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "No",
+      "outcome_timestamp": null,
+      "slug": "no",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "YES"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512308305",
+      "info": {},
+      "market_id": "186231521",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Yes",
+      "outcome_timestamp": null,
+      "slug": "yes",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NO"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512308306",
+      "info": {},
+      "market_id": "186231521",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "No",
+      "outcome_timestamp": null,
+      "slug": "no",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "YES"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 0,
+      "hidden": false,
+      "id": "512308307",
+      "info": {},
+      "market_id": "186231522",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "Yes",
+      "outcome_timestamp": null,
+      "slug": "yes",
+      "state_or_outcome": "open"
+    },
+    {
+      "competitor_id": null,
+      "contract_type": {
+        "name": "NO"
+      },
+      "created": "2026-12-17T08:00:17.692Z",
+      "display_order": 100,
+      "hidden": false,
+      "id": "512308308",
+      "info": {},
+      "market_id": "186231522",
+      "modified": "2026-12-17T08:00:17.692Z",
+      "name": "No",
+      "outcome_timestamp": null,
+      "slug": "no",
+      "state_or_outcome": "open"
+    }
+  ]
+}

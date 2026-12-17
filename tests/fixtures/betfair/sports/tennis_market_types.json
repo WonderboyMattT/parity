@@ -1,0 +1,194 @@
+[
+  {
+    "marketCount": 55,
+    "marketType": "MATCH_ODDS"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_10"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_10"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_11"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_11"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_11"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_12"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_12"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_01"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_01"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_12"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_13"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_02"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_01"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_13"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_02"
+  },
+  {
+    "marketCount": 27,
+    "marketType": "SET_BETTING"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_03"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_02"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_13"
+  },
+  {
+    "marketCount": 54,
+    "marketType": "SET_WINNER"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_03"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_03"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_04"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_04"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_05"
+  },
+  {
+    "marketCount": 4,
+    "marketType": "COMBINED_TOTAL"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_04"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_05"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_05"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_06"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_06"
+  },
+  {
+    "marketCount": 4,
+    "marketType": "SET_CORRECT_SCORE"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_07"
+  },
+  {
+    "marketCount": 4,
+    "marketType": "NUMBER_OF_SETS"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_06"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_07"
+  },
+  {
+    "marketCount": 4,
+    "marketType": "PLAYER_B_WIN_A_SET"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_07"
+  },
+  {
+    "marketCount": 4,
+    "marketType": "PLAYER_A_WIN_A_SET"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_08"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_08"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_08"
+  },
+  {
+    "marketCount": 4,
+    "marketType": "HANDICAP"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_02_09"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_09"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_03_10"
+  },
+  {
+    "marketCount": 6,
+    "marketType": "GAME_BY_GAME_01_09"
+  }
+]

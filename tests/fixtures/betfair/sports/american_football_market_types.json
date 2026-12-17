@@ -1,0 +1,62 @@
+[
+  {
+    "marketCount": 1,
+    "marketType": "BTTS_10_POINTS"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "1ST_QUARTER_TD"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "HALF_HIGHEST_SCORING"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "BTTS_20_POINTS"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "TO_SCORE_A_TOUCHDOWN"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "RUSHING_YARDS_1"
+  },
+  {
+    "marketCount": 4,
+    "marketType": "COMBINED_TOTAL"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "1ST_TOUCHDOWN_SCORER"
+  },
+  {
+    "marketCount": 4,
+    "marketType": "HANDICAP"
+  },
+  {
+    "marketCount": 4,
+    "marketType": "MATCH_ODDS"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "RUSHING_YARDS_2"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "PASSING_YARDS_2"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "PASSING_YARDS_1"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "RECEIVING_YARDS_2"
+  },
+  {
+    "marketCount": 1,
+    "marketType": "RECEIVING_YARDS_1"
+  }
+]
