@@ -15,6 +15,7 @@ from typing import Any, Protocol
 
 from parity.config import Settings
 from parity.core.models import Event, Quote, VenueMarket
+from parity.core.num import finite
 from parity.venues.base import VenueAdapter
 
 SOCCER_EVENT_TYPE_ID = "1"
@@ -50,7 +51,7 @@ class BetfairClient(Protocol):
 
 
 def _dec(value: Any) -> Decimal | None:
-    return None if value is None else Decimal(str(value))
+    return finite(value)
 
 
 def _parse_time(value: str) -> datetime:
@@ -78,15 +79,18 @@ def total_market_type(sport: str, market_name: str) -> str:
 
 
 def _best(ladder: list[dict[str, Any]]) -> tuple[Decimal | None, Decimal | None]:
-    if not ladder:
-        return None, None
-    top = ladder[0]
-    return _dec(top.get("price")), _dec(top.get("size"))
+    levels = _levels(ladder, 1)
+    return levels[0] if levels else (None, None)
 
 
 def _levels(ladder: list[dict[str, Any]], n: int = 3) -> list[tuple[Decimal, Decimal]]:
     """Betfair ladders come best first: (price, size) for the top n levels."""
-    return [(Decimal(str(lv["price"])), Decimal(str(lv["size"]))) for lv in ladder[:n]]
+    out = []
+    for lv in ladder:
+        price, size = finite(lv.get("price")), finite(lv.get("size"))
+        if price is not None and size is not None:
+            out.append((price, size))
+    return out[:n]
 
 
 class BetfairAdapter(VenueAdapter):
@@ -192,7 +196,9 @@ class BetfairAdapter(VenueAdapter):
             side = parts[0].lower() if parts else ""
             if side not in ("over", "under"):
                 continue
-            handicap = Decimal(str(runner.get("handicap") or 0))
+            handicap = finite(runner.get("handicap") or 0)
+            if handicap is None:
+                continue
             # football: "Over 2.5 Goals" (handicap 0); US sports: plain "Over" with a handicap.
             # Anything else (e.g. a player prop "Over 57.5") is not a game total.
             if sport == "football":
@@ -259,8 +265,8 @@ class BetfairAdapter(VenueAdapter):
     ) -> list[Quote]:
         base = book["marketId"]
         sel_map = self._selections.get(base, {})
-        if book.get("totalMatched") is not None:
-            traded = Decimal(str(book["totalMatched"]))
+        traded = finite(book.get("totalMatched"))
+        if traded is not None:
             for market_id in {mid for mid, _ in sel_map.values()} | {base}:
                 self.matched[market_id] = traded
         if book.get("status") != "OPEN" or book.get("inplay"):
@@ -269,8 +275,8 @@ class BetfairAdapter(VenueAdapter):
         for runner in book.get("runners", []):
             if runner.get("status") != "ACTIVE":
                 continue
-            key = (runner["selectionId"], Decimal(str(runner.get("handicap") or 0)))
-            known = sel_map.get(key)
+            handicap = finite(runner.get("handicap") or 0)
+            known = None if handicap is None else sel_map.get((runner["selectionId"], handicap))
             if known is None:
                 continue
             market_id, selection = known

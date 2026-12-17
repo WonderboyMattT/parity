@@ -101,3 +101,18 @@ def test_total_market_type() -> None:
     assert total_market_type("football", "Over/Under 2.5 Goals") == "OVER_UNDER"
     assert total_market_type("ice_hockey", "60 Minute Total Goals") == "TOTAL_REG"
     assert total_market_type("basketball", "Total Points") == "TOTAL"
+
+
+def test_nan_prices_are_dropped() -> None:
+    from parity.venues.betfair import _best, _levels
+
+    ladder = [{"price": float("nan"), "size": 5.0}, {"price": 2.0, "size": 10.0}]
+    assert _levels(ladder) == [(D("2.0"), D("10.0"))]
+    assert _best(ladder) == (D("2.0"), D("10.0"))
+
+
+def test_finite() -> None:
+    from parity.core.num import finite
+
+    assert finite("NaN") is None and finite(float("inf")) is None and finite("x") is None
+    assert finite(2.5) == D("2.5") and finite(None) is None

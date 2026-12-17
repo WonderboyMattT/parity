@@ -30,6 +30,14 @@ def short_error(exc: Exception) -> str:
     except RuntimeError:
         pass
     text = str(exc).splitlines()[-1] if str(exc) else ""
+    errors = getattr(exc, "errors", None)
+    if callable(errors):  # pydantic: say which field and what value, not the docs link
+        try:
+            first = errors()[0]
+            where = ".".join(str(x) for x in first.get("loc", ()))
+            text = f"{first.get('msg')} at {where} (got {first.get('input')!r})"
+        except Exception:
+            pass
     if "api.betfair.com" in str(exc):
         host = " (api.betfair.com)"
     return f"{type(exc).__name__}{host}: {text[:200]}"

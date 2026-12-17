@@ -16,6 +16,7 @@ from typing import Any
 import httpx
 
 from parity.core.models import Event, Quote, VenueMarket
+from parity.core.num import finite
 from parity.venues.base import VenueAdapter
 
 BASE_URL = "https://api.smarkets.com/v3/"
@@ -59,10 +60,7 @@ def _parse_time(value: str) -> datetime:
 
 def _line(market: dict[str, Any]) -> Decimal | None:
     param = market.get("market_type", {}).get("param")
-    try:
-        return Decimal(str(param)) if param is not None else None
-    except ArithmeticError:
-        return None
+    return finite(param)
 
 
 def _teams(event: dict[str, Any]) -> tuple[str, str]:

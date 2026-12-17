@@ -17,6 +17,7 @@ import httpx
 
 from parity.config import Settings
 from parity.core.models import Event, Quote, VenueMarket
+from parity.core.num import finite
 from parity.venues.base import VenueAdapter
 
 BASE_URL = "https://api.matchbook.com/"
@@ -76,15 +77,13 @@ def _chunks(items: list[str], size: int) -> list[list[str]]:
 
 def _ladder(prices: list[dict[str, Any]], side: str) -> list[tuple[Decimal, Decimal]]:
     """One side's levels, best first: highest odds to back into, lowest odds to lay into."""
-    offers = [p for p in prices if p.get("side") == side and p.get("decimal-odds")]
-    offers.sort(key=lambda p: p["decimal-odds"], reverse=side == "back")
-    return [
-        (
-            Decimal(str(p["decimal-odds"])),
-            Decimal(str(p.get("available-amount", 0))).quantize(CENT, ROUND_HALF_UP),
-        )
-        for p in offers
-    ]
+    levels = []
+    for p in prices:
+        odds, amount = finite(p.get("decimal-odds")), finite(p.get("available-amount", 0))
+        if p.get("side") == side and odds and amount is not None:
+            levels.append((odds, amount.quantize(CENT, ROUND_HALF_UP)))
+    levels.sort(key=lambda lv: lv[0], reverse=side == "back")
+    return levels
 
 
 def _best(prices: list[dict[str, Any]], side: str) -> tuple[Decimal | None, Decimal | None]:
@@ -208,7 +207,8 @@ class MatchbookAdapter(VenueAdapter):
             if starts_at > latest:
                 continue
             for market in event.get("markets") or []:
-                if not _is_full_time_total(market) or market.get("handicap") is None:
+                line = finite(market.get("handicap"))
+                if not _is_full_time_total(market) or line is None:
                     continue
                 sides = {
                     str(r["id"]): sel
@@ -225,7 +225,7 @@ class MatchbookAdapter(VenueAdapter):
                         venue=self.name,
                         venue_market_id=market_id,
                         market_type=market_type,
-                        line=Decimal(str(market["handicap"])),
+                        line=line,
                         event=Event(
                             sport=sport,
                             competition=event.get("season"),
