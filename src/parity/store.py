@@ -45,6 +45,15 @@ class Store:
         self._db = sqlite3.connect(path)
         self._db.row_factory = sqlite3.Row
         self._db.executescript(SCHEMA)
+        self._migrate()
+
+    def _migrate(self) -> None:
+        """Add columns introduced after a database was first created."""
+        cols = {r[1] for r in self._db.execute("PRAGMA table_info(opportunities)")}
+        for name in ("depth_outlay", "depth_profit"):
+            if name not in cols:
+                self._db.execute(f"ALTER TABLE opportunities ADD COLUMN {name} TEXT")
+        self._db.commit()
 
     def record(self, result: ScanResult, min_profit_pct: Decimal = Decimal("-3")) -> int:
         best = result.best
@@ -86,13 +95,16 @@ class Store:
                             for leg in o.legs
                         ]
                     ),
+                    None if o.depth is None else f"{o.depth.outlay:.2f}",
+                    None if o.depth is None else f"{o.depth.profit:.4f}",
                 )
                 for o in result.opportunities
                 if o.profit_pct >= min_profit_pct
             ]
             self._db.executemany(
                 "INSERT INTO opportunities (scan_id, ts, home, away, starts_at, line, kind,"
-                " profit_pct, legs) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                " profit_pct, legs, depth_outlay, depth_profit)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 rows,
             )
         return scan_id

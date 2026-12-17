@@ -59,6 +59,11 @@ def _best(ladder: list[dict[str, Any]]) -> tuple[Decimal | None, Decimal | None]
     return _dec(top.get("price")), _dec(top.get("size"))
 
 
+def _levels(ladder: list[dict[str, Any]], n: int = 3) -> list[tuple[Decimal, Decimal]]:
+    """Betfair ladders come best first: (price, size) for the top n levels."""
+    return [(Decimal(str(lv["price"])), Decimal(str(lv["size"]))) for lv in ladder[:n]]
+
+
 class BetfairAdapter(VenueAdapter):
     name = "betfair"
     commission = Decimal("0.06")  # Matt's Market Base Rate (Rules tab), Dec 2026
@@ -206,8 +211,10 @@ class BetfairAdapter(VenueAdapter):
             if runner.get("status") != "ACTIVE":
                 continue
             ex = runner.get("ex", {})
-            back_price, back_size = _best(ex.get("availableToBack", []))
-            lay_price, lay_size = _best(ex.get("availableToLay", []))
+            back_ladder = ex.get("availableToBack", [])
+            lay_ladder = ex.get("availableToLay", [])
+            back_price, back_size = _best(back_ladder)
+            lay_price, lay_size = _best(lay_ladder)
             out.append(
                 Quote(
                     venue=self.name,
@@ -218,6 +225,8 @@ class BetfairAdapter(VenueAdapter):
                     lay_price=lay_price,
                     lay_size=lay_size,
                     ts=ts,
+                    back_depth=_levels(back_ladder),
+                    lay_depth=_levels(lay_ladder),
                 )
             )
         return out

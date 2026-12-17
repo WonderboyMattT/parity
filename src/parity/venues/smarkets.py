@@ -38,6 +38,11 @@ def _stake(price: int, quantity: int) -> Decimal:
     return (Decimal(quantity) / SCALE * Decimal(price) / SCALE).quantize(CENT, ROUND_HALF_UP)
 
 
+def _levels(orders: list[dict[str, Any]], n: int = 3) -> list[tuple[Decimal, Decimal]]:
+    """Top n orders (already sorted best first) as (decimal odds, GBP stake)."""
+    return [(price_to_odds(o["price"]), _stake(o["price"], o["quantity"])) for o in orders[:n]]
+
+
 def _parse_time(value: str) -> datetime:
     return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(UTC)
 
@@ -198,8 +203,10 @@ class SmarketsAdapter(VenueAdapter):
                 market_id, selection = known
                 offers = sides.get("offers") or []
                 bids = sides.get("bids") or []
-                best_offer = min(offers, key=lambda o: o["price"]) if offers else None
-                best_bid = max(bids, key=lambda b: b["price"]) if bids else None
+                offers = sorted(offers, key=lambda o: o["price"])  # lowest prob = best to back
+                bids = sorted(bids, key=lambda b: b["price"], reverse=True)  # best to lay
+                best_offer = offers[0] if offers else None
+                best_bid = bids[0] if bids else None
                 quotes.append(
                     Quote(
                         venue=self.name,
@@ -214,6 +221,8 @@ class SmarketsAdapter(VenueAdapter):
                         if best_bid
                         else None,
                         ts=ts,
+                        back_depth=_levels(offers),
+                        lay_depth=_levels(bids),
                     )
                 )
         return quotes

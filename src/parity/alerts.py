@@ -23,9 +23,12 @@ def format_alert(o: Opportunity) -> str:
         f"{leg.side} {leg.selection} @ {leg.odds} on {leg.venue} (£{leg.size or 0:.0f} avail)"
         for leg in o.legs
     )
+    worth = ""
+    if o.depth is not None and o.depth.outlay > 0:
+        worth = f"\nworth £{o.depth.profit:.2f} profit on £{o.depth.outlay:.0f} staked"
     return (
         f"{o.profit_pct:+.2f}%  {o.event.home} v {o.event.away} O/U {o.line}\n"
-        f"kick-off {o.event.starts_at:%a %d %b %H:%M} UTC\n{legs}"
+        f"kick-off {o.event.starts_at:%a %d %b %H:%M} UTC\n{legs}{worth}"
     )
 
 

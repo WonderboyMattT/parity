@@ -10,7 +10,7 @@ import sys
 
 from parity.core.sizing import max_stake, outlay
 from parity.runner import MAX_PLAUSIBLE_PCT
-from parity.store import DEFAULT_PATH
+from parity.store import DEFAULT_PATH, Store
 
 TOP = 15
 
@@ -44,7 +44,7 @@ def value_summary(db: sqlite3.Connection) -> None:
     rows = db.execute(
         """
         SELECT substr(ts, 1, 10), home, away, starts_at, line, kind,
-               CAST(profit_pct AS REAL), legs
+               CAST(profit_pct AS REAL), legs, depth_outlay, depth_profit
         FROM opportunities
         WHERE CAST(profit_pct AS REAL) > 0 AND CAST(profit_pct AS REAL) <= ?
         """,
@@ -52,11 +52,14 @@ def value_summary(db: sqlite3.Connection) -> None:
     ).fetchall()
     # key -> (day, £ profit, money tied up)
     best: dict[tuple[str, ...], tuple[str, float, float]] = {}
-    for day, home, away, starts_at, line, kind, pct, legs in rows:
-        parsed = json.loads(legs)
-        stake = max_stake(kind, parsed)
-        tied_up = float(outlay(kind, parsed, stake))
-        pounds = tied_up * pct / 100
+    for day, home, away, starts_at, line, kind, pct, legs, d_outlay, d_profit in rows:
+        if d_outlay is not None and d_profit is not None:
+            # walked down the order books at scan time
+            tied_up, pounds = float(d_outlay), float(d_profit)
+        else:  # older rows: top-of-book estimate
+            parsed = json.loads(legs)
+            tied_up = float(outlay(kind, parsed, max_stake(kind, parsed)))
+            pounds = tied_up * pct / 100
         key = (home, away, starts_at, str(line), kind)
         if key not in best or pounds > best[key][1]:
             best[key] = (day, pounds, tied_up)
@@ -80,6 +83,7 @@ def value_summary(db: sqlite3.Connection) -> None:
 
 
 def main() -> None:
+    Store(DEFAULT_PATH)  # creates or upgrades the database (adds newer columns)
     db = sqlite3.connect(DEFAULT_PATH)
     if len(sys.argv) > 1:
         detail(db, " ".join(sys.argv[1:]))

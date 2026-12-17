@@ -31,7 +31,7 @@ CENT = Decimal("0.01")
 SELECTIONS = {"OVER": "over", "UNDER": "under"}
 PRICE_PARAMS = {
     "include-prices": "true",
-    "price-depth": 1,
+    "price-depth": 3,
     "odds-type": "DECIMAL",
     "exchange-type": "back-lay",
     "currency": "GBP",
@@ -59,15 +59,23 @@ def _chunks(items: list[str], size: int) -> list[list[str]]:
     return [items[i : i + size] for i in range(0, len(items), size)]
 
 
-def _best(prices: list[dict[str, Any]], side: str) -> tuple[Decimal | None, Decimal | None]:
-    """Best price on one side: highest odds to back into, lowest odds to lay into."""
+def _ladder(prices: list[dict[str, Any]], side: str) -> list[tuple[Decimal, Decimal]]:
+    """One side's levels, best first: highest odds to back into, lowest odds to lay into."""
     offers = [p for p in prices if p.get("side") == side and p.get("decimal-odds")]
-    if not offers:
-        return None, None
-    pick = max if side == "back" else min
-    best = pick(offers, key=lambda p: p["decimal-odds"])
-    size = Decimal(str(best.get("available-amount", 0))).quantize(CENT, ROUND_HALF_UP)
-    return Decimal(str(best["decimal-odds"])), size
+    offers.sort(key=lambda p: p["decimal-odds"], reverse=side == "back")
+    return [
+        (
+            Decimal(str(p["decimal-odds"])),
+            Decimal(str(p.get("available-amount", 0))).quantize(CENT, ROUND_HALF_UP),
+        )
+        for p in offers
+    ]
+
+
+def _best(prices: list[dict[str, Any]], side: str) -> tuple[Decimal | None, Decimal | None]:
+    """Best price and size on one side."""
+    ladder = _ladder(prices, side)
+    return ladder[0] if ladder else (None, None)
 
 
 class MatchbookAdapter(VenueAdapter):
@@ -231,6 +239,8 @@ class MatchbookAdapter(VenueAdapter):
                                 lay_price=lay_price,
                                 lay_size=lay_size,
                                 ts=ts,
+                                back_depth=_ladder(prices, "back"),
+                                lay_depth=_ladder(prices, "lay"),
                             )
                         )
         return quotes

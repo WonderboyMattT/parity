@@ -25,6 +25,9 @@ class Quote(BaseModel):
     lay_price: Decimal | None = None
     lay_size: Decimal | None = None
     ts: datetime
+    # Order book, best first, as (odds, GBP stake) levels. Empty = top level only.
+    back_depth: list[tuple[Decimal, Decimal]] = Field(default_factory=list)
+    lay_depth: list[tuple[Decimal, Decimal]] = Field(default_factory=list)
 
 
 class VenueMarket(BaseModel):

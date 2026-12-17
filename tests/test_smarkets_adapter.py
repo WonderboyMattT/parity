@@ -178,3 +178,15 @@ async def test_retries_connection_errors(monkeypatch: pytest.MonkeyPatch) -> Non
     http = httpx.AsyncClient(base_url=sm.BASE_URL, transport=httpx.MockTransport(handle))
     await SmarketsAdapter(http, pause=0).get_quotes(["185669668"])
     assert calls["n"] == 2
+
+
+def test_levels_sorted_best_first() -> None:
+    from parity.venues.smarkets import _levels
+
+    offers = sorted(
+        [{"price": 5000, "quantity": 200000}, {"price": 4000, "quantity": 100000}],
+        key=lambda o: o["price"],
+    )
+    levels = _levels(offers)
+    assert levels[0][0] == D("2.50")  # 40% = 2.50, the better price to back
+    assert levels[0][1] == D("4.00")  # payout £10 x 0.40 = £4 stake

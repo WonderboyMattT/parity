@@ -194,3 +194,10 @@ async def test_get_quotes_records_total_matched(
     client.betting.list_market_book = with_matched  # type: ignore[method-assign]
     await adapter.get_quotes(["1.230000101"])
     assert adapter.matched["1.230000101"] == D("12345.67")
+
+
+async def test_get_quotes_includes_order_book_depth(adapter: BetfairAdapter) -> None:
+    await adapter.list_markets()
+    under = next(q for q in await adapter.get_quotes(["1.230000101"]) if q.selection == "under")
+    assert under.back_depth == [(D("2.1"), D("1500.25")), (D("2.08"), D("300.0"))]
+    assert under.lay_depth == [(D("2.12"), D("900.0"))]

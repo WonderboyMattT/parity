@@ -127,3 +127,18 @@ def test_scan_filters_thin_and_extreme_prices() -> None:
     assert all(leg.odds <= 10 for o in found for leg in o.legs)
     thin = [q.model_copy(update={"back_size": D("5")}) for q in quotes]
     assert scan([a, b], thin, min_size=D("20")) == []
+
+
+def test_opportunities_carry_depth_from_the_order_books() -> None:
+    bf = market("betfair", "b1", "Arsenal", "Chelsea", "2.5")
+    sm = market("smarkets", "s1", "Arsenal", "Chelsea", "2.5")
+    over = quote("betfair", "b1", "over", "2.1", None).model_copy(
+        update={"back_depth": [(D("2.1"), D("100")), (D("2.08"), D("200"))]}
+    )
+    under = quote("smarkets", "s1", "under", "2.1", None)  # no ladder: top level only
+    found = scan([bf, sm], [over, under])
+    bb = next(o for o in found if o.kind == "back_back")
+    assert bb.depth is not None
+    assert bb.depth.outlay > 0 and bb.depth.profit > 0
+    # the under side has £100 at the top only, so it caps the total near £200
+    assert bb.depth.outlay < D("205")

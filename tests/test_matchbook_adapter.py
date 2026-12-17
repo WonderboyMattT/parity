@@ -166,3 +166,15 @@ async def test_get_quotes_skips_suspended_markets() -> None:
         base_url="https://api.matchbook.com/", transport=httpx.MockTransport(suspended)
     )
     assert await adapter.get_quotes([HUDDERSFIELD_25]) == []
+
+
+async def test_get_quotes_includes_depth_and_asks_for_three_levels() -> None:
+    fake = FakeMatchbook()
+    adapter = make(fake)
+    await adapter.list_markets()
+    quotes = await adapter.get_quotes([HUDDERSFIELD_25])
+    over = next(q for q in quotes if q.selection == "over")
+    assert over.back_depth[0] == (D("1.35"), D("14.00"))
+    assert over.lay_depth[0] == (D("1.38"), D("20.95"))
+    price_call = [r for r in fake.requests if r.url.path == "/edge/rest/events"][-1]
+    assert price_call.url.params["price-depth"] == "3"

@@ -31,7 +31,10 @@ def describe(o: Opportunity) -> str:
     )
     when = f"{o.event.starts_at:%a %H:%M}"
     game = f"{o.event.home} v {o.event.away} O/U {o.line}"
-    return f"{o.profit_pct:+.2f}%  {when} {game}: {legs}"
+    worth = ""
+    if o.depth is not None and o.depth.outlay > 0:
+        worth = f"  [worth £{o.depth.profit:.2f} on £{o.depth.outlay:.0f} across the books]"
+    return f"{o.profit_pct:+.2f}%  {when} {game}: {legs}{worth}"
 
 
 def name_mismatches(scanner: Scanner) -> list[str]:

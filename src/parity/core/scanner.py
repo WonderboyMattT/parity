@@ -5,6 +5,7 @@ from decimal import Decimal
 from itertools import combinations
 
 from parity.core.arb import back_back_margin, back_lay_margin
+from parity.core.depth import Depth, Level, back_back_depth, back_lay_depth
 from parity.core.matching import KnownNames, same_event
 from parity.core.models import Event, Quote, VenueMarket
 
@@ -28,6 +29,7 @@ class Opportunity:
     kind: str  # "back_back" / "back_lay"
     legs: tuple[Leg, ...]
     profit_pct: Decimal
+    depth: Depth | None = None  # real size, walking down the order books (arbs only)
 
 
 def pair_markets(
@@ -61,6 +63,16 @@ class Limits:
         return self.max_odds is None or leg.odds <= self.max_odds
 
 
+def _ladder(q: Quote, side: str) -> list[Level]:
+    if side == "back":
+        if q.back_depth:
+            return q.back_depth
+        return [(q.back_price, q.back_size)] if q.back_price and q.back_size else []
+    if q.lay_depth:
+        return q.lay_depth
+    return [(q.lay_price, q.lay_size)] if q.lay_price and q.lay_size else []
+
+
 def _evaluate(
     a: VenueMarket, b: VenueMarket, book: dict[tuple[str, str, str], Quote], limits: Limits
 ) -> list[Opportunity]:
@@ -89,7 +101,12 @@ def _evaluate(
                         qy.back_size,
                     ),
                 )
-                out.append(Opportunity(a.event, a.line, "back_back", legs, margin))
+                depth = None
+                if margin > 0:
+                    depth = back_back_depth(
+                        _ladder(qx, "back"), x.commission, _ladder(qy, "back"), y.commission
+                    )
+                out.append(Opportunity(a.event, a.line, "back_back", legs, margin, depth))
         # back `sel` on one venue, lay the same selection on the other
         for x, y in ((a, b), (b, a)):
             qx, qy = q(x, sel), q(y, sel)
@@ -99,7 +116,12 @@ def _evaluate(
                     Leg(x.venue, x.venue_market_id, sel, "back", qx.back_price, qx.back_size),
                     Leg(y.venue, y.venue_market_id, sel, "lay", qy.lay_price, qy.lay_size),
                 )
-                out.append(Opportunity(a.event, a.line, "back_lay", legs, margin))
+                depth = None
+                if margin > 0:
+                    depth = back_lay_depth(
+                        _ladder(qx, "back"), x.commission, _ladder(qy, "lay"), y.commission
+                    )
+                out.append(Opportunity(a.event, a.line, "back_lay", legs, margin, depth))
     return out
 
 

@@ -197,3 +197,22 @@ async def test_venues_are_priced_at_the_same_time() -> None:
     b = Signals("smarkets", "s1", "1.8", "2.05")
     result = await scanner([a, b]).run_once()
     assert result.arbs
+
+
+async def test_store_keeps_depth_and_upgrades_old_databases(tmp_path: Path) -> None:
+    import sqlite3
+
+    path = tmp_path / "old.db"
+    old = sqlite3.connect(path)
+    old.executescript(
+        "CREATE TABLE opportunities (id INTEGER PRIMARY KEY, scan_id INTEGER, ts TEXT,"
+        " home TEXT, away TEXT, starts_at TEXT, line TEXT, kind TEXT, profit_pct TEXT,"
+        " legs TEXT);"
+    )
+    old.close()
+    a = FakeVenue("betfair", "b1", over="2.05", under="1.7")
+    b = FakeVenue("smarkets", "s1", over="1.8", under="2.05")
+    result = await scanner([a, b]).run_once()
+    store = Store(path)
+    rows = store.opportunities(store.record(result))
+    assert rows[0]["depth_outlay"] is not None and float(rows[0]["depth_profit"]) > 0
