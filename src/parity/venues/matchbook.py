@@ -25,7 +25,7 @@ LOGIN_PATH = "bpapi/rest/security/session"
 EVENTS_PATH = "edge/rest/events"
 SOCCER = 15
 # sport -> (Matchbook sport id, our market type for its full-game "Total" market).
-# US sports totals on Matchbook include overtime.
+# US sports totals, moneylines and handicaps on Matchbook include overtime.
 SPORTS: dict[str, tuple[int, str]] = {
     "football": (SOCCER, "OVER_UNDER"),
     "basketball": (4, "TOTAL"),
@@ -113,7 +113,7 @@ class MatchbookAdapter(VenueAdapter):
         self._pause = pause
         self._token: str | None = None
         self._event_of: dict[str, str] = {}  # market id -> event id
-        self._sides: dict[str, dict[str, str]] = {}  # market id -> runner id -> over/under
+        self._sides: dict[str, dict[str, str]] = {}  # market id -> runner id -> selection
 
     @classmethod
     def from_settings(cls, settings: Settings) -> "MatchbookAdapter":
@@ -207,16 +207,10 @@ class MatchbookAdapter(VenueAdapter):
             if starts_at > latest:
                 continue
             for market in event.get("markets") or []:
-                line = finite(market.get("handicap"))
-                if not _is_full_time_total(market) or line is None:
+                parsed = self._parse_market(market, sport, market_type, home, away)
+                if parsed is None:
                     continue
-                sides = {
-                    str(r["id"]): sel
-                    for r in market.get("runners") or []
-                    if (sel := _selection(r)) is not None
-                }
-                if set(sides.values()) != {"over", "under"}:
-                    continue
+                kind, line, sides = parsed
                 market_id = str(market["id"])
                 self._event_of[market_id] = str(event["id"])
                 self._sides[market_id] = sides
@@ -224,7 +218,7 @@ class MatchbookAdapter(VenueAdapter):
                     VenueMarket(
                         venue=self.name,
                         venue_market_id=market_id,
-                        market_type=market_type,
+                        market_type=kind,
                         line=line,
                         event=Event(
                             sport=sport,
@@ -237,6 +231,47 @@ class MatchbookAdapter(VenueAdapter):
                     )
                 )
         return out
+
+    @staticmethod
+    def _parse_market(
+        market: dict[str, Any], sport: str, total_type: str, home: str, away: str
+    ) -> tuple[str, Decimal | None, dict[str, str]] | None:
+        """(our market type, line, runner id -> selection), or None to skip the market."""
+        runners = market.get("runners") or []
+        if _is_full_time_total(market):
+            line = finite(market.get("handicap"))
+            sides = {str(r["id"]): sel for r in runners if (sel := _selection(r)) is not None}
+            if line is None or set(sides.values()) != {"over", "under"}:
+                return None
+            return total_type, line, sides
+        if sport == "football":
+            return None
+        mtype, name = market.get("market-type"), market.get("name", "").strip()
+        if mtype == "money_line" and name == "Moneyline":
+            sides = {}
+            for r in runners:
+                side = (
+                    "home" if r.get("name") == home else "away" if r.get("name") == away else None
+                )
+                if side:
+                    sides[str(r["id"])] = side
+            if set(sides.values()) != {"home", "away"}:
+                return None
+            return "MONEYLINE", None, sides
+        if mtype == "handicap" and name == "Handicap":
+            # runners: "Los Angeles Chargers +1.0" (handicap 1); line = home team's handicap
+            sides, line = {}, None
+            for r in runners:
+                runner_name = r.get("name", "")
+                if runner_name.startswith(home + " "):
+                    sides[str(r["id"])] = "home"
+                    line = finite(r.get("handicap"))
+                elif runner_name.startswith(away + " "):
+                    sides[str(r["id"])] = "away"
+            if line is None or set(sides.values()) != {"home", "away"}:
+                return None
+            return "SPREAD", line, sides
+        return None
 
     async def get_quotes(self, venue_market_ids: list[str]) -> list[Quote]:
         wanted = {m for m in venue_market_ids if m in self._event_of}

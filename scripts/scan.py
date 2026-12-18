@@ -1,4 +1,4 @@
-"""One-off cross-venue scan of over/under goals markets (venues from VENUES in .env).
+"""One-off cross-venue scan of two-way markets (venues from VENUES in .env).
 
 Run: uv run python scripts/scan.py
 Needs credentials in .env for each venue in VENUES. Read-only: never places bets.
@@ -10,6 +10,7 @@ from pathlib import Path
 
 from parity.config import Settings
 from parity.core.ai_match import ClaudeMatcher
+from parity.core.labels import market_label, selection_label
 from parity.core.matching import KICKOFF_TOLERANCE, same_team
 from parity.core.models import Event
 from parity.core.names import NameBook
@@ -24,13 +25,18 @@ SHOW_NEAR_MISSES = 10
 SHOW_NAME_MISMATCHES = 15
 
 
+def pick(o: Opportunity, selection: str) -> str:
+    return selection_label(selection, o.market_type, o.line, o.event.home, o.event.away)
+
+
 def describe(o: Opportunity) -> str:
     legs = " + ".join(
-        f"{leg.side} {leg.selection} @ {leg.odds} on {leg.venue} (£{leg.size or 0:.0f} avail)"
+        f"{leg.side} {pick(o, leg.selection)} @ {leg.odds} on {leg.venue}"
+        f" (£{leg.size or 0:.0f} avail)"
         for leg in o.legs
     )
     when = f"{o.event.starts_at:%a %H:%M}"
-    game = f"{o.event.home} v {o.event.away} O/U {o.line}"
+    game = f"{o.event.home} v {o.event.away} {market_label(o.market_type, o.line)}"
     worth = ""
     if o.depth is not None and o.depth.outlay > 0:
         worth = f"  [worth £{o.depth.profit:.2f} on £{o.depth.outlay:.0f} across the books]"
@@ -58,7 +64,7 @@ def name_mismatches(scanner: Scanner) -> list[str]:
 
 def report(result: ScanResult, scanner: Scanner) -> None:
     for venue, count in result.market_counts.items():
-        print(f"{venue}: {count} over/under markets")
+        print(f"{venue}: {count} markets")
     s = scanner.settings
     if s.competitions or s.min_matched > 0:
         print(

@@ -50,7 +50,7 @@ class Store:
     def _migrate(self) -> None:
         """Add columns introduced after a database was first created."""
         cols = {r[1] for r in self._db.execute("PRAGMA table_info(opportunities)")}
-        for name in ("depth_outlay", "depth_profit"):
+        for name in ("depth_outlay", "depth_profit", "market_type"):
             if name not in cols:
                 self._db.execute(f"ALTER TABLE opportunities ADD COLUMN {name} TEXT")
         self._db.commit()
@@ -97,14 +97,15 @@ class Store:
                     ),
                     None if o.depth is None else f"{o.depth.outlay:.2f}",
                     None if o.depth is None else f"{o.depth.profit:.4f}",
+                    o.market_type,
                 )
                 for o in result.opportunities
                 if o.profit_pct >= min_profit_pct
             ]
             self._db.executemany(
                 "INSERT INTO opportunities (scan_id, ts, home, away, starts_at, line, kind,"
-                " profit_pct, legs, depth_outlay, depth_profit)"
-                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                " profit_pct, legs, depth_outlay, depth_profit, market_type)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 rows,
             )
         return scan_id

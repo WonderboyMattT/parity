@@ -11,6 +11,7 @@ from decimal import Decimal
 
 import httpx
 
+from parity.core.labels import market_label, selection_label
 from parity.core.scanner import Opportunity
 
 REPEAT_AFTER = timedelta(minutes=30)
@@ -18,23 +19,29 @@ REPEAT_AFTER = timedelta(minutes=30)
 ArbKey = tuple[object, ...]
 
 
+def pick(o: Opportunity, selection: str) -> str:
+    return selection_label(selection, o.market_type, o.line, o.event.home, o.event.away)
+
+
 def format_alert(o: Opportunity) -> str:
     legs = "\n".join(
-        f"{leg.side} {leg.selection} @ {leg.odds} on {leg.venue} (£{leg.size or 0:.0f} avail)"
+        f"{leg.side} {pick(o, leg.selection)} @ {leg.odds} on {leg.venue}"
+        f" (£{leg.size or 0:.0f} avail)"
         for leg in o.legs
     )
     worth = ""
     if o.depth is not None and o.depth.outlay > 0:
         worth = f"\nworth £{o.depth.profit:.2f} profit on £{o.depth.outlay:.0f} staked"
     return (
-        f"{o.profit_pct:+.2f}%  {o.event.home} v {o.event.away} O/U {o.line}\n"
+        f"{o.profit_pct:+.2f}%  {o.event.home} v {o.event.away}"
+        f" {market_label(o.market_type, o.line)}\n"
         f"kick-off {o.event.starts_at:%a %d %b %H:%M} UTC\n{legs}{worth}"
     )
 
 
 def _key(o: Opportunity) -> ArbKey:
     legs = tuple((leg.venue, leg.selection, leg.side, leg.odds) for leg in o.legs)
-    return (o.event.home, o.event.away, o.event.starts_at, o.line, o.kind, legs)
+    return (o.event.home, o.event.away, o.event.starts_at, o.market_type, o.line, o.kind, legs)
 
 
 class Alerter:

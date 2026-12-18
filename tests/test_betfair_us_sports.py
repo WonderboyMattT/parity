@@ -49,6 +49,7 @@ async def test_nhl_total_goals_splits_into_one_market_per_line() -> None:
     markets = await a.list_markets()
 
     nhl = [m for m in markets if m.venue_market_id.startswith("1.266993218~")]
+    assert {m.market_type for m in nhl} == {"TOTAL"}
     assert len(nhl) == 16  # 32 runners: over and under for 16 lines
     m = next(x for x in nhl if x.line == D("3.5"))
     assert m.venue_market_id == "1.266993218~3.5"
@@ -60,7 +61,7 @@ async def test_nhl_total_goals_splits_into_one_market_per_line() -> None:
 
 async def test_sixty_minute_market_is_regulation_time() -> None:
     markets = await adapter("ice_hockey").list_markets()
-    finnish = [m for m in markets if m.event.home == "Ilves Tampere"]
+    finnish = [m for m in markets if m.event.home == "Ilves Tampere" and "TOTAL" in m.market_type]
     assert finnish and {m.market_type for m in finnish} == {"TOTAL_REG"}
 
 
@@ -116,3 +117,30 @@ def test_finite() -> None:
 
     assert finite("NaN") is None and finite(float("inf")) is None and finite("x") is None
     assert finite(2.5) == D("2.5") and finite(None) is None
+
+
+async def test_nhl_moneyline() -> None:
+    a = adapter("ice_hockey")
+    markets = await a.list_markets()
+    ml = [
+        m for m in markets if m.market_type == "MONEYLINE" and m.event.home == "Washington Capitals"
+    ]
+    assert [m.venue_market_id for m in ml] == ["1.266993236"]
+    assert ml[0].line is None
+    quotes = await a.get_quotes(["1.266993236"])
+    assert {q.selection for q in quotes} <= {"home", "away"}
+
+
+async def test_nfl_spread_line_is_home_handicap() -> None:
+    a = adapter("american_football")
+    markets = await a.list_markets()
+    spreads = {m.line: m for m in markets if m.venue_market_id.startswith("1.266890096~")}
+    assert {m.market_type for m in spreads.values()} == {"SPREAD"}
+    m = spreads[D("5.5")]  # Chargers (home) +5.5 against 49ers -5.5
+    assert m.venue_market_id == "1.266890096~5.5"
+    sel = a._selections["1.266890096"]
+    assert sel[(12481798, D("5.5"))] == ("1.266890096~5.5", "home")  # Chargers +5.5
+    assert sel[(43010249, D("-5.5"))] == ("1.266890096~5.5", "away")  # 49ers -5.5
+    # player props, quarter and team markets are skipped
+    names = {m.market_type for m in markets}
+    assert names <= {"TOTAL", "MONEYLINE", "SPREAD"}

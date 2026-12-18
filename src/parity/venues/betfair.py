@@ -1,4 +1,7 @@
-"""Betfair Exchange adapter (read-only) using betfairlightweight. Two-way totals markets.
+"""Betfair Exchange adapter (read-only) using betfairlightweight. Two-way markets.
+
+US sports also get moneyline (MONEYLINE) and handicap (SPREAD, line = home team's handicap),
+split per line like totals.
 
 Football: one OVER_UNDER_xx market per goals line. US sports: one COMBINED_TOTAL market
 holding every line (Asian-handicap style), split here into one VenueMarket per line with
@@ -24,9 +27,9 @@ OVER_UNDER_CODES = [f"OVER_UNDER_{n}5" for n in range(0, 9)]  # 0.5 .. 8.5
 # sport -> (Betfair event type id, market type codes)
 SPORTS: dict[str, tuple[str, list[str]]] = {
     "football": (SOCCER_EVENT_TYPE_ID, OVER_UNDER_CODES),
-    "basketball": ("7522", ["COMBINED_TOTAL"]),
-    "ice_hockey": ("7524", ["COMBINED_TOTAL"]),
-    "american_football": ("6423", ["COMBINED_TOTAL"]),
+    "basketball": ("7522", ["COMBINED_TOTAL", "MATCH_ODDS", "HANDICAP"]),
+    "ice_hockey": ("7524", ["COMBINED_TOTAL", "MONEY_LINE", "HANDICAP"]),
+    "american_football": ("6423", ["COMBINED_TOTAL", "MATCH_ODDS", "HANDICAP"]),
 }
 LINE_SEP = "~"
 # listMarketBook with EX_BEST_OFFERS weighs 5 per market; Betfair caps a request at 200.
@@ -76,6 +79,27 @@ def total_market_type(sport: str, market_name: str) -> str:
     if "60 minute" in market_name.lower():
         return "TOTAL_REG"  # regulation time only
     return "TOTAL"  # including overtime
+
+
+TEAM_KINDS = {"MONEYLINE", "SPREAD", "SPREAD_REG"}
+
+
+def market_kind(sport: str, market_name: str) -> str | None:
+    """Our market type from Betfair's market name, or None for markets we don't scan."""
+    name = market_name.lower()
+    if sport == "football" or "total" in name:
+        if "team" in name or "half" in name or "quarter" in name or "period" in name:
+            return None
+        return total_market_type(sport, market_name)
+    if "half" in name or "quarter" in name or "period" in name:
+        return None
+    if name == "moneyline" or name == "match odds":
+        return "MONEYLINE"  # two-way, including overtime
+    if name == "handicap":
+        return "SPREAD"
+    if name == "60 minute handicap":
+        return "SPREAD_REG"
+    return None
 
 
 def _best(ladder: list[dict[str, Any]]) -> tuple[Decimal | None, Decimal | None]:
@@ -189,31 +213,44 @@ class BetfairAdapter(VenueAdapter):
             home, away = _split_event_name(item["event"]["name"])
         except ValueError:
             return []
-        # line -> {"over": selection id, "under": selection id}
-        lines: dict[Decimal, dict[str, tuple[int, Decimal]]] = {}
+        name = item.get("marketName", "")
+        kind = market_kind(sport, name)
+        if kind is None:
+            return []
+        # line -> {selection: (selection id, handicap)}
+        lines: dict[Decimal | None, dict[str, tuple[int, Decimal]]] = {}
         for runner in item.get("runners", []):
-            parts = runner["runnerName"].split()
-            side = parts[0].lower() if parts else ""
-            if side not in ("over", "under"):
-                continue
             handicap = finite(runner.get("handicap") or 0)
             if handicap is None:
+                continue
+            key = (runner["selectionId"], handicap)
+            runner_name = runner["runnerName"]
+            if kind in ("MONEYLINE", "SPREAD", "SPREAD_REG"):
+                side = "home" if runner_name == home else "away" if runner_name == away else None
+                if side is None:
+                    continue
+                if kind == "MONEYLINE":
+                    lines.setdefault(None, {})[side] = key
+                else:  # line is the home team's handicap
+                    lines.setdefault(handicap if side == "home" else -handicap, {})[side] = key
+                continue
+            parts = runner_name.split()
+            side = parts[0].lower() if parts else ""
+            if side not in ("over", "under"):
                 continue
             # football: "Over 2.5 Goals" (handicap 0); US sports: plain "Over" with a handicap.
             # Anything else (e.g. a player prop "Over 57.5") is not a game total.
             if sport == "football":
-                if len(parts) < 2:
-                    continue
-                try:
-                    line = Decimal(parts[1])
-                except ArithmeticError:
+                line = finite(parts[1]) if len(parts) >= 2 else None
+                if line is None:
                     continue
             elif len(parts) == 1:
                 line = handicap
             else:
                 continue
-            lines.setdefault(line, {})[side] = (runner["selectionId"], handicap)
-        lines = {k: v for k, v in lines.items() if set(v) == {"over", "under"}}
+            lines.setdefault(line, {})[side] = key
+        wanted = {"home", "away"} if kind in TEAM_KINDS else {"over", "under"}
+        lines = {k: v for k, v in lines.items() if set(v) == wanted}
         if not lines or (sport == "football" and len(lines) != 1):
             return []
         competition = item.get("competition") or {}
@@ -224,19 +261,19 @@ class BetfairAdapter(VenueAdapter):
             away=away,
             starts_at=_parse_time(item["marketStartTime"]),
         )
-        market_type = total_market_type(sport, item.get("marketName", ""))
         base = item["marketId"]
         sel_map = self._selections.setdefault(base, {})
         out = []
-        for line, sides in sorted(lines.items()):
-            market_id = base if sport == "football" else f"{base}{LINE_SEP}{line}"
+        for line, sides in sorted(lines.items(), key=lambda kv: kv[0] or 0):
+            one_line = sport == "football" or kind == "MONEYLINE"
+            market_id = base if one_line else f"{base}{LINE_SEP}{line}"
             for side, key in sides.items():
                 sel_map[key] = (market_id, side)
             out.append(
                 VenueMarket(
                     venue=self.name,
                     venue_market_id=market_id,
-                    market_type=market_type,
+                    market_type=kind,
                     line=line,
                     event=event,
                     commission=self.commission,

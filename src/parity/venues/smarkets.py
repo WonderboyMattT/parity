@@ -1,4 +1,4 @@
-"""Smarkets adapter (read-only) over the public REST v3 API with httpx. Over/under goals.
+"""Smarkets adapter (read-only) over the public REST v3 API with httpx. Two-way markets.
 
 Market data endpoints need no login. Smarkets blocks most cloud IPs, so run from a UK machine.
 Never add order placement here without Matt's explicit sign-off (see CLAUDE.md).
@@ -24,12 +24,26 @@ BASE_URL = "https://api.smarkets.com/v3/"
 # Our market type encodes settlement, so only markets that settle alike get paired.
 SPORTS: dict[str, tuple[str, dict[str, str]]] = {
     "football": ("football_match", {"OVER_UNDER": "OVER_UNDER"}),
-    "basketball": ("basketball_match", {"OVER_UNDER": "TOTAL"}),  # including overtime
+    # basketball markets are "including overtime"
+    "basketball": (
+        "basketball_match",
+        {"OVER_UNDER": "TOTAL", "WINNER_2_WAY": "MONEYLINE", "HANDICAP": "SPREAD"},
+    ),
     "ice_hockey": (
         "ice_hockey_match",
-        {"OVER_UNDER": "TOTAL", "REGULAR_TIME_OVER_UNDER": "TOTAL_REG"},
+        {
+            "OVER_UNDER": "TOTAL",
+            "REGULAR_TIME_OVER_UNDER": "TOTAL_REG",
+            "WINNER_2_WAY": "MONEYLINE",  # including overtime and shootout
+            "HANDICAP": "SPREAD",
+            "REGULAR_TIME_HANDICAP": "SPREAD_REG",
+        },
     ),
-    "american_football": ("american_football_match", {"OVER_UNDER": "TOTAL"}),
+    # NFL "Winner" is draw-no-bet: a tie refunds both sides
+    "american_football": (
+        "american_football_match",
+        {"OVER_UNDER": "TOTAL", "WINNER_DNB": "MONEYLINE", "HANDICAP": "SPREAD"},
+    ),
 }
 BATCH_SIZE = 20
 EVENTS_PAGE_LIMIT = 100
@@ -38,7 +52,8 @@ MAX_BACKOFF = 60.0
 PAUSE_BETWEEN_REQUESTS = 1.0  # seconds; Smarkets rate-limits bursts
 SCALE = Decimal(10000)
 CENT = Decimal("0.01")
-SELECTIONS = {"OVER": "over", "UNDER": "under"}
+SELECTIONS = {"OVER": "over", "UNDER": "under", "HOME": "home", "AWAY": "away"}
+TEAM_TYPES = {"MONEYLINE", "SPREAD", "SPREAD_REG"}
 
 
 def price_to_odds(price: int) -> Decimal:
@@ -97,7 +112,7 @@ class SmarketsAdapter(VenueAdapter):
         self._pause = pause
         self.skipped_batches = 0
         self._lookahead = lookahead
-        # contract id -> (market id, "over" / "under")
+        # contract id -> (market id, "over" / "under" / "home" / "away")
         self._contracts: dict[str, tuple[str, str]] = {}
 
     @classmethod
@@ -171,7 +186,8 @@ class SmarketsAdapter(VenueAdapter):
         if not markets:
             return []
 
-        sides: dict[str, set[str]] = {}  # market id -> {"over", "under"}
+        sides: dict[str, set[str]] = {}  # market id -> {"over", "under"} or {"home", "away"}
+        home_hcap: dict[str, Decimal | None] = {}  # market id -> handicap in the home name
         for chunk in _chunks([m["id"] for m in markets]):
             page = await self._get(f"markets/{','.join(chunk)}/contracts/")
             for c in page["contracts"]:
@@ -180,12 +196,24 @@ class SmarketsAdapter(VenueAdapter):
                     continue
                 self._contracts[c["id"]] = (c["market_id"], selection)
                 sides.setdefault(c["market_id"], set()).add(selection)
+                if selection == "home":  # "Chargers +5.5": a check on the line's sign
+                    words = c.get("name", "").split()
+                    home_hcap[c["market_id"]] = finite(words[-1]) if words else None
 
         out = []
         for m in markets:
-            line = _line(m)
-            if line is None or sides.get(m["id"]) != {"over", "under"}:
+            market_type = types[m["market_type"]["name"]]
+            # spreads: param is the home team's handicap ("49ers -5.5 / Chargers +5.5" at
+            # 49ers at Chargers has param 5.5); moneyline has no line
+            line = None if market_type == "MONEYLINE" else _line(m)
+            if market_type != "MONEYLINE" and line is None:
                 continue
+            wanted = {"home", "away"} if market_type in TEAM_TYPES else {"over", "under"}
+            if sides.get(m["id"]) != wanted:
+                continue
+            named = home_hcap.get(m["id"])
+            if market_type in TEAM_TYPES - {"MONEYLINE"} and named is not None and named != line:
+                continue  # the name disagrees with param: don't guess which side is which
             event = events[m["event_id"]]
             home, away = _teams(event)
             if not home or not away:
@@ -194,7 +222,7 @@ class SmarketsAdapter(VenueAdapter):
                 VenueMarket(
                     venue=self.name,
                     venue_market_id=m["id"],
-                    market_type=types[m["market_type"]["name"]],
+                    market_type=market_type,
                     line=line,
                     event=Event(
                         sport=sport,

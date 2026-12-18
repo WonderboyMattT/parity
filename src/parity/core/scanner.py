@@ -1,4 +1,4 @@
-"""Cross-venue scan of binary (over/under) markets for arbitrage."""
+"""Cross-venue scan of two-way markets (over/under, moneyline, spread) for arbitrage."""
 
 from dataclasses import dataclass
 from decimal import Decimal
@@ -6,17 +6,18 @@ from itertools import combinations
 
 from parity.core.arb import back_back_margin, back_lay_margin
 from parity.core.depth import Depth, Level, back_back_depth, back_lay_depth
+from parity.core.labels import first_selection
 from parity.core.matching import KnownNames, same_event
 from parity.core.models import Event, Quote, VenueMarket
 
-OTHER_SIDE = {"over": "under", "under": "over"}
+OTHER_SIDE = {"over": "under", "under": "over", "home": "away", "away": "home"}
 
 
 @dataclass(frozen=True)
 class Leg:
     venue: str
     venue_market_id: str
-    selection: str  # "over" / "under"
+    selection: str  # "over" / "under" / "home" / "away"
     side: str  # "back" / "lay"
     odds: Decimal
     size: Decimal | None
@@ -30,6 +31,7 @@ class Opportunity:
     legs: tuple[Leg, ...]
     profit_pct: Decimal
     depth: Depth | None = None  # real size, walking down the order books (arbs only)
+    market_type: str = "OVER_UNDER"
 
 
 def pair_markets(
@@ -85,10 +87,11 @@ def _evaluate(
     def q(m: VenueMarket, sel: str) -> Quote | None:
         return book.get((m.venue, m.venue_market_id, sel))
 
-    for sel in ("over", "under"):
+    first = first_selection(a.market_type)
+    for sel in (first, OTHER_SIDE[first]):
         # back `sel` on one venue, back the other side on the other venue
-        # (only from "over", or each combination would appear twice)
-        for x, y in ((a, b), (b, a)) if sel == "over" else ():
+        # (only from the first selection, or each combination would appear twice)
+        for x, y in ((a, b), (b, a)) if sel == first else ():
             qx, qy = q(x, sel), q(y, OTHER_SIDE[sel])
             if qx and qy and qx.back_price and qy.back_price:
                 margin = back_back_margin(
@@ -110,7 +113,9 @@ def _evaluate(
                     depth = back_back_depth(
                         _ladder(qx, "back"), x.commission, _ladder(qy, "back"), y.commission
                     )
-                out.append(Opportunity(a.event, a.line, "back_back", legs, margin, depth))
+                out.append(
+                    Opportunity(a.event, a.line, "back_back", legs, margin, depth, a.market_type)
+                )
         # back `sel` on one venue, lay the same selection on the other
         for x, y in ((a, b), (b, a)):
             qx, qy = q(x, sel), q(y, sel)
@@ -125,7 +130,9 @@ def _evaluate(
                     depth = back_lay_depth(
                         _ladder(qx, "back"), x.commission, _ladder(qy, "lay"), y.commission
                     )
-                out.append(Opportunity(a.event, a.line, "back_lay", legs, margin, depth))
+                out.append(
+                    Opportunity(a.event, a.line, "back_lay", legs, margin, depth, a.market_type)
+                )
     return out
 
 
