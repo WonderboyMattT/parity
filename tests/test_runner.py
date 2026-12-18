@@ -216,3 +216,22 @@ async def test_store_keeps_depth_and_upgrades_old_databases(tmp_path: Path) -> N
     store = Store(path)
     rows = store.opportunities(store.record(result))
     assert rows[0]["depth_outlay"] is not None and float(rows[0]["depth_profit"]) > 0
+
+
+async def test_hot_only_scans_just_games_near_kick_off() -> None:
+    a = FakeVenue("betfair", "b1", over="2.05", under="1.7")
+    b = FakeVenue("smarkets", "s1", over="1.8", under="2.05")
+    s = scanner([a, b])
+    await s.run_once()  # loads markets; the game is 5 days away
+    quotes_before = a.quote_calls
+    far = await s.run_once(hot_only=True)
+    assert far.hot_only and far.paired_markets == 0
+    assert a.quote_calls == quotes_before  # nothing near kick-off: no price requests
+
+    soon = datetime.now(UTC) + timedelta(minutes=45)
+    for v in (a, b):
+        v.starts_at = soon
+    s.markets_fetched_at = datetime.min.replace(tzinfo=UTC)
+    await s.run_once()
+    near = await s.run_once(hot_only=True)
+    assert near.paired_markets == 1 and near.arbs

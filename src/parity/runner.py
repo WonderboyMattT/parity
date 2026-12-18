@@ -5,6 +5,7 @@ fetched on every run. Read-only: nothing here places bets.
 """
 
 import asyncio
+import time
 from dataclasses import dataclass, field
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
@@ -38,6 +39,8 @@ class ScanSettings:
     # Most money arrives in the last hour or so, so the floor only applies this close to
     # kick-off; earlier, games in listed competitions are kept regardless of volume.
     liquidity_window: timedelta = timedelta(hours=2)
+    # Gaps mostly open in the last hour or so; watch.py rescans these games more often.
+    hot_window: timedelta = timedelta(minutes=90)
 
 
 # Exchange arbs are small. Anything above this is almost always a stale, suspended or
@@ -55,6 +58,8 @@ class ScanResult:
     opportunities: list[Opportunity]
     ai: ResolveStats | None = None
     skipped_batches: dict[str, int] = field(default_factory=dict)
+    hot_only: bool = False  # a quick rescan of games near kick-off only
+    seconds: dict[str, float] = field(default_factory=dict)  # time spent pricing, per venue
 
     @property
     def arbs(self) -> list[Opportunity]:
@@ -158,9 +163,11 @@ class Scanner:
                 kept.append((a, b))
         return kept
 
-    async def run_once(self) -> ScanResult:
+    async def run_once(self, hot_only: bool = False) -> ScanResult:
+        """One scan. hot_only: just the games kicking off within settings.hot_window."""
         now = datetime.now(UTC)
-        refreshed = now - self.markets_fetched_at >= self.settings.refresh_markets_every
+        due = now - self.markets_fetched_at >= self.settings.refresh_markets_every
+        refreshed = due and (not hot_only or not self.markets)
         if refreshed:
             await self.refresh_markets()
         markets = [m for m in self.markets if m.event.starts_at > now]
@@ -174,10 +181,18 @@ class Scanner:
             # volumes from the previous scan; they change slowly, so all venues can be priced
             # at once instead of waiting for the anchor first
             pairs = self._anchor_pairs(pairs, getattr(anchor, "matched", {}))
+        if hot_only:
+            soon = now + self.settings.hot_window
+            pairs = [(a, b) for a, b in pairs if a.event.starts_at <= soon]
+
+        seconds: dict[str, float] = {}
 
         async def prices(venue: Venue) -> list[Quote]:
             ids = sorted({m.venue_market_id for p in pairs for m in p if m.venue == venue.name})
-            return await venue.get_quotes(ids) if ids else []
+            started = time.monotonic()
+            quotes = await venue.get_quotes(ids) if ids else []
+            seconds[venue.name] = time.monotonic() - started
+            return quotes
 
         # all venues at the same time: faster, and the legs' prices are closer in time
         results = await asyncio.gather(*(prices(v) for v in self.venues))
@@ -213,4 +228,6 @@ class Scanner:
             opportunities=found,
             ai=self._ai if refreshed else None,
             skipped_batches=skipped,
+            hot_only=hot_only,
+            seconds=seconds,
         )
