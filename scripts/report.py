@@ -7,7 +7,10 @@ Run: uv run python scripts/report.py              (summary)
 import json
 import sqlite3
 import sys
+from datetime import datetime
 
+from parity.bankroll import Arb, Taken, simulate
+from parity.config import Settings
 from parity.core.labels import market_label, selection_label
 from parity.core.sizing import max_stake, outlay
 from parity.runner import MAX_PLAUSIBLE_PCT
@@ -42,11 +45,11 @@ def detail(db: sqlite3.Connection, name: str, limit: int = 40) -> None:
             )
 
 
-def value_summary(db: sqlite3.Connection) -> None:
+def value_summary(db: sqlite3.Connection, bankroll: float = 0) -> None:
     """What the plausible arbs were worth: each game/line/kind counted once, at its best £."""
     rows = db.execute(
         """
-        SELECT substr(ts, 1, 10), home, away, starts_at, line, kind,
+        SELECT ts, home, away, starts_at, line, kind,
                CAST(profit_pct AS REAL), legs, depth_outlay, depth_profit,
                COALESCE(market_type, '')
         FROM opportunities
@@ -54,9 +57,8 @@ def value_summary(db: sqlite3.Connection) -> None:
         """,
         (float(MAX_PLAUSIBLE_PCT),),
     ).fetchall()
-    # key -> (day, £ profit, money tied up)
-    best: dict[tuple[str, ...], tuple[str, float, float]] = {}
-    for day, home, away, starts_at, line, kind, pct, legs, d_outlay, d_profit, mtype in rows:
+    best: dict[tuple[str, ...], Arb] = {}
+    for ts, home, away, starts_at, line, kind, pct, legs, d_outlay, d_profit, mtype in rows:
         if d_outlay is not None and d_profit is not None:
             # walked down the order books at scan time
             tied_up, pounds = float(d_outlay), float(d_profit)
@@ -65,25 +67,36 @@ def value_summary(db: sqlite3.Connection) -> None:
             tied_up = float(outlay(kind, parsed, max_stake(kind, parsed)))
             pounds = tied_up * pct / 100
         key = (home, away, starts_at, mtype, str(line), kind)
-        if key not in best or pounds > best[key][1]:
-            best[key] = (day, pounds, tied_up)
-    print("\nplausible arbs (0-5%), each game/line/type once at its best size:")
+        arb = Arb(_time(ts), _time(starts_at), pounds, tied_up)
+        if key not in best or pounds > best[key].pounds:
+            best[key] = arb
+    cap = f", with a £{bankroll:.0f} bankroll" if bankroll else ""
+    print(f"\nplausible arbs (0-5%), each game/line/type once at its best size{cap}:")
     if not best:
         print("  none yet")
         return
-    days: dict[str, list[tuple[float, float]]] = {}
-    for day, pounds, tied_up in best.values():
-        days.setdefault(day, []).append((pounds, tied_up))
+    taken, peak = simulate(list(best.values()), bankroll)
+    days: dict[str, list[Taken]] = {}
+    for t in taken:
+        days.setdefault(f"{t.arb.seen:%Y-%m-%d}", []).append(t)
     for day in sorted(days):
         found = days[day]
-        total = sum(p for p, _ in found)
-        staked = sum(t for _, t in found)
-        biggest = max(t for _, t in found)
+        total = sum(t.pounds for t in found)
+        staked = sum(t.staked for t in found)
+        biggest = max(t.staked for t in found)
         ret = total / staked * 100 if staked else 0.0
         print(
             f"  {day}: {len(found)} arbs, about £{total:.2f} profit on £{staked:.0f} staked"
             f" ({ret:.2f}% return; biggest single arb needed £{biggest:.0f})"
         )
+    print(f"  most money tied up at once (until games settled): £{peak:.0f}")
+    if bankroll:
+        missed = sum(t.arb.pounds - t.pounds for t in taken)
+        print(f"  profit missed because the bankroll was busy or too small: £{missed:.2f}")
+
+
+def _time(value: str) -> datetime:
+    return datetime.fromisoformat(value.replace("Z", "+00:00"))
 
 
 def main() -> None:
@@ -114,7 +127,7 @@ def main() -> None:
             f"{best:+.2f}%  {starts_at[:16]} {home} v {away} {market_label(mtype, line)} {kind}"
             f" (an arb in {seen} scans){flag}"
         )
-    value_summary(db)
+    value_summary(db, float(Settings().bankroll))
 
 
 if __name__ == "__main__":

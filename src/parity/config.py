@@ -38,6 +38,8 @@ class Settings(BaseSettings):
     # already traded on Betfair (GBP). Set MIN_MATCHED=0 to switch the liquidity floor off.
     competitions_file: str = "config/competitions.txt"
     min_matched: Decimal = Decimal("5000")
+    # Money available for arbs, for report.py's what-if (0 = unlimited)
+    bankroll: Decimal = Decimal("0")
 
     def sport_list(self) -> tuple[str, ...]:
         """SPORTS from .env as a tuple, e.g. ("football", "basketball")."""
