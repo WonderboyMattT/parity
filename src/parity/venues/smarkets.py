@@ -23,7 +23,7 @@ BASE_URL = "https://api.smarkets.com/v3/"
 # sport -> (Smarkets event type, {Smarkets market type: our market type}).
 # Our market type encodes settlement, so only markets that settle alike get paired.
 SPORTS: dict[str, tuple[str, dict[str, str]]] = {
-    "football": ("football_match", {"OVER_UNDER": "OVER_UNDER"}),
+    "football": ("football_match", {"OVER_UNDER": "OVER_UNDER", "ASIAN_HANDICAP": "SPREAD"}),
     # basketball markets are "including overtime"
     "basketball": (
         "basketball_match",

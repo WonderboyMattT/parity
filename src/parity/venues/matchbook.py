@@ -244,10 +244,8 @@ class MatchbookAdapter(VenueAdapter):
             if line is None or set(sides.values()) != {"over", "under"}:
                 return None
             return total_type, line, sides
-        if sport == "football":
-            return None
         mtype, name = market.get("market-type"), market.get("name", "").strip()
-        if mtype == "money_line" and name == "Moneyline":
+        if mtype == "money_line" and name == "Moneyline" and sport != "football":
             sides = {}
             for r in runners:
                 side = (
@@ -259,6 +257,7 @@ class MatchbookAdapter(VenueAdapter):
                 return None
             return "MONEYLINE", None, sides
         if mtype == "handicap" and name == "Handicap":
+            # two-way (Asian) handicap, football included.
             # runners: "Los Angeles Chargers +1.0" (handicap 1); line = home team's handicap
             sides, line = {}, None
             for r in runners:
