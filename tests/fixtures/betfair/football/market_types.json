@@ -1,0 +1,242 @@
+[
+  {
+    "marketCount": 19,
+    "marketType": "ODD_OR_EVEN"
+  },
+  {
+    "marketCount": 19,
+    "marketType": "TEAM_B_2"
+  },
+  {
+    "marketCount": 20,
+    "marketType": "TEAM_A_1"
+  },
+  {
+    "marketCount": 19,
+    "marketType": "TEAM_B_3"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "BOTH_TEAMS_TO_SCORE"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "ASIAN_HANDICAP"
+  },
+  {
+    "marketCount": 19,
+    "marketType": "TEAM_A_2"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "MATCH_ODDS"
+  },
+  {
+    "marketCount": 19,
+    "marketType": "TEAM_A_3"
+  },
+  {
+    "marketCount": 19,
+    "marketType": "MATCH_ODDS_AND_OU_25"
+  },
+  {
+    "marketCount": 20,
+    "marketType": "OVER_UNDER_85"
+  },
+  {
+    "marketCount": 20,
+    "marketType": "FIRST_HALF_GOALS_25"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "OVER_UNDER_35"
+  },
+  {
+    "marketCount": 19,
+    "marketType": "MATCH_ODDS_AND_BTTS"
+  },
+  {
+    "marketCount": 19,
+    "marketType": "TEAM_B_WIN_TO_NIL"
+  },
+  {
+    "marketCount": 20,
+    "marketType": "OVER_UNDER_75"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "TO_SCORE"
+  },
+  {
+    "marketCount": 20,
+    "marketType": "TEAM_B_1"
+  },
+  {
+    "marketCount": 20,
+    "marketType": "DRAW_NO_BET"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "SENDING_OFF"
+  },
+  {
+    "marketCount": 19,
+    "marketType": "TEAM_A_WIN_TO_NIL"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "FIRST_GOAL_SCORER"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "ALT_TOTAL_GOALS"
+  },
+  {
+    "marketCount": 20,
+    "marketType": "DOUBLE_CHANCE"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "OVER_UNDER_105_CORNR"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "HALF_TIME_FULL_TIME"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "OVER_UNDER_15"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "TO_SCORE_HATTRICK"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "TO_SCORE_2_OR_MORE"
+  },
+  {
+    "marketCount": 9,
+    "marketType": "TEAM_A_OVER_UNDER_25"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "FIRST_HALF_GOALS_35"
+  },
+  {
+    "marketCount": 9,
+    "marketType": "TEAM_B_OVER_UNDER_15"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "OVER_UNDER_25_CARDS"
+  },
+  {
+    "marketCount": 9,
+    "marketType": "TEAM_B_OVER_UNDER_25"
+  },
+  {
+    "marketCount": 5,
+    "marketType": "MATCH_SPECIALS"
+  },
+  {
+    "marketCount": 9,
+    "marketType": "MATCH_ODDS_AND_OU_35"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "OVER_UNDER_45_CARDS"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "HALF_TIME_SCORE"
+  },
+  {
+    "marketCount": 9,
+    "marketType": "TEAM_A_OVER_UNDER_15"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "OVER_UNDER_35_CARDS"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "OVER_UNDER_25"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "OVER_UNDER_55_CARDS"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "OVER_UNDER_45"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "OVER_UNDER_55"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "CORRECT_SCORE"
+  },
+  {
+    "marketCount": 20,
+    "marketType": "FIRST_HALF_GOALS_15"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "OVER_UNDER_65"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "HALF_TIME"
+  },
+  {
+    "marketCount": 20,
+    "marketType": "FIRST_HALF_GOALS_05"
+  },
+  {
+    "marketCount": 21,
+    "marketType": "OVER_UNDER_05"
+  },
+  {
+    "marketCount": 9,
+    "marketType": "SHOTS_ON_TARGET_P2"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "OVER_UNDER_95_CORNR"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "OVER_UNDER_85_CORNR"
+  },
+  {
+    "marketCount": 9,
+    "marketType": "TEAM_A_OVER_UNDER_05"
+  },
+  {
+    "marketCount": 9,
+    "marketType": "TEAM_B_OVER_UNDER_05"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "OVER_UNDER_115_CORNR"
+  },
+  {
+    "marketCount": 9,
+    "marketType": "SHOTS_ON_TARGET_P1"
+  },
+  {
+    "marketCount": 10,
+    "marketType": "SHOWN_A_CARD"
+  },
+  {
+    "marketCount": 18,
+    "marketType": "CORRECT_SCORE2"
+  },
+  {
+    "marketCount": 9,
+    "marketType": "PENALTY_TAKEN"
+  }
+]

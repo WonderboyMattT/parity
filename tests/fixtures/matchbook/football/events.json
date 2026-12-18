@@ -1,0 +1,5830 @@
+{
+  "events": [
+    {
+      "allow-live-betting": true,
+      "category-id": [
+        15,
+        400746807120010,
+        410468520880009,
+        29230389553400076,
+        33828672482300065
+      ],
+      "id": 35149075246700002,
+      "in-running-flag": true,
+      "markets": [
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075246700002,
+          "id": 35154063116300002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "one_x_two",
+          "name": "Match Odds",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249400002,
+              "id": 35154063119000002,
+              "last-price-update-time": "2026-12-18T20:27:38.723Z",
+              "market-id": 35154063116300002,
+              "name": "Burnley U21",
+              "prices": [
+                {
+                  "available-amount": 4.11,
+                  "currency": "GBP",
+                  "decimal-odds": 160.0,
+                  "exchange-type": "back-lay",
+                  "odds": 160.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 25.8154
+            },
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249601002,
+              "id": 35154063119300002,
+              "last-price-update-time": "2026-12-18T20:19:30.841Z",
+              "market-id": 35154063116300002,
+              "name": "Middlesbrough U21",
+              "prices": [
+                {
+                  "available-amount": 133.1,
+                  "currency": "GBP",
+                  "decimal-odds": 1.04,
+                  "exchange-type": "back-lay",
+                  "odds": 1.04,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 2.51006
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154063119501002,
+              "last-price-update-time": "2026-12-18T20:28:15.878Z",
+              "market-id": 35154063116300002,
+              "name": "Draw",
+              "prices": [
+                {
+                  "available-amount": 4.74,
+                  "currency": "GBP",
+                  "decimal-odds": 140.0,
+                  "exchange-type": "back-lay",
+                  "odds": 140.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 18.87,
+                  "currency": "GBP",
+                  "decimal-odds": 240.0,
+                  "exchange-type": "back-lay",
+                  "odds": 240.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 28.32546
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 109.83814,
+          "event-id": 35149075246700002,
+          "handicap": 5.5,
+          "id": 35154063118300002,
+          "in-running-flag": true,
+          "lay-overround": 90.15714,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "handicap": 5.5,
+              "id": 35154063121901002,
+              "last-price-update-time": "2026-12-18T20:28:16.719Z",
+              "market-id": 35154063118300002,
+              "name": "OVER 5.5",
+              "prices": [
+                {
+                  "available-amount": 163.59015,
+                  "currency": "GBP",
+                  "decimal-odds": 1.34,
+                  "exchange-type": "back-lay",
+                  "odds": 1.34,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 399.9976,
+                  "currency": "GBP",
+                  "decimal-odds": 1.55,
+                  "exchange-type": "back-lay",
+                  "odds": 1.55,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "handicap": 5.5,
+              "id": 35154063122200002,
+              "last-price-update-time": "2026-12-18T20:28:16.719Z",
+              "market-id": 35154063118300002,
+              "name": "UNDER 5.5",
+              "prices": [
+                {
+                  "available-amount": 217.39,
+                  "currency": "GBP",
+                  "decimal-odds": 2.84,
+                  "exchange-type": "back-lay",
+                  "odds": 2.84,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 56.4104,
+                  "currency": "GBP",
+                  "decimal-odds": 3.9,
+                  "exchange-type": "back-lay",
+                  "odds": 3.9,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 112.24202,
+          "event-id": 35149075246700002,
+          "handicap": 6.5,
+          "id": 35162033555900002,
+          "in-running-flag": true,
+          "lay-overround": 87.75282,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "handicap": 6.5,
+              "id": 35162033559801002,
+              "last-price-update-time": "2026-12-18T20:28:16.722Z",
+              "market-id": 35162033555900002,
+              "name": "OVER 6.5",
+              "prices": [
+                {
+                  "available-amount": 52.22725,
+                  "currency": "GBP",
+                  "decimal-odds": 2.62,
+                  "exchange-type": "back-lay",
+                  "odds": 2.62,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 140.0,
+                  "currency": "GBP",
+                  "decimal-odds": 3.9,
+                  "exchange-type": "back-lay",
+                  "odds": 3.9,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "handicap": 6.5,
+              "id": 35162033560100002,
+              "last-price-update-time": "2026-12-18T20:28:16.722Z",
+              "market-id": 35162033555900002,
+              "name": "UNDER 6.5",
+              "prices": [
+                {
+                  "available-amount": 400.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.35,
+                  "exchange-type": "back-lay",
+                  "odds": 1.35,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 85.61844,
+                  "currency": "GBP",
+                  "decimal-odds": 1.61,
+                  "exchange-type": "back-lay",
+                  "odds": 1.61,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 104.32752,
+          "event-id": 35149075246700002,
+          "handicap": 7.5,
+          "id": 35162033556100002,
+          "in-running-flag": true,
+          "lay-overround": 95.95237,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "handicap": 7.5,
+              "id": 35162033560300002,
+              "last-price-update-time": "2026-12-18T20:28:15.903Z",
+              "market-id": 35162033556100002,
+              "name": "OVER 7.5",
+              "prices": [
+                {
+                  "available-amount": 78.0168,
+                  "currency": "GBP",
+                  "decimal-odds": 9.2,
+                  "exchange-type": "back-lay",
+                  "odds": 9.2,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 28.57,
+                  "currency": "GBP",
+                  "decimal-odds": 15.0,
+                  "exchange-type": "back-lay",
+                  "odds": 15.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 10.49762
+            },
+            {
+              "event-id": 35149075246700002,
+              "handicap": 7.5,
+              "id": 35162033560501002,
+              "last-price-update-time": "2026-12-18T20:28:15.903Z",
+              "market-id": 35162033556100002,
+              "name": "UNDER 7.5",
+              "prices": [
+                {
+                  "available-amount": 4731.93,
+                  "currency": "GBP",
+                  "decimal-odds": 1.07,
+                  "exchange-type": "back-lay",
+                  "odds": 1.07,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 650.14,
+                  "currency": "GBP",
+                  "decimal-odds": 1.12,
+                  "exchange-type": "back-lay",
+                  "odds": 1.12,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 10.49762
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075246700002,
+          "handicap": 0.5,
+          "id": 35154063431100002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249400002,
+              "handicap": 0.5,
+              "id": 35154063433500002,
+              "last-price-update-time": "2026-12-18T20:19:30.856Z",
+              "market-id": 35154063431100002,
+              "name": "Burnley U21 +0.5",
+              "prices": [
+                {
+                  "available-amount": 5.82,
+                  "currency": "GBP",
+                  "decimal-odds": 44.0,
+                  "exchange-type": "back-lay",
+                  "odds": 44.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249601002,
+              "handicap": -0.5,
+              "id": 35154063433701002,
+              "last-price-update-time": "2026-12-18T20:19:30.856Z",
+              "market-id": 35154063431100002,
+              "name": "Middlesbrough U21 -0.5",
+              "prices": [
+                {
+                  "available-amount": 250.26012,
+                  "currency": "GBP",
+                  "decimal-odds": 1.03,
+                  "exchange-type": "back-lay",
+                  "odds": 1.03,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 103.95416,
+          "event-id": 35149075246700002,
+          "handicap": 3.5,
+          "id": 35162033556300002,
+          "in-running-flag": true,
+          "lay-overround": 95.76612,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249400002,
+              "handicap": 3.5,
+              "id": 35162033560701002,
+              "last-price-update-time": "2026-12-18T20:28:17.733Z",
+              "market-id": 35162033556300002,
+              "name": "Burnley U21 +3.5",
+              "prices": [
+                {
+                  "available-amount": 47.46,
+                  "currency": "GBP",
+                  "decimal-odds": 1.46,
+                  "exchange-type": "back-lay",
+                  "odds": 1.46,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 221.3774,
+                  "currency": "GBP",
+                  "decimal-odds": 1.55,
+                  "exchange-type": "back-lay",
+                  "odds": 1.55,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249601002,
+              "handicap": -3.5,
+              "id": 35162033560901002,
+              "last-price-update-time": "2026-12-18T20:28:17.733Z",
+              "market-id": 35162033556300002,
+              "name": "Middlesbrough U21 -3.5",
+              "prices": [
+                {
+                  "available-amount": 24.57,
+                  "currency": "GBP",
+                  "decimal-odds": 2.82,
+                  "exchange-type": "back-lay",
+                  "odds": 2.82,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 43.4816,
+                  "currency": "GBP",
+                  "decimal-odds": 3.2,
+                  "exchange-type": "back-lay",
+                  "odds": 3.2,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 105.97403,
+          "event-id": 35149075246700002,
+          "handicap": 2.5,
+          "id": 35162033556500002,
+          "in-running-flag": true,
+          "lay-overround": 93.93757,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249400002,
+              "handicap": 2.5,
+              "id": 35162033561101002,
+              "last-price-update-time": "2026-12-18T20:28:15.902Z",
+              "market-id": 35162033556500002,
+              "name": "Burnley U21 +2.5",
+              "prices": [
+                {
+                  "available-amount": 22.96,
+                  "currency": "GBP",
+                  "decimal-odds": 3.85,
+                  "exchange-type": "back-lay",
+                  "odds": 3.85,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 102.56,
+                  "currency": "GBP",
+                  "decimal-odds": 4.9,
+                  "exchange-type": "back-lay",
+                  "odds": 4.9,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 13.78816
+            },
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249601002,
+              "handicap": -2.5,
+              "id": 35162033561400002,
+              "last-price-update-time": "2026-12-18T20:28:15.902Z",
+              "market-id": 35162033556500002,
+              "name": "Middlesbrough U21 -2.5",
+              "prices": [
+                {
+                  "available-amount": 658.944,
+                  "currency": "GBP",
+                  "decimal-odds": 1.25,
+                  "exchange-type": "back-lay",
+                  "odds": 1.25,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 65.436,
+                  "currency": "GBP",
+                  "decimal-odds": 1.36,
+                  "exchange-type": "back-lay",
+                  "odds": 1.36,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 23.73591
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 37.52407
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 107.50405,
+          "event-id": 35149075246700002,
+          "handicap": 1.5,
+          "id": 35162033556601002,
+          "in-running-flag": true,
+          "lay-overround": 92.61904,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249400002,
+              "handicap": 1.5,
+              "id": 35162033561600002,
+              "last-price-update-time": "2026-12-18T20:27:14.842Z",
+              "market-id": 35162033556601002,
+              "name": "Burnley U21 +1.5",
+              "prices": [
+                {
+                  "available-amount": 42.29,
+                  "currency": "GBP",
+                  "decimal-odds": 9.6,
+                  "exchange-type": "back-lay",
+                  "odds": 9.6,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 6.85,
+                  "currency": "GBP",
+                  "decimal-odds": 30.0,
+                  "exchange-type": "back-lay",
+                  "odds": 30.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.89979
+            },
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249601002,
+              "handicap": -1.5,
+              "id": 35162033561801002,
+              "last-price-update-time": "2026-12-18T20:27:14.842Z",
+              "market-id": 35162033556601002,
+              "name": "Middlesbrough U21 -1.5",
+              "prices": [
+                {
+                  "available-amount": 198.64992,
+                  "currency": "GBP",
+                  "decimal-odds": 1.03,
+                  "exchange-type": "back-lay",
+                  "odds": 1.03,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 363.69401,
+                  "currency": "GBP",
+                  "decimal-odds": 1.12,
+                  "exchange-type": "back-lay",
+                  "odds": 1.12,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.89979
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075246700002,
+          "handicap": -4.5,
+          "id": 35162033557701002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249400002,
+              "handicap": -4.5,
+              "id": 35162033563300002,
+              "market-id": 35162033557701002,
+              "name": "Burnley U21 -4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249601002,
+              "handicap": 4.5,
+              "id": 35162033563500002,
+              "market-id": 35162033557701002,
+              "name": "Middlesbrough U21 +4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 105.2092,
+          "event-id": 35149075246700002,
+          "handicap": 4.5,
+          "id": 35166317202600002,
+          "in-running-flag": true,
+          "lay-overround": 95.53571,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249400002,
+              "handicap": 4.5,
+              "id": 35166317203100002,
+              "last-price-update-time": "2026-12-18T20:28:15.902Z",
+              "market-id": 35166317202600002,
+              "name": "Burnley U21 +4.5",
+              "prices": [
+                {
+                  "available-amount": 995.70005,
+                  "currency": "GBP",
+                  "decimal-odds": 1.06,
+                  "exchange-type": "back-lay",
+                  "odds": 1.06,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 65.42,
+                  "currency": "GBP",
+                  "decimal-odds": 1.12,
+                  "exchange-type": "back-lay",
+                  "odds": 1.12,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249601002,
+              "handicap": -4.5,
+              "id": 35166317203301002,
+              "last-price-update-time": "2026-12-18T20:28:15.902Z",
+              "market-id": 35166317202600002,
+              "name": "Middlesbrough U21 -4.5",
+              "prices": [
+                {
+                  "available-amount": 7.8504,
+                  "currency": "GBP",
+                  "decimal-odds": 9.2,
+                  "exchange-type": "back-lay",
+                  "odds": 9.2,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 66.38,
+                  "currency": "GBP",
+                  "decimal-odds": 16.0,
+                  "exchange-type": "back-lay",
+                  "odds": 16.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075246700002,
+          "id": 35154062362500002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "correct_score",
+          "name": "Correct Score",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062363200002,
+              "last-price-update-time": "2026-12-18T19:41:45.830Z",
+              "market-id": 35154062362500002,
+              "name": "0-0",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062363500002,
+              "last-price-update-time": "2026-12-18T19:27:41.609Z",
+              "market-id": 35154062362500002,
+              "name": "0-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062363701002,
+              "last-price-update-time": "2026-12-18T19:27:41.609Z",
+              "market-id": 35154062362500002,
+              "name": "0-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062363901002,
+              "last-price-update-time": "2026-12-18T19:27:41.609Z",
+              "market-id": 35154062362500002,
+              "name": "0-3",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062364100002,
+              "last-price-update-time": "2026-12-18T19:27:41.609Z",
+              "market-id": 35154062362500002,
+              "name": "1-0",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062364400002,
+              "last-price-update-time": "2026-12-18T19:41:45.837Z",
+              "market-id": 35154062362500002,
+              "name": "1-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062364601002,
+              "last-price-update-time": "2026-12-18T19:27:41.609Z",
+              "market-id": 35154062362500002,
+              "name": "1-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062364800002,
+              "last-price-update-time": "2026-12-18T20:14:17.489Z",
+              "market-id": 35154062362500002,
+              "name": "1-3",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062364901002,
+              "last-price-update-time": "2026-12-18T19:27:41.609Z",
+              "market-id": 35154062362500002,
+              "name": "2-0",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062365101002,
+              "last-price-update-time": "2026-12-18T19:11:04.634Z",
+              "market-id": 35154062362500002,
+              "name": "2-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062365300002,
+              "last-price-update-time": "2026-12-18T19:43:10.827Z",
+              "market-id": 35154062362500002,
+              "name": "2-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062365500002,
+              "last-price-update-time": "2026-12-18T20:14:17.489Z",
+              "market-id": 35154062362500002,
+              "name": "2-3",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062365601002,
+              "last-price-update-time": "2026-12-18T19:27:41.609Z",
+              "market-id": 35154062362500002,
+              "name": "3-0",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062365900002,
+              "last-price-update-time": "2026-12-18T19:11:04.634Z",
+              "market-id": 35154062362500002,
+              "name": "3-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062366001002,
+              "last-price-update-time": "2026-12-18T19:48:25.652Z",
+              "market-id": 35154062362500002,
+              "name": "3-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062366201002,
+              "last-price-update-time": "2026-12-18T20:14:17.489Z",
+              "market-id": 35154062362500002,
+              "name": "3-3",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062366401002,
+              "last-price-update-time": "2026-12-18T20:26:02.846Z",
+              "market-id": 35154062362500002,
+              "name": "ANY OTHER HOME WIN",
+              "prices": [
+                {
+                  "available-amount": 4.07,
+                  "currency": "GBP",
+                  "decimal-odds": 160.0,
+                  "exchange-type": "back-lay",
+                  "odds": 160.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062366600002,
+              "last-price-update-time": "2026-12-18T20:26:48.923Z",
+              "market-id": 35154062362500002,
+              "name": "ANY OTHER AWAY WIN",
+              "prices": [
+                {
+                  "available-amount": 77.66,
+                  "currency": "GBP",
+                  "decimal-odds": 1.02,
+                  "exchange-type": "back-lay",
+                  "odds": 1.02,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062366701002,
+              "last-price-update-time": "2026-12-18T20:28:15.878Z",
+              "market-id": 35154062362500002,
+              "name": "ANY OTHER DRAW",
+              "prices": [
+                {
+                  "available-amount": 4.74,
+                  "currency": "GBP",
+                  "decimal-odds": 140.0,
+                  "exchange-type": "back-lay",
+                  "odds": 140.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 18.87,
+                  "currency": "GBP",
+                  "decimal-odds": 240.0,
+                  "exchange-type": "back-lay",
+                  "odds": 240.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075246700002,
+          "id": 35154062362900002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "other",
+          "name": "Double Chance",
+          "number-of-winners": 2,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062366901002,
+              "last-price-update-time": "2026-12-18T20:28:15.902Z",
+              "market-id": 35154062362900002,
+              "name": "Burnley U21 or Draw",
+              "prices": [
+                {
+                  "available-amount": 5.53,
+                  "currency": "GBP",
+                  "decimal-odds": 120.0,
+                  "exchange-type": "back-lay",
+                  "odds": 120.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.12619
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062367200002,
+              "last-price-update-time": "2026-12-18T20:19:30.840Z",
+              "market-id": 35154062362900002,
+              "name": "Burnley U21 or Middlesbrough U21",
+              "prices": [
+                {
+                  "available-amount": 19.96,
+                  "currency": "GBP",
+                  "decimal-odds": 1.04,
+                  "exchange-type": "back-lay",
+                  "odds": 1.04,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "id": 35154062367400002,
+              "last-price-update-time": "2026-12-18T20:14:17.488Z",
+              "market-id": 35154062362900002,
+              "name": "Draw or Middlesbrough U21",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.12619
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075246700002,
+          "id": 35154063117400002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "other",
+          "name": "Draw No Bet",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249400002,
+              "id": 35154063120200002,
+              "last-price-update-time": "2026-12-18T20:25:32.674Z",
+              "market-id": 35154063117400002,
+              "name": "Burnley U21",
+              "prices": [
+                {
+                  "available-amount": 4.11,
+                  "currency": "GBP",
+                  "decimal-odds": 80.0,
+                  "exchange-type": "back-lay",
+                  "odds": 80.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249601002,
+              "id": 35154063120400002,
+              "last-price-update-time": "2026-12-18T20:14:17.445Z",
+              "market-id": 35154063117400002,
+              "name": "Middlesbrough U21",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075246700002,
+          "handicap": 8.5,
+          "id": 35166403769401002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "handicap": 8.5,
+              "id": 35166403769800002,
+              "last-price-update-time": "2026-12-18T19:44:58.989Z",
+              "market-id": 35166403769401002,
+              "name": "OVER 8.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "handicap": 8.5,
+              "id": 35166403770000002,
+              "last-price-update-time": "2026-12-18T19:44:58.989Z",
+              "market-id": 35166403769401002,
+              "name": "UNDER 8.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075246700002,
+          "handicap": 5.5,
+          "id": 35166403769600002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249400002,
+              "handicap": 5.5,
+              "id": 35166403770201002,
+              "market-id": 35166403769600002,
+              "name": "Burnley U21 +5.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249601002,
+              "handicap": -5.5,
+              "id": 35166403770401002,
+              "market-id": 35166403769600002,
+              "name": "Middlesbrough U21 -5.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075246700002,
+          "handicap": 9.5,
+          "id": 35166419339201002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "handicap": 9.5,
+              "id": 35166419339600002,
+              "market-id": 35166419339201002,
+              "name": "OVER 9.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "handicap": 9.5,
+              "id": 35166419339900002,
+              "market-id": 35166419339201002,
+              "name": "UNDER 9.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075246700002,
+          "handicap": 6.5,
+          "id": 35166419341100002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249400002,
+              "handicap": 6.5,
+              "id": 35166419341500002,
+              "market-id": 35166419341100002,
+              "name": "Burnley U21 +6.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075246700002,
+              "event-participant-id": 35149075249601002,
+              "handicap": -6.5,
+              "id": 35166419341701002,
+              "market-id": 35166419341100002,
+              "name": "Middlesbrough U21 -6.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T18:58:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        }
+      ],
+      "meta-tags": [
+        {
+          "id": 15,
+          "name": "Soccer",
+          "type": "SPORT",
+          "url-name": "soccer"
+        },
+        {
+          "id": 400746807120010,
+          "name": "England",
+          "type": "COUNTRY",
+          "url-name": "england"
+        },
+        {
+          "id": 410468520880009,
+          "name": "Live Betting",
+          "type": "OTHER",
+          "url-name": "live-betting"
+        },
+        {
+          "id": 29230389553400076,
+          "name": "England Premier League 2",
+          "type": "COMPETITION",
+          "url-name": "england-premier-league-2"
+        },
+        {
+          "id": 33828672482300065,
+          "name": "December 18th 2026",
+          "type": "DATE",
+          "url-name": "december-18th-2026"
+        }
+      ],
+      "name": "Burnley U21 vs Middlesbrough U21",
+      "round": "Regular Season",
+      "season": "2026/2027 England Premier League 2",
+      "sport-id": 15,
+      "start": "2026-12-18T18:58:00.000Z",
+      "status": "open",
+      "trendable": false,
+      "volume": 133.23781
+    },
+    {
+      "allow-live-betting": true,
+      "category-id": [
+        15,
+        400746807120010,
+        410468520880009,
+        29230389553400076,
+        33828672482300065
+      ],
+      "id": 35149075015600002,
+      "in-running-flag": true,
+      "markets": [
+        {
+          "allow-live-betting": true,
+          "back-overround": 104.00645,
+          "event-id": 35149075015600002,
+          "id": 35157815454000002,
+          "in-running-flag": true,
+          "lay-overround": 96.27016,
+          "live": true,
+          "market-type": "one_x_two",
+          "name": "Match Odds",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "id": 35157815454600002,
+              "last-price-update-time": "2026-12-18T20:28:14.010Z",
+              "market-id": 35157815454000002,
+              "name": "Arsenal U21",
+              "prices": [
+                {
+                  "available-amount": 9.29,
+                  "currency": "GBP",
+                  "decimal-odds": 23.0,
+                  "exchange-type": "back-lay",
+                  "odds": 23.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 39.78,
+                  "currency": "GBP",
+                  "decimal-odds": 32.0,
+                  "exchange-type": "back-lay",
+                  "odds": 32.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "id": 35157815454901002,
+              "last-price-update-time": "2026-12-18T20:28:11.600Z",
+              "market-id": 35157815454000002,
+              "name": "Manchester City U21",
+              "prices": [
+                {
+                  "available-amount": 175.53,
+                  "currency": "GBP",
+                  "decimal-odds": 1.19,
+                  "exchange-type": "back-lay",
+                  "odds": 1.19,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 171.18,
+                  "currency": "GBP",
+                  "decimal-odds": 1.24,
+                  "exchange-type": "back-lay",
+                  "odds": 1.24,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 2.38183
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815455201002,
+              "last-price-update-time": "2026-12-18T20:27:49.799Z",
+              "market-id": 35157815454000002,
+              "name": "Draw",
+              "prices": [
+                {
+                  "available-amount": 33.41,
+                  "currency": "GBP",
+                  "decimal-odds": 6.4,
+                  "exchange-type": "back-lay",
+                  "odds": 6.4,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 26.44,
+                  "currency": "GBP",
+                  "decimal-odds": 8.0,
+                  "exchange-type": "back-lay",
+                  "odds": 8.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 2.38183
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 116.3683,
+          "event-id": 35149075015600002,
+          "handicap": 5.5,
+          "id": 35157816114200002,
+          "in-running-flag": true,
+          "lay-overround": 83.74249,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "handicap": 5.5,
+              "id": 35157816115900002,
+              "last-price-update-time": "2026-12-18T20:28:12.190Z",
+              "market-id": 35157816114200002,
+              "name": "OVER 5.5",
+              "prices": [
+                {
+                  "available-amount": 20.8634,
+                  "currency": "GBP",
+                  "decimal-odds": 3.4,
+                  "exchange-type": "back-lay",
+                  "odds": 3.4,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 60.0,
+                  "currency": "GBP",
+                  "decimal-odds": 7.8,
+                  "exchange-type": "back-lay",
+                  "odds": 7.8,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "handicap": 5.5,
+              "id": 35157816116301002,
+              "last-price-update-time": "2026-12-18T20:28:12.190Z",
+              "market-id": 35157816114200002,
+              "name": "UNDER 5.5",
+              "prices": [
+                {
+                  "available-amount": 400.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.15,
+                  "exchange-type": "back-lay",
+                  "odds": 1.15,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 50.88636,
+                  "currency": "GBP",
+                  "decimal-odds": 1.41,
+                  "exchange-type": "back-lay",
+                  "odds": 1.41,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 109.87225,
+          "event-id": 35149075015600002,
+          "handicap": 3.5,
+          "id": 35157816426900002,
+          "in-running-flag": true,
+          "lay-overround": 90.29649,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "handicap": 3.5,
+              "id": 35157816428001002,
+              "last-price-update-time": "2026-12-18T20:28:02.022Z",
+              "market-id": 35157816426900002,
+              "name": "OVER 3.5",
+              "prices": [
+                {
+                  "available-amount": 593.357,
+                  "currency": "GBP",
+                  "decimal-odds": 1.23,
+                  "exchange-type": "back-lay",
+                  "odds": 1.23,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 399.99999,
+                  "currency": "GBP",
+                  "decimal-odds": 1.4,
+                  "exchange-type": "back-lay",
+                  "odds": 1.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 51.35949
+            },
+            {
+              "event-id": 35149075015600002,
+              "handicap": 3.5,
+              "id": 35157816428500002,
+              "last-price-update-time": "2026-12-18T20:28:02.022Z",
+              "market-id": 35157816426900002,
+              "name": "UNDER 3.5",
+              "prices": [
+                {
+                  "available-amount": 160.0,
+                  "currency": "GBP",
+                  "decimal-odds": 3.5,
+                  "exchange-type": "back-lay",
+                  "odds": 3.5,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 137.99,
+                  "currency": "GBP",
+                  "decimal-odds": 5.3,
+                  "exchange-type": "back-lay",
+                  "odds": 5.3,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 385.50018
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 436.85967
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 109.18939,
+          "event-id": 35149075015600002,
+          "handicap": 4.5,
+          "id": 35157816427200002,
+          "in-running-flag": true,
+          "lay-overround": 91.36748,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "handicap": 4.5,
+              "id": 35157816428700002,
+              "last-price-update-time": "2026-12-18T20:28:08.738Z",
+              "market-id": 35157816427200002,
+              "name": "OVER 4.5",
+              "prices": [
+                {
+                  "available-amount": 49.1725,
+                  "currency": "GBP",
+                  "decimal-odds": 2.16,
+                  "exchange-type": "back-lay",
+                  "odds": 2.16,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 39.44,
+                  "currency": "GBP",
+                  "decimal-odds": 2.68,
+                  "exchange-type": "back-lay",
+                  "odds": 2.68,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "handicap": 4.5,
+              "id": 35157816428901002,
+              "last-price-update-time": "2026-12-18T20:28:08.738Z",
+              "market-id": 35157816427200002,
+              "name": "UNDER 4.5",
+              "prices": [
+                {
+                  "available-amount": 66.2592,
+                  "currency": "GBP",
+                  "decimal-odds": 1.59,
+                  "exchange-type": "back-lay",
+                  "odds": 1.59,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 57.85,
+                  "currency": "GBP",
+                  "decimal-odds": 1.85,
+                  "exchange-type": "back-lay",
+                  "odds": 1.85,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 119.30961,
+          "event-id": 35149075015600002,
+          "handicap": 6.5,
+          "id": 35162033343200002,
+          "in-running-flag": true,
+          "lay-overround": 80.8527,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "handicap": 6.5,
+              "id": 35162033348201002,
+              "last-price-update-time": "2026-12-18T20:28:03.128Z",
+              "market-id": 35162033343200002,
+              "name": "OVER 6.5",
+              "prices": [
+                {
+                  "available-amount": 70.35401,
+                  "currency": "GBP",
+                  "decimal-odds": 4.5,
+                  "exchange-type": "back-lay",
+                  "odds": 4.5,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 5.39,
+                  "currency": "GBP",
+                  "decimal-odds": 30.0,
+                  "exchange-type": "back-lay",
+                  "odds": 30.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "handicap": 6.5,
+              "id": 35162033348500002,
+              "last-price-update-time": "2026-12-18T20:28:03.128Z",
+              "market-id": 35162033343200002,
+              "name": "UNDER 6.5",
+              "prices": [
+                {
+                  "available-amount": 156.30997,
+                  "currency": "GBP",
+                  "decimal-odds": 1.03,
+                  "exchange-type": "back-lay",
+                  "odds": 1.03,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 246.23905,
+                  "currency": "GBP",
+                  "decimal-odds": 1.29,
+                  "exchange-type": "back-lay",
+                  "odds": 1.29,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075015600002,
+          "handicap": 7.5,
+          "id": 35162033343400002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "handicap": 7.5,
+              "id": 35162033348800002,
+              "last-price-update-time": "2026-12-18T20:21:22.402Z",
+              "market-id": 35162033343400002,
+              "name": "OVER 7.5",
+              "prices": [
+                {
+                  "available-amount": 34.78,
+                  "currency": "GBP",
+                  "decimal-odds": 12.5,
+                  "exchange-type": "back-lay",
+                  "odds": 12.5,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "handicap": 7.5,
+              "id": 35162033349101002,
+              "last-price-update-time": "2026-12-18T20:21:22.402Z",
+              "market-id": 35162033343400002,
+              "name": "UNDER 7.5",
+              "prices": [
+                {
+                  "available-amount": 399.97001,
+                  "currency": "GBP",
+                  "decimal-odds": 1.09,
+                  "exchange-type": "back-lay",
+                  "odds": 1.09,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075015600002,
+          "handicap": 8.5,
+          "id": 35166317227900002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "handicap": 8.5,
+              "id": 35166317228600002,
+              "market-id": 35166317227900002,
+              "name": "OVER 8.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "handicap": 8.5,
+              "id": 35166317228801002,
+              "market-id": 35166317227900002,
+              "name": "UNDER 8.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 106.81819,
+          "event-id": 35149075015600002,
+          "handicap": 1.5,
+          "id": 35157816729700002,
+          "in-running-flag": true,
+          "lay-overround": 93.35469,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "handicap": 1.5,
+              "id": 35157816732300002,
+              "last-price-update-time": "2026-12-18T20:28:16.740Z",
+              "market-id": 35157816729700002,
+              "name": "Arsenal U21 +1.5",
+              "prices": [
+                {
+                  "available-amount": 59.49,
+                  "currency": "GBP",
+                  "decimal-odds": 1.76,
+                  "exchange-type": "back-lay",
+                  "odds": 1.76,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 53.78,
+                  "currency": "GBP",
+                  "decimal-odds": 1.99,
+                  "exchange-type": "back-lay",
+                  "odds": 1.99,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "handicap": -1.5,
+              "id": 35157816732601002,
+              "last-price-update-time": "2026-12-18T20:28:16.740Z",
+              "market-id": 35157816729700002,
+              "name": "Manchester City U21 -1.5",
+              "prices": [
+                {
+                  "available-amount": 53.24221,
+                  "currency": "GBP",
+                  "decimal-odds": 2.0,
+                  "exchange-type": "back-lay",
+                  "odds": 2.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 45.2124,
+                  "currency": "GBP",
+                  "decimal-odds": 2.32,
+                  "exchange-type": "back-lay",
+                  "odds": 2.32,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075015600002,
+          "handicap": 0.5,
+          "id": 35157816730800002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "handicap": 0.5,
+              "id": 35157816734500002,
+              "last-price-update-time": "2026-12-18T20:27:50.449Z",
+              "market-id": 35157816730800002,
+              "name": "Arsenal U21 +0.5",
+              "prices": [
+                {
+                  "available-amount": 26.98,
+                  "currency": "GBP",
+                  "decimal-odds": 4.9,
+                  "exchange-type": "back-lay",
+                  "odds": 4.9,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "handicap": -0.5,
+              "id": 35157816734701002,
+              "last-price-update-time": "2026-12-18T20:27:50.449Z",
+              "market-id": 35157816730800002,
+              "name": "Manchester City U21 -0.5",
+              "prices": [
+                {
+                  "available-amount": 210.45198,
+                  "currency": "GBP",
+                  "decimal-odds": 1.26,
+                  "exchange-type": "back-lay",
+                  "odds": 1.26,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075015600002,
+          "handicap": -0.5,
+          "id": 35157816731600002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "handicap": -0.5,
+              "id": 35157816736400002,
+              "last-price-update-time": "2026-12-18T20:12:30.685Z",
+              "market-id": 35157816731600002,
+              "name": "Arsenal U21 -0.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "handicap": 0.5,
+              "id": 35157816736601002,
+              "last-price-update-time": "2026-12-18T20:12:30.685Z",
+              "market-id": 35157816731600002,
+              "name": "Manchester City U21 +0.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 110.76606,
+          "event-id": 35149075015600002,
+          "handicap": 2.5,
+          "id": 35160839104600002,
+          "in-running-flag": true,
+          "lay-overround": 89.27108,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "handicap": 2.5,
+              "id": 35160839105301002,
+              "last-price-update-time": "2026-12-18T20:28:14.202Z",
+              "market-id": 35160839104600002,
+              "name": "Arsenal U21 +2.5",
+              "prices": [
+                {
+                  "available-amount": 399.99997,
+                  "currency": "GBP",
+                  "decimal-odds": 1.15,
+                  "exchange-type": "back-lay",
+                  "odds": 1.15,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 240.128,
+                  "currency": "GBP",
+                  "decimal-odds": 1.32,
+                  "exchange-type": "back-lay",
+                  "odds": 1.32,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "handicap": -2.5,
+              "id": 35160839105700002,
+              "last-price-update-time": "2026-12-18T20:28:14.202Z",
+              "market-id": 35160839104600002,
+              "name": "Manchester City U21 -2.5",
+              "prices": [
+                {
+                  "available-amount": 75.04,
+                  "currency": "GBP",
+                  "decimal-odds": 4.2,
+                  "exchange-type": "back-lay",
+                  "odds": 4.2,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 62.5,
+                  "currency": "GBP",
+                  "decimal-odds": 7.4,
+                  "exchange-type": "back-lay",
+                  "odds": 7.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 107.95695,
+          "event-id": 35149075015600002,
+          "handicap": 3.5,
+          "id": 35162033343600002,
+          "in-running-flag": true,
+          "lay-overround": 92.06348,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "handicap": 3.5,
+              "id": 35162033349401002,
+              "last-price-update-time": "2026-12-18T20:28:14.205Z",
+              "market-id": 35162033343600002,
+              "name": "Arsenal U21 +3.5",
+              "prices": [
+                {
+                  "available-amount": 400.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.03,
+                  "exchange-type": "back-lay",
+                  "odds": 1.03,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 400.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.12,
+                  "exchange-type": "back-lay",
+                  "odds": 1.12,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "handicap": -3.5,
+              "id": 35162033349700002,
+              "last-price-update-time": "2026-12-18T20:28:14.205Z",
+              "market-id": 35162033343600002,
+              "name": "Manchester City U21 -3.5",
+              "prices": [
+                {
+                  "available-amount": 48.0,
+                  "currency": "GBP",
+                  "decimal-odds": 9.2,
+                  "exchange-type": "back-lay",
+                  "odds": 9.2,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 12.0,
+                  "currency": "GBP",
+                  "decimal-odds": 36.0,
+                  "exchange-type": "back-lay",
+                  "odds": 36.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075015600002,
+          "handicap": -1.5,
+          "id": 35162033344700002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "handicap": -1.5,
+              "id": 35162033349901002,
+              "last-price-update-time": "2026-12-18T20:26:56.643Z",
+              "market-id": 35162033344700002,
+              "name": "Arsenal U21 -1.5",
+              "prices": [
+                {
+                  "available-amount": 8.44,
+                  "currency": "GBP",
+                  "decimal-odds": 27.0,
+                  "exchange-type": "back-lay",
+                  "odds": 27.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "handicap": 1.5,
+              "id": 35162033350101002,
+              "last-price-update-time": "2026-12-18T20:26:56.643Z",
+              "market-id": 35162033344700002,
+              "name": "Manchester City U21 +1.5",
+              "prices": [
+                {
+                  "available-amount": 219.44001,
+                  "currency": "GBP",
+                  "decimal-odds": 1.04,
+                  "exchange-type": "back-lay",
+                  "odds": 1.04,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075015600002,
+          "handicap": -4.5,
+          "id": 35162033345301002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "handicap": -4.5,
+              "id": 35162033351300002,
+              "market-id": 35162033345301002,
+              "name": "Arsenal U21 -4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "handicap": 4.5,
+              "id": 35162033351500002,
+              "market-id": 35162033345301002,
+              "name": "Manchester City U21 +4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075015600002,
+          "handicap": 5.5,
+          "id": 35166317228200002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "handicap": 5.5,
+              "id": 35166317229001002,
+              "market-id": 35166317228200002,
+              "name": "Arsenal U21 +5.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "handicap": -5.5,
+              "id": 35166317229201002,
+              "market-id": 35166317228200002,
+              "name": "Manchester City U21 -5.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075015600002,
+          "handicap": 4.5,
+          "id": 35166317228401002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "handicap": 4.5,
+              "id": 35166317229401002,
+              "last-price-update-time": "2026-12-18T19:18:17.448Z",
+              "market-id": 35166317228401002,
+              "name": "Arsenal U21 +4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "handicap": -4.5,
+              "id": 35166317229601002,
+              "last-price-update-time": "2026-12-18T19:18:17.448Z",
+              "market-id": 35166317228401002,
+              "name": "Manchester City U21 -4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075015600002,
+          "id": 35157815709200002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "correct_score",
+          "name": "Correct Score",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815709700002,
+              "last-price-update-time": "2026-12-18T19:45:34.902Z",
+              "market-id": 35157815709200002,
+              "name": "0-0",
+              "prices": [],
+              "status": "open",
+              "volume": 514.5428
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815710000002,
+              "last-price-update-time": "2026-12-18T19:21:26.655Z",
+              "market-id": 35157815709200002,
+              "name": "0-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815710201002,
+              "last-price-update-time": "2026-12-18T19:21:26.655Z",
+              "market-id": 35157815709200002,
+              "name": "0-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815710401002,
+              "last-price-update-time": "2026-12-18T19:21:26.655Z",
+              "market-id": 35157815709200002,
+              "name": "0-3",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815710600002,
+              "last-price-update-time": "2026-12-18T19:25:23.952Z",
+              "market-id": 35157815709200002,
+              "name": "1-0",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815710800002,
+              "last-price-update-time": "2026-12-18T19:47:29.949Z",
+              "market-id": 35157815709200002,
+              "name": "1-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815710901002,
+              "last-price-update-time": "2026-12-18T20:28:17.687Z",
+              "market-id": 35157815709200002,
+              "name": "1-2",
+              "prices": [
+                {
+                  "available-amount": 255.31,
+                  "currency": "GBP",
+                  "decimal-odds": 3.75,
+                  "exchange-type": "back-lay",
+                  "odds": 3.75,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 244.75,
+                  "currency": "GBP",
+                  "decimal-odds": 4.2,
+                  "exchange-type": "back-lay",
+                  "odds": 4.2,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815711101002,
+              "last-price-update-time": "2026-12-18T20:28:16.687Z",
+              "market-id": 35157815709200002,
+              "name": "1-3",
+              "prices": [
+                {
+                  "available-amount": 31.45,
+                  "currency": "GBP",
+                  "decimal-odds": 4.0,
+                  "exchange-type": "back-lay",
+                  "odds": 4.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 137.86,
+                  "currency": "GBP",
+                  "decimal-odds": 4.4,
+                  "exchange-type": "back-lay",
+                  "odds": 4.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815711300002,
+              "last-price-update-time": "2026-12-18T19:25:23.952Z",
+              "market-id": 35157815709200002,
+              "name": "2-0",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815711500002,
+              "last-price-update-time": "2026-12-18T19:45:34.902Z",
+              "market-id": 35157815709200002,
+              "name": "2-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815711700002,
+              "last-price-update-time": "2026-12-18T20:28:16.676Z",
+              "market-id": 35157815709200002,
+              "name": "2-2",
+              "prices": [
+                {
+                  "available-amount": 122.4,
+                  "currency": "GBP",
+                  "decimal-odds": 7.6,
+                  "exchange-type": "back-lay",
+                  "odds": 7.6,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 12.39,
+                  "currency": "GBP",
+                  "decimal-odds": 10.0,
+                  "exchange-type": "back-lay",
+                  "odds": 10.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815711900002,
+              "last-price-update-time": "2026-12-18T20:28:16.740Z",
+              "market-id": 35157815709200002,
+              "name": "2-3",
+              "prices": [
+                {
+                  "available-amount": 98.97,
+                  "currency": "GBP",
+                  "decimal-odds": 8.6,
+                  "exchange-type": "back-lay",
+                  "odds": 8.6,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 8.43,
+                  "currency": "GBP",
+                  "decimal-odds": 9.6,
+                  "exchange-type": "back-lay",
+                  "odds": 9.6,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815712001002,
+              "last-price-update-time": "2026-12-18T19:25:23.952Z",
+              "market-id": 35157815709200002,
+              "name": "3-0",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815712201002,
+              "last-price-update-time": "2026-12-18T19:45:34.902Z",
+              "market-id": 35157815709200002,
+              "name": "3-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815712401002,
+              "last-price-update-time": "2026-12-18T20:28:16.676Z",
+              "market-id": 35157815709200002,
+              "name": "3-2",
+              "prices": [
+                {
+                  "available-amount": 4.33,
+                  "currency": "GBP",
+                  "decimal-odds": 30.0,
+                  "exchange-type": "back-lay",
+                  "odds": 30.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 22.98,
+                  "currency": "GBP",
+                  "decimal-odds": 40.0,
+                  "exchange-type": "back-lay",
+                  "odds": 40.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815712601002,
+              "last-price-update-time": "2026-12-18T20:28:16.833Z",
+              "market-id": 35157815709200002,
+              "name": "3-3",
+              "prices": [
+                {
+                  "available-amount": 3.77,
+                  "currency": "GBP",
+                  "decimal-odds": 34.0,
+                  "exchange-type": "back-lay",
+                  "odds": 34.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 10.72,
+                  "currency": "GBP",
+                  "decimal-odds": 50.0,
+                  "exchange-type": "back-lay",
+                  "odds": 50.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815712801002,
+              "last-price-update-time": "2026-12-18T20:28:16.676Z",
+              "market-id": 35157815709200002,
+              "name": "ANY OTHER HOME WIN",
+              "prices": [
+                {
+                  "available-amount": 1.59,
+                  "currency": "GBP",
+                  "decimal-odds": 80.0,
+                  "exchange-type": "back-lay",
+                  "odds": 80.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 16.71,
+                  "currency": "GBP",
+                  "decimal-odds": 190.0,
+                  "exchange-type": "back-lay",
+                  "odds": 190.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 290.49427
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815713001002,
+              "last-price-update-time": "2026-12-18T20:28:16.740Z",
+              "market-id": 35157815709200002,
+              "name": "ANY OTHER AWAY WIN",
+              "prices": [
+                {
+                  "available-amount": 35.19,
+                  "currency": "GBP",
+                  "decimal-odds": 3.65,
+                  "exchange-type": "back-lay",
+                  "odds": 3.65,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 24.16,
+                  "currency": "GBP",
+                  "decimal-odds": 5.2,
+                  "exchange-type": "back-lay",
+                  "odds": 5.2,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 27.61589
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157815713201002,
+              "last-price-update-time": "2026-12-18T20:26:16.036Z",
+              "market-id": 35157815709200002,
+              "name": "ANY OTHER DRAW",
+              "prices": [
+                {
+                  "available-amount": 18.13,
+                  "currency": "GBP",
+                  "decimal-odds": 14.5,
+                  "exchange-type": "back-lay",
+                  "odds": 14.5,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 832.65295
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 103.75351,
+          "event-id": 35149075015600002,
+          "id": 35157815454400002,
+          "in-running-flag": true,
+          "lay-overround": 98.04332,
+          "live": true,
+          "market-type": "other",
+          "name": "Draw No Bet",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018300002,
+              "id": 35157815455500002,
+              "last-price-update-time": "2026-12-18T20:28:16.676Z",
+              "market-id": 35157815454400002,
+              "name": "Arsenal U21",
+              "prices": [
+                {
+                  "available-amount": 3.06,
+                  "currency": "GBP",
+                  "decimal-odds": 17.5,
+                  "exchange-type": "back-lay",
+                  "odds": 17.5,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 29.21,
+                  "currency": "GBP",
+                  "decimal-odds": 27.0,
+                  "exchange-type": "back-lay",
+                  "odds": 27.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 1039.65729
+            },
+            {
+              "event-id": 35149075015600002,
+              "event-participant-id": 35149075018800002,
+              "id": 35157815455800002,
+              "last-price-update-time": "2026-12-18T20:27:27.703Z",
+              "market-id": 35157815454400002,
+              "name": "Manchester City U21",
+              "prices": [
+                {
+                  "available-amount": 161.11,
+                  "currency": "GBP",
+                  "decimal-odds": 1.02,
+                  "exchange-type": "back-lay",
+                  "odds": 1.02,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 51.14,
+                  "currency": "GBP",
+                  "decimal-odds": 1.06,
+                  "exchange-type": "back-lay",
+                  "odds": 1.06,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 1039.65729
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075015600002,
+          "id": 35157816115700002,
+          "in-running-flag": true,
+          "lay-overround": 192.37883,
+          "live": true,
+          "market-type": "other",
+          "name": "Double Chance",
+          "number-of-winners": 2,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075015600002,
+              "id": 35157816118901002,
+              "last-price-update-time": "2026-12-18T20:28:02.024Z",
+              "market-id": 35157816115700002,
+              "name": "Arsenal U21 or Draw",
+              "prices": [
+                {
+                  "available-amount": 6.42,
+                  "currency": "GBP",
+                  "decimal-odds": 5.0,
+                  "exchange-type": "back-lay",
+                  "odds": 5.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 4.72,
+                  "currency": "GBP",
+                  "decimal-odds": 6.8,
+                  "exchange-type": "back-lay",
+                  "odds": 6.8,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157816119101002,
+              "last-price-update-time": "2026-12-18T20:27:49.806Z",
+              "market-id": 35157816115700002,
+              "name": "Arsenal U21 or Manchester City U21",
+              "prices": [
+                {
+                  "available-amount": 27.99,
+                  "currency": "GBP",
+                  "decimal-odds": 1.14,
+                  "exchange-type": "back-lay",
+                  "odds": 1.14,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 26.72,
+                  "currency": "GBP",
+                  "decimal-odds": 1.2,
+                  "exchange-type": "back-lay",
+                  "odds": 1.2,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075015600002,
+              "id": 35157816119400002,
+              "last-price-update-time": "2026-12-18T20:27:50.793Z",
+              "market-id": 35157816115700002,
+              "name": "Draw or Manchester City U21",
+              "prices": [
+                {
+                  "available-amount": 30.12,
+                  "currency": "GBP",
+                  "decimal-odds": 1.06,
+                  "exchange-type": "back-lay",
+                  "odds": 1.06,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.0
+        }
+      ],
+      "meta-tags": [
+        {
+          "id": 15,
+          "name": "Soccer",
+          "type": "SPORT",
+          "url-name": "soccer"
+        },
+        {
+          "id": 400746807120010,
+          "name": "England",
+          "type": "COUNTRY",
+          "url-name": "england"
+        },
+        {
+          "id": 410468520880009,
+          "name": "Live Betting",
+          "type": "OTHER",
+          "url-name": "live-betting"
+        },
+        {
+          "id": 29230389553400076,
+          "name": "England Premier League 2",
+          "type": "COMPETITION",
+          "url-name": "england-premier-league-2"
+        },
+        {
+          "id": 33828672482300065,
+          "name": "December 18th 2026",
+          "type": "DATE",
+          "url-name": "december-18th-2026"
+        }
+      ],
+      "name": "Arsenal U21 vs Manchester City U21",
+      "round": "Regular Season",
+      "season": "2026/2027 England Premier League 2",
+      "sport-id": 15,
+      "start": "2026-12-18T19:00:00.000Z",
+      "status": "open",
+      "trendable": false,
+      "volume": 2433.39457
+    },
+    {
+      "allow-live-betting": true,
+      "category-id": [
+        15,
+        400746807120010,
+        410468520880009,
+        29230389553400076,
+        33828672482300065
+      ],
+      "id": 35149074720600002,
+      "in-running-flag": true,
+      "markets": [
+        {
+          "allow-live-betting": true,
+          "back-overround": 109.16942,
+          "event-id": 35149074720600002,
+          "id": 35154172265000002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "one_x_two",
+          "name": "Match Odds",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "id": 35154172266001002,
+              "last-price-update-time": "2026-12-18T20:21:57.675Z",
+              "market-id": 35154172265000002,
+              "name": "Southampton U21",
+              "prices": [
+                {
+                  "available-amount": 6.9,
+                  "currency": "GBP",
+                  "decimal-odds": 23.0,
+                  "exchange-type": "back-lay",
+                  "odds": 23.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 32.45486
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "id": 35154172266301002,
+              "last-price-update-time": "2026-12-18T20:28:07.251Z",
+              "market-id": 35154172265000002,
+              "name": "Manchester United U21",
+              "prices": [
+                {
+                  "available-amount": 152.65,
+                  "currency": "GBP",
+                  "decimal-odds": 1.07,
+                  "exchange-type": "back-lay",
+                  "odds": 1.07,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 136.37,
+                  "currency": "GBP",
+                  "decimal-odds": 1.17,
+                  "exchange-type": "back-lay",
+                  "odds": 1.17,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 150.00203
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172266700002,
+              "last-price-update-time": "2026-12-18T20:28:07.253Z",
+              "market-id": 35154172265000002,
+              "name": "Draw",
+              "prices": [
+                {
+                  "available-amount": 18.03,
+                  "currency": "GBP",
+                  "decimal-odds": 8.8,
+                  "exchange-type": "back-lay",
+                  "odds": 8.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 7.55001,
+                  "currency": "GBP",
+                  "decimal-odds": 21.0,
+                  "exchange-type": "back-lay",
+                  "odds": 21.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 184.00002
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 366.45692
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 111.45834,
+          "event-id": 35149074720600002,
+          "handicap": 4.5,
+          "id": 35154173516300002,
+          "in-running-flag": true,
+          "lay-overround": 88.88888,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "handicap": 4.5,
+              "id": 35154173521501002,
+              "last-price-update-time": "2026-12-18T20:28:07.251Z",
+              "market-id": 35154173516300002,
+              "name": "OVER 4.5",
+              "prices": [
+                {
+                  "available-amount": 400.015,
+                  "currency": "GBP",
+                  "decimal-odds": 1.28,
+                  "exchange-type": "back-lay",
+                  "odds": 1.28,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 400.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.5,
+                  "exchange-type": "back-lay",
+                  "odds": 1.5,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "handicap": 4.5,
+              "id": 35154173521701002,
+              "last-price-update-time": "2026-12-18T20:28:07.251Z",
+              "market-id": 35154173516300002,
+              "name": "UNDER 4.5",
+              "prices": [
+                {
+                  "available-amount": 200.0,
+                  "currency": "GBP",
+                  "decimal-odds": 3.0,
+                  "exchange-type": "back-lay",
+                  "odds": 3.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 114.29,
+                  "currency": "GBP",
+                  "decimal-odds": 4.5,
+                  "exchange-type": "back-lay",
+                  "odds": 4.5,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 108.59806,
+          "event-id": 35149074720600002,
+          "handicap": 5.5,
+          "id": 35154173516500002,
+          "in-running-flag": true,
+          "lay-overround": 91.0283,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "handicap": 5.5,
+              "id": 35154173522000002,
+              "last-price-update-time": "2026-12-18T20:28:07.252Z",
+              "market-id": 35154173516500002,
+              "name": "OVER 5.5",
+              "prices": [
+                {
+                  "available-amount": 294.12,
+                  "currency": "GBP",
+                  "decimal-odds": 2.36,
+                  "exchange-type": "back-lay",
+                  "odds": 2.36,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 28.0959,
+                  "currency": "GBP",
+                  "decimal-odds": 2.98,
+                  "exchange-type": "back-lay",
+                  "odds": 2.98,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "handicap": 5.5,
+              "id": 35154173522200002,
+              "last-price-update-time": "2026-12-18T20:28:07.252Z",
+              "market-id": 35154173516500002,
+              "name": "UNDER 5.5",
+              "prices": [
+                {
+                  "available-amount": 55.09,
+                  "currency": "GBP",
+                  "decimal-odds": 1.51,
+                  "exchange-type": "back-lay",
+                  "odds": 1.51,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 400.0032,
+                  "currency": "GBP",
+                  "decimal-odds": 1.74,
+                  "exchange-type": "back-lay",
+                  "odds": 1.74,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 118.56663,
+          "event-id": 35149074720600002,
+          "handicap": 6.5,
+          "id": 35162033102201002,
+          "in-running-flag": true,
+          "lay-overround": 81.48147,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "handicap": 6.5,
+              "id": 35162033106201002,
+              "last-price-update-time": "2026-12-18T20:28:07.253Z",
+              "market-id": 35162033102201002,
+              "name": "OVER 6.5",
+              "prices": [
+                {
+                  "available-amount": 38.79991,
+                  "currency": "GBP",
+                  "decimal-odds": 3.85,
+                  "exchange-type": "back-lay",
+                  "odds": 3.85,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 45.25367,
+                  "currency": "GBP",
+                  "decimal-odds": 13.5,
+                  "exchange-type": "back-lay",
+                  "odds": 13.5,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "handicap": 6.5,
+              "id": 35162033106500002,
+              "last-price-update-time": "2026-12-18T20:28:07.253Z",
+              "market-id": 35162033102201002,
+              "name": "UNDER 6.5",
+              "prices": [
+                {
+                  "available-amount": 565.6709,
+                  "currency": "GBP",
+                  "decimal-odds": 1.08,
+                  "exchange-type": "back-lay",
+                  "odds": 1.08,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 110.85687,
+                  "currency": "GBP",
+                  "decimal-odds": 1.35,
+                  "exchange-type": "back-lay",
+                  "odds": 1.35,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "handicap": 7.5,
+          "id": 35162033102400002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "handicap": 7.5,
+              "id": 35162033106700002,
+              "last-price-update-time": "2026-12-18T20:04:13.052Z",
+              "market-id": 35162033102400002,
+              "name": "OVER 7.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "handicap": 7.5,
+              "id": 35162033106900002,
+              "last-price-update-time": "2026-12-18T20:04:13.052Z",
+              "market-id": 35162033102400002,
+              "name": "UNDER 7.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "handicap": 8.5,
+          "id": 35166317337100002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "handicap": 8.5,
+              "id": 35166317337500002,
+              "market-id": 35166317337100002,
+              "name": "OVER 8.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "handicap": 8.5,
+              "id": 35166317337800002,
+              "market-id": 35166317337100002,
+              "name": "UNDER 8.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "handicap": -0.5,
+          "id": 35154173514400002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "handicap": -0.5,
+              "id": 35154173517901002,
+              "last-price-update-time": "2026-12-18T19:03:05.037Z",
+              "market-id": 35154173514400002,
+              "name": "Southampton U21 -0.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "handicap": 0.5,
+              "id": 35154173518200002,
+              "last-price-update-time": "2026-12-18T19:03:05.037Z",
+              "market-id": 35154173514400002,
+              "name": "Manchester United U21 +0.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "handicap": -1.5,
+          "id": 35154173515400002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "handicap": -1.5,
+              "id": 35154173519701002,
+              "last-price-update-time": "2026-12-18T18:59:50.535Z",
+              "market-id": 35154173515400002,
+              "name": "Southampton U21 -1.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "handicap": 1.5,
+              "id": 35154173519901002,
+              "last-price-update-time": "2026-12-18T18:59:50.535Z",
+              "market-id": 35154173515400002,
+              "name": "Manchester United U21 +1.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "handicap": 0.5,
+          "id": 35154174186800002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "handicap": 0.5,
+              "id": 35154174188500002,
+              "last-price-update-time": "2026-12-18T20:04:13.051Z",
+              "market-id": 35154174186800002,
+              "name": "Southampton U21 +0.5",
+              "prices": [],
+              "status": "open",
+              "volume": 2.4096
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "handicap": -0.5,
+              "id": 35154174188701002,
+              "last-price-update-time": "2026-12-18T20:04:13.051Z",
+              "market-id": 35154174186800002,
+              "name": "Manchester United U21 -0.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 2.4096
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "handicap": 3.5,
+          "id": 35162033102601002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "handicap": 3.5,
+              "id": 35162033107101002,
+              "last-price-update-time": "2026-12-18T20:17:20.741Z",
+              "market-id": 35162033102601002,
+              "name": "Southampton U21 +3.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "handicap": -3.5,
+              "id": 35162033107301002,
+              "last-price-update-time": "2026-12-18T20:17:20.741Z",
+              "market-id": 35162033102601002,
+              "name": "Manchester United U21 -3.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 113.68779,
+          "event-id": 35149074720600002,
+          "handicap": 2.5,
+          "id": 35162033102802002,
+          "in-running-flag": true,
+          "lay-overround": 86.0184,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "handicap": 2.5,
+              "id": 35162033107600002,
+              "last-price-update-time": "2026-12-18T20:28:06.217Z",
+              "market-id": 35162033102802002,
+              "name": "Southampton U21 +2.5",
+              "prices": [
+                {
+                  "available-amount": 400.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.3,
+                  "exchange-type": "back-lay",
+                  "odds": 1.3,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 400.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.58,
+                  "exchange-type": "back-lay",
+                  "odds": 1.58,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "handicap": -2.5,
+              "id": 35162033107900002,
+              "last-price-update-time": "2026-12-18T20:28:06.217Z",
+              "market-id": 35162033102802002,
+              "name": "Manchester United U21 -2.5",
+              "prices": [
+                {
+                  "available-amount": 232.00001,
+                  "currency": "GBP",
+                  "decimal-odds": 2.72,
+                  "exchange-type": "back-lay",
+                  "odds": 2.72,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 120.0,
+                  "currency": "GBP",
+                  "decimal-odds": 4.4,
+                  "exchange-type": "back-lay",
+                  "odds": 4.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 109.02257,
+          "event-id": 35149074720600002,
+          "handicap": 1.5,
+          "id": 35162033103000002,
+          "in-running-flag": true,
+          "lay-overround": 91.07142,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "handicap": 1.5,
+              "id": 35162033108100002,
+              "last-price-update-time": "2026-12-18T20:28:06.217Z",
+              "market-id": 35162033103000002,
+              "name": "Southampton U21 +1.5",
+              "prices": [
+                {
+                  "available-amount": 240.0,
+                  "currency": "GBP",
+                  "decimal-odds": 2.66,
+                  "exchange-type": "back-lay",
+                  "odds": 2.66,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 23.348,
+                  "currency": "GBP",
+                  "decimal-odds": 3.5,
+                  "exchange-type": "back-lay",
+                  "odds": 3.5,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "handicap": -1.5,
+              "id": 35162033108301002,
+              "last-price-update-time": "2026-12-18T20:28:06.217Z",
+              "market-id": 35162033103000002,
+              "name": "Manchester United U21 -1.5",
+              "prices": [
+                {
+                  "available-amount": 58.37,
+                  "currency": "GBP",
+                  "decimal-odds": 1.4,
+                  "exchange-type": "back-lay",
+                  "odds": 1.4,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 400.0,
+                  "currency": "GBP",
+                  "decimal-odds": 1.6,
+                  "exchange-type": "back-lay",
+                  "odds": 1.6,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "handicap": -4.5,
+          "id": 35162033104101002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "handicap": -4.5,
+              "id": 35162033109500002,
+              "market-id": 35162033104101002,
+              "name": "Southampton U21 -4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "handicap": 4.5,
+              "id": 35162033109701002,
+              "market-id": 35162033104101002,
+              "name": "Manchester United U21 +4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "handicap": 4.5,
+          "id": 35166317337300002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "handicap": 4.5,
+              "id": 35166317338001002,
+              "last-price-update-time": "2026-12-18T20:04:13.052Z",
+              "market-id": 35166317337300002,
+              "name": "Southampton U21 +4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "handicap": -4.5,
+              "id": 35166317338201002,
+              "last-price-update-time": "2026-12-18T20:04:13.052Z",
+              "market-id": 35166317337300002,
+              "name": "Manchester United U21 -4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "id": 35154172265600002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "correct_score",
+          "name": "Correct Score",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172266901002,
+              "last-price-update-time": "2026-12-18T19:03:05.015Z",
+              "market-id": 35154172265600002,
+              "name": "0-0",
+              "prices": [],
+              "status": "open",
+              "volume": 319.89467
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172267201002,
+              "last-price-update-time": "2026-12-18T19:05:33.834Z",
+              "market-id": 35154172265600002,
+              "name": "0-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172267401002,
+              "last-price-update-time": "2026-12-18T19:41:51.679Z",
+              "market-id": 35154172265600002,
+              "name": "0-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172267601002,
+              "last-price-update-time": "2026-12-18T20:17:20.715Z",
+              "market-id": 35154172265600002,
+              "name": "0-3",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172267801002,
+              "last-price-update-time": "2026-12-18T19:03:05.015Z",
+              "market-id": 35154172265600002,
+              "name": "1-0",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172268001002,
+              "last-price-update-time": "2026-12-18T19:05:33.834Z",
+              "market-id": 35154172265600002,
+              "name": "1-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172268200002,
+              "last-price-update-time": "2026-12-18T19:41:51.679Z",
+              "market-id": 35154172265600002,
+              "name": "1-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172268301002,
+              "last-price-update-time": "2026-12-18T20:27:30.709Z",
+              "market-id": 35154172265600002,
+              "name": "1-3",
+              "prices": [
+                {
+                  "available-amount": 30.25,
+                  "currency": "GBP",
+                  "decimal-odds": 3.3,
+                  "exchange-type": "back-lay",
+                  "odds": 3.3,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 10.18,
+                  "currency": "GBP",
+                  "decimal-odds": 6.4,
+                  "exchange-type": "back-lay",
+                  "odds": 6.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172268501002,
+              "last-price-update-time": "2026-12-18T19:03:05.015Z",
+              "market-id": 35154172265600002,
+              "name": "2-0",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172268700002,
+              "last-price-update-time": "2026-12-18T19:05:33.834Z",
+              "market-id": 35154172265600002,
+              "name": "2-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172268900002,
+              "last-price-update-time": "2026-12-18T19:41:51.679Z",
+              "market-id": 35154172265600002,
+              "name": "2-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172269001002,
+              "last-price-update-time": "2026-12-18T20:26:37.517Z",
+              "market-id": 35154172265600002,
+              "name": "2-3",
+              "prices": [
+                {
+                  "available-amount": 21.01,
+                  "currency": "GBP",
+                  "decimal-odds": 4.7,
+                  "exchange-type": "back-lay",
+                  "odds": 4.7,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 8.35,
+                  "currency": "GBP",
+                  "decimal-odds": 7.8,
+                  "exchange-type": "back-lay",
+                  "odds": 7.8,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172269201002,
+              "last-price-update-time": "2026-12-18T19:03:05.015Z",
+              "market-id": 35154172265600002,
+              "name": "3-0",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172269400002,
+              "last-price-update-time": "2026-12-18T19:05:33.834Z",
+              "market-id": 35154172265600002,
+              "name": "3-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172269600002,
+              "last-price-update-time": "2026-12-18T19:41:51.679Z",
+              "market-id": 35154172265600002,
+              "name": "3-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172269800002,
+              "last-price-update-time": "2026-12-18T20:21:57.675Z",
+              "market-id": 35154172265600002,
+              "name": "3-3",
+              "prices": [
+                {
+                  "available-amount": 9.07,
+                  "currency": "GBP",
+                  "decimal-odds": 10.5,
+                  "exchange-type": "back-lay",
+                  "odds": 10.5,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 1.81,
+                  "currency": "GBP",
+                  "decimal-odds": 36.0,
+                  "exchange-type": "back-lay",
+                  "odds": 36.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 57.11701
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172269901002,
+              "last-price-update-time": "2026-12-18T20:21:57.675Z",
+              "market-id": 35154172265600002,
+              "name": "ANY OTHER HOME WIN",
+              "prices": [
+                {
+                  "available-amount": 4.13,
+                  "currency": "GBP",
+                  "decimal-odds": 23.0,
+                  "exchange-type": "back-lay",
+                  "odds": 23.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172270101002,
+              "last-price-update-time": "2026-12-18T20:26:45.705Z",
+              "market-id": 35154172265600002,
+              "name": "ANY OTHER AWAY WIN",
+              "prices": [
+                {
+                  "available-amount": 36.81,
+                  "currency": "GBP",
+                  "decimal-odds": 1.77,
+                  "exchange-type": "back-lay",
+                  "odds": 1.77,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 41.39,
+                  "currency": "GBP",
+                  "decimal-odds": 2.4,
+                  "exchange-type": "back-lay",
+                  "odds": 2.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172270300002,
+              "last-price-update-time": "2026-12-18T20:19:36.511Z",
+              "market-id": 35154172265600002,
+              "name": "ANY OTHER DRAW",
+              "prices": [
+                {
+                  "available-amount": 2.02,
+                  "currency": "GBP",
+                  "decimal-odds": 32.0,
+                  "exchange-type": "back-lay",
+                  "odds": 32.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 377.01169
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "id": 35154172871400002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "other",
+          "name": "Draw No Bet",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "id": 35154172872200002,
+              "last-price-update-time": "2026-12-18T20:19:58.575Z",
+              "market-id": 35154172871400002,
+              "name": "Southampton U21",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "id": 35154172872401002,
+              "last-price-update-time": "2026-12-18T20:21:57.675Z",
+              "market-id": 35154172871400002,
+              "name": "Manchester United U21",
+              "prices": [
+                {
+                  "available-amount": 37.43,
+                  "currency": "GBP",
+                  "decimal-odds": 1.06,
+                  "exchange-type": "back-lay",
+                  "odds": 1.06,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 24.11672
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 24.11672
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "id": 35154172872000002,
+          "in-running-flag": true,
+          "lay-overround": 191.31763,
+          "live": true,
+          "market-type": "other",
+          "name": "Double Chance",
+          "number-of-winners": 2,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172872701002,
+              "last-price-update-time": "2026-12-18T20:28:10.275Z",
+              "market-id": 35154172872000002,
+              "name": "Southampton U21 or Draw",
+              "prices": [
+                {
+                  "available-amount": 3.29,
+                  "currency": "GBP",
+                  "decimal-odds": 7.2,
+                  "exchange-type": "back-lay",
+                  "odds": 7.2,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 20.75902,
+                  "currency": "GBP",
+                  "decimal-odds": 30.0,
+                  "exchange-type": "back-lay",
+                  "odds": 30.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 13.40918
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172873001002,
+              "last-price-update-time": "2026-12-18T20:28:07.251Z",
+              "market-id": 35154172872000002,
+              "name": "Southampton U21 or Manchester United U21",
+              "prices": [
+                {
+                  "available-amount": 22.46,
+                  "currency": "GBP",
+                  "decimal-odds": 1.06,
+                  "exchange-type": "back-lay",
+                  "odds": 1.06,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 21.36,
+                  "currency": "GBP",
+                  "decimal-odds": 1.12,
+                  "exchange-type": "back-lay",
+                  "odds": 1.12,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "id": 35154172873201002,
+              "last-price-update-time": "2026-12-18T20:21:57.675Z",
+              "market-id": 35154172872000002,
+              "name": "Draw or Manchester United U21",
+              "prices": [
+                {
+                  "available-amount": 22.46,
+                  "currency": "GBP",
+                  "decimal-odds": 1.06,
+                  "exchange-type": "back-lay",
+                  "odds": 1.06,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 21.83005
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 35.23922
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149074720600002,
+          "handicap": 5.5,
+          "id": 35166371386700002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723100002,
+              "handicap": 5.5,
+              "id": 35166371387100002,
+              "market-id": 35166371386700002,
+              "name": "Southampton U21 +5.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149074720600002,
+              "event-participant-id": 35149074723301002,
+              "handicap": -5.5,
+              "id": 35166371387300002,
+              "market-id": 35166371386700002,
+              "name": "Manchester United U21 -5.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        }
+      ],
+      "meta-tags": [
+        {
+          "id": 15,
+          "name": "Soccer",
+          "type": "SPORT",
+          "url-name": "soccer"
+        },
+        {
+          "id": 400746807120010,
+          "name": "England",
+          "type": "COUNTRY",
+          "url-name": "england"
+        },
+        {
+          "id": 410468520880009,
+          "name": "Live Betting",
+          "type": "OTHER",
+          "url-name": "live-betting"
+        },
+        {
+          "id": 29230389553400076,
+          "name": "England Premier League 2",
+          "type": "COMPETITION",
+          "url-name": "england-premier-league-2"
+        },
+        {
+          "id": 33828672482300065,
+          "name": "December 18th 2026",
+          "type": "DATE",
+          "url-name": "december-18th-2026"
+        }
+      ],
+      "name": "Southampton U21 vs Manchester United U21",
+      "round": "Regular Season",
+      "season": "2026/2027 England Premier League 2",
+      "sport-id": 15,
+      "start": "2026-12-18T19:00:00.000Z",
+      "status": "open",
+      "trendable": false,
+      "volume": 913.92648
+    },
+    {
+      "allow-live-betting": true,
+      "category-id": [
+        15,
+        400746807120010,
+        410468520880009,
+        29230389553400076,
+        33828672482300065
+      ],
+      "id": 35149075173900002,
+      "in-running-flag": true,
+      "markets": [
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075173900002,
+          "id": 35154054823500002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "one_x_two",
+          "name": "Match Odds",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176600002,
+              "id": 35154054824100002,
+              "last-price-update-time": "2026-12-18T20:21:01.958Z",
+              "market-id": 35154054823500002,
+              "name": "Stoke City U21",
+              "prices": [
+                {
+                  "available-amount": 4.04,
+                  "currency": "GBP",
+                  "decimal-odds": 100.0,
+                  "exchange-type": "back-lay",
+                  "odds": 100.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176900002,
+              "id": 35154054827400002,
+              "last-price-update-time": "2026-12-18T20:22:01.283Z",
+              "market-id": 35154054823500002,
+              "name": "Blackburn Rovers U21",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154054827700002,
+              "last-price-update-time": "2026-12-18T20:21:01.958Z",
+              "market-id": 35154054823500002,
+              "name": "Draw",
+              "prices": [
+                {
+                  "available-amount": 4.04,
+                  "currency": "GBP",
+                  "decimal-odds": 100.0,
+                  "exchange-type": "back-lay",
+                  "odds": 100.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 105.27579,
+          "event-id": 35149075173900002,
+          "handicap": 4.5,
+          "id": 35154055476800002,
+          "in-running-flag": true,
+          "lay-overround": 94.83567,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "handicap": 4.5,
+              "id": 35154055478201002,
+              "last-price-update-time": "2026-12-18T20:28:16.184Z",
+              "market-id": 35154055476800002,
+              "name": "OVER 4.5",
+              "prices": [
+                {
+                  "available-amount": 1946.929,
+                  "currency": "GBP",
+                  "decimal-odds": 1.39,
+                  "exchange-type": "back-lay",
+                  "odds": 1.39,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 618.66,
+                  "currency": "GBP",
+                  "decimal-odds": 1.5,
+                  "exchange-type": "back-lay",
+                  "odds": 1.5,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "handicap": 4.5,
+              "id": 35154055478500002,
+              "last-price-update-time": "2026-12-18T20:28:16.184Z",
+              "market-id": 35154055476800002,
+              "name": "UNDER 4.5",
+              "prices": [
+                {
+                  "available-amount": 309.33,
+                  "currency": "GBP",
+                  "decimal-odds": 3.0,
+                  "exchange-type": "back-lay",
+                  "odds": 3.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 376.98,
+                  "currency": "GBP",
+                  "decimal-odds": 3.55,
+                  "exchange-type": "back-lay",
+                  "odds": 3.55,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 104.25533,
+          "event-id": 35149075173900002,
+          "handicap": 5.5,
+          "id": 35154055477200002,
+          "in-running-flag": true,
+          "lay-overround": 96.07842,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "handicap": 5.5,
+              "id": 35154055478701002,
+              "last-price-update-time": "2026-12-18T20:28:15.025Z",
+              "market-id": 35154055477200002,
+              "name": "OVER 5.5",
+              "prices": [
+                {
+                  "available-amount": 630.98,
+                  "currency": "GBP",
+                  "decimal-odds": 3.0,
+                  "exchange-type": "back-lay",
+                  "odds": 3.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 100.09,
+                  "currency": "GBP",
+                  "decimal-odds": 3.4,
+                  "exchange-type": "back-lay",
+                  "odds": 3.4,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "handicap": 5.5,
+              "id": 35154055479001002,
+              "last-price-update-time": "2026-12-18T20:28:15.025Z",
+              "market-id": 35154055477200002,
+              "name": "UNDER 5.5",
+              "prices": [
+                {
+                  "available-amount": 240.21601,
+                  "currency": "GBP",
+                  "decimal-odds": 1.41,
+                  "exchange-type": "back-lay",
+                  "odds": 1.41,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 1261.96001,
+                  "currency": "GBP",
+                  "decimal-odds": 1.5,
+                  "exchange-type": "back-lay",
+                  "odds": 1.5,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 102.61269,
+          "event-id": 35149075173900002,
+          "handicap": 6.5,
+          "id": 35162033584601002,
+          "in-running-flag": true,
+          "lay-overround": 97.61904,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "handicap": 6.5,
+              "id": 35162033588700002,
+              "last-price-update-time": "2026-12-18T20:28:13.164Z",
+              "market-id": 35162033584601002,
+              "name": "OVER 6.5",
+              "prices": [
+                {
+                  "available-amount": 75.0612,
+                  "currency": "GBP",
+                  "decimal-odds": 9.2,
+                  "exchange-type": "back-lay",
+                  "odds": 9.2,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 36.36,
+                  "currency": "GBP",
+                  "decimal-odds": 12.0,
+                  "exchange-type": "back-lay",
+                  "odds": 12.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "handicap": 6.5,
+              "id": 35162033588901002,
+              "last-price-update-time": "2026-12-18T20:28:13.164Z",
+              "market-id": 35162033584601002,
+              "name": "UNDER 6.5",
+              "prices": [
+                {
+                  "available-amount": 399.96001,
+                  "currency": "GBP",
+                  "decimal-odds": 1.09,
+                  "exchange-type": "back-lay",
+                  "odds": 1.09,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 625.51,
+                  "currency": "GBP",
+                  "decimal-odds": 1.12,
+                  "exchange-type": "back-lay",
+                  "odds": 1.12,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 109.00991,
+          "event-id": 35149075173900002,
+          "handicap": 7.5,
+          "id": 35162033584900002,
+          "in-running-flag": true,
+          "lay-overround": 91.10389,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "handicap": 7.5,
+              "id": 35162033589200002,
+              "last-price-update-time": "2026-12-18T20:25:48.081Z",
+              "market-id": 35162033584900002,
+              "name": "OVER 7.5",
+              "prices": [
+                {
+                  "available-amount": 44.44,
+                  "currency": "GBP",
+                  "decimal-odds": 10.0,
+                  "exchange-type": "back-lay",
+                  "odds": 10.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 7.41,
+                  "currency": "GBP",
+                  "decimal-odds": 55.0,
+                  "exchange-type": "back-lay",
+                  "odds": 55.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "handicap": 7.5,
+              "id": 35162033589401002,
+              "last-price-update-time": "2026-12-18T20:25:48.081Z",
+              "market-id": 35162033584900002,
+              "name": "UNDER 7.5",
+              "prices": [
+                {
+                  "available-amount": 400.13989,
+                  "currency": "GBP",
+                  "decimal-odds": 1.01,
+                  "exchange-type": "back-lay",
+                  "odds": 1.01,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 399.95997,
+                  "currency": "GBP",
+                  "decimal-odds": 1.12,
+                  "exchange-type": "back-lay",
+                  "odds": 1.12,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 104.55664,
+          "event-id": 35149075173900002,
+          "handicap": 3.5,
+          "id": 35162033585100002,
+          "in-running-flag": true,
+          "lay-overround": 95.20379,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176600002,
+              "handicap": 3.5,
+              "id": 35162033589601002,
+              "last-price-update-time": "2026-12-18T20:27:43.494Z",
+              "market-id": 35162033585100002,
+              "name": "Stoke City U21 +3.5",
+              "prices": [
+                {
+                  "available-amount": 18.95,
+                  "currency": "GBP",
+                  "decimal-odds": 4.3,
+                  "exchange-type": "back-lay",
+                  "odds": 4.3,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 62.96,
+                  "currency": "GBP",
+                  "decimal-odds": 5.3,
+                  "exchange-type": "back-lay",
+                  "odds": 5.3,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176900002,
+              "handicap": -3.5,
+              "id": 35162033589900002,
+              "last-price-update-time": "2026-12-18T20:27:43.494Z",
+              "market-id": 35162033585100002,
+              "name": "Blackburn Rovers U21 -3.5",
+              "prices": [
+                {
+                  "available-amount": 539.11801,
+                  "currency": "GBP",
+                  "decimal-odds": 1.23,
+                  "exchange-type": "back-lay",
+                  "odds": 1.23,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 62.535,
+                  "currency": "GBP",
+                  "decimal-odds": 1.31,
+                  "exchange-type": "back-lay",
+                  "odds": 1.31,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 107.13013,
+          "event-id": 35149075173900002,
+          "handicap": 2.5,
+          "id": 35162033585300002,
+          "in-running-flag": true,
+          "lay-overround": 93.40909,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176600002,
+              "handicap": 2.5,
+              "id": 35162033590101002,
+              "last-price-update-time": "2026-12-18T20:25:43.525Z",
+              "market-id": 35162033585300002,
+              "name": "Stoke City U21 +2.5",
+              "prices": [
+                {
+                  "available-amount": 40.0,
+                  "currency": "GBP",
+                  "decimal-odds": 11.0,
+                  "exchange-type": "back-lay",
+                  "odds": 11.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 5.22,
+                  "currency": "GBP",
+                  "decimal-odds": 40.0,
+                  "exchange-type": "back-lay",
+                  "odds": 40.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176900002,
+              "handicap": -2.5,
+              "id": 35162033590301002,
+              "last-price-update-time": "2026-12-18T20:25:43.525Z",
+              "market-id": 35162033585300002,
+              "name": "Blackburn Rovers U21 -2.5",
+              "prices": [
+                {
+                  "available-amount": 203.57986,
+                  "currency": "GBP",
+                  "decimal-odds": 1.02,
+                  "exchange-type": "back-lay",
+                  "odds": 1.02,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 399.99997,
+                  "currency": "GBP",
+                  "decimal-odds": 1.1,
+                  "exchange-type": "back-lay",
+                  "odds": 1.1,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075173900002,
+          "handicap": 1.5,
+          "id": 35162033585500002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176600002,
+              "handicap": 1.5,
+              "id": 35162033590600002,
+              "last-price-update-time": "2026-12-18T20:18:51.785Z",
+              "market-id": 35162033585500002,
+              "name": "Stoke City U21 +1.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176900002,
+              "handicap": -1.5,
+              "id": 35162033590801002,
+              "last-price-update-time": "2026-12-18T20:18:51.785Z",
+              "market-id": 35162033585500002,
+              "name": "Blackburn Rovers U21 -1.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075173900002,
+          "handicap": -4.5,
+          "id": 35162033586501002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176600002,
+              "handicap": -4.5,
+              "id": 35162033592400002,
+              "market-id": 35162033586501002,
+              "name": "Stoke City U21 -4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176900002,
+              "handicap": 4.5,
+              "id": 35162033592600002,
+              "market-id": 35162033586501002,
+              "name": "Blackburn Rovers U21 +4.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 105.68207,
+          "event-id": 35149075173900002,
+          "handicap": 4.5,
+          "id": 35166317187300002,
+          "in-running-flag": true,
+          "lay-overround": 94.48883,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176600002,
+              "handicap": 4.5,
+              "id": 35166317187900002,
+              "last-price-update-time": "2026-12-18T20:28:13.163Z",
+              "market-id": 35166317187300002,
+              "name": "Stoke City U21 +4.5",
+              "prices": [
+                {
+                  "available-amount": 116.34299,
+                  "currency": "GBP",
+                  "decimal-odds": 1.53,
+                  "exchange-type": "back-lay",
+                  "odds": 1.53,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 62.5448,
+                  "currency": "GBP",
+                  "decimal-odds": 1.68,
+                  "exchange-type": "back-lay",
+                  "odds": 1.68,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176900002,
+              "handicap": -4.5,
+              "id": 35166317188400002,
+              "last-price-update-time": "2026-12-18T20:28:13.163Z",
+              "market-id": 35166317187300002,
+              "name": "Blackburn Rovers U21 -4.5",
+              "prices": [
+                {
+                  "available-amount": 42.26,
+                  "currency": "GBP",
+                  "decimal-odds": 2.48,
+                  "exchange-type": "back-lay",
+                  "odds": 2.48,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 62.55,
+                  "currency": "GBP",
+                  "decimal-odds": 2.86,
+                  "exchange-type": "back-lay",
+                  "odds": 2.86,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 105.57564,
+          "event-id": 35149075173900002,
+          "id": 35154054823900002,
+          "in-running-flag": true,
+          "lay-overround": 94.51527,
+          "live": true,
+          "market-type": "both_to_score",
+          "name": "Both Teams To Score",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "id": 35154054828000002,
+              "last-price-update-time": "2026-12-18T20:28:14.922Z",
+              "market-id": 35154054823900002,
+              "name": "Yes",
+              "prices": [
+                {
+                  "available-amount": 391.2076,
+                  "currency": "GBP",
+                  "decimal-odds": 2.6,
+                  "exchange-type": "back-lay",
+                  "odds": 2.6,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 792.35551,
+                  "currency": "GBP",
+                  "decimal-odds": 3.05,
+                  "exchange-type": "back-lay",
+                  "odds": 3.05,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154054828201002,
+              "last-price-update-time": "2026-12-18T20:28:14.922Z",
+              "market-id": 35154054823900002,
+              "name": "No",
+              "prices": [
+                {
+                  "available-amount": 779.95,
+                  "currency": "GBP",
+                  "decimal-odds": 1.49,
+                  "exchange-type": "back-lay",
+                  "odds": 1.49,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 630.98,
+                  "currency": "GBP",
+                  "decimal-odds": 1.62,
+                  "exchange-type": "back-lay",
+                  "odds": 1.62,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075173900002,
+          "id": 35154055115700002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "correct_score",
+          "name": "Correct Score",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055117500002,
+              "last-price-update-time": "2026-12-18T20:20:26.102Z",
+              "market-id": 35154055115700002,
+              "name": "0-0",
+              "prices": [
+                {
+                  "available-amount": 16.12,
+                  "currency": "GBP",
+                  "decimal-odds": 1.85,
+                  "exchange-type": "back-lay",
+                  "odds": 1.85,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055117801002,
+              "last-price-update-time": "2026-12-18T20:06:31.358Z",
+              "market-id": 35154055115700002,
+              "name": "0-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055118101002,
+              "last-price-update-time": "2026-12-18T20:15:24.246Z",
+              "market-id": 35154055115700002,
+              "name": "0-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055118500002,
+              "last-price-update-time": "2026-12-18T20:18:51.809Z",
+              "market-id": 35154055115700002,
+              "name": "0-3",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055118700002,
+              "last-price-update-time": "2026-12-18T20:22:14.977Z",
+              "market-id": 35154055115700002,
+              "name": "1-0",
+              "prices": [
+                {
+                  "available-amount": 68.97,
+                  "currency": "GBP",
+                  "decimal-odds": 6.8,
+                  "exchange-type": "back-lay",
+                  "odds": 6.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055118801002,
+              "last-price-update-time": "2026-12-18T20:10:15.689Z",
+              "market-id": 35154055115700002,
+              "name": "1-1",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055119001002,
+              "last-price-update-time": "2026-12-18T20:15:24.246Z",
+              "market-id": 35154055115700002,
+              "name": "1-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055119201002,
+              "last-price-update-time": "2026-12-18T20:18:51.809Z",
+              "market-id": 35154055115700002,
+              "name": "1-3",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055119401002,
+              "last-price-update-time": "2026-12-18T20:22:20.095Z",
+              "market-id": 35154055115700002,
+              "name": "2-0",
+              "prices": [
+                {
+                  "available-amount": 68.97,
+                  "currency": "GBP",
+                  "decimal-odds": 6.8,
+                  "exchange-type": "back-lay",
+                  "odds": 6.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055119600002,
+              "last-price-update-time": "2026-12-18T20:22:20.095Z",
+              "market-id": 35154055115700002,
+              "name": "2-1",
+              "prices": [
+                {
+                  "available-amount": 68.97,
+                  "currency": "GBP",
+                  "decimal-odds": 6.8,
+                  "exchange-type": "back-lay",
+                  "odds": 6.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055119800002,
+              "last-price-update-time": "2026-12-18T20:15:24.246Z",
+              "market-id": 35154055115700002,
+              "name": "2-2",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055120000002,
+              "last-price-update-time": "2026-12-18T20:18:51.809Z",
+              "market-id": 35154055115700002,
+              "name": "2-3",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055120200002,
+              "last-price-update-time": "2026-12-18T20:22:20.096Z",
+              "market-id": 35154055115700002,
+              "name": "3-0",
+              "prices": [
+                {
+                  "available-amount": 68.97,
+                  "currency": "GBP",
+                  "decimal-odds": 6.8,
+                  "exchange-type": "back-lay",
+                  "odds": 6.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055120301002,
+              "last-price-update-time": "2026-12-18T20:22:20.093Z",
+              "market-id": 35154055115700002,
+              "name": "3-1",
+              "prices": [
+                {
+                  "available-amount": 68.97,
+                  "currency": "GBP",
+                  "decimal-odds": 6.8,
+                  "exchange-type": "back-lay",
+                  "odds": 6.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055120501002,
+              "last-price-update-time": "2026-12-18T20:22:20.094Z",
+              "market-id": 35154055115700002,
+              "name": "3-2",
+              "prices": [
+                {
+                  "available-amount": 68.97,
+                  "currency": "GBP",
+                  "decimal-odds": 6.8,
+                  "exchange-type": "back-lay",
+                  "odds": 6.8,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055120701002,
+              "last-price-update-time": "2026-12-18T20:18:51.809Z",
+              "market-id": 35154055115700002,
+              "name": "3-3",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055120901002,
+              "last-price-update-time": "2026-12-18T20:20:52.219Z",
+              "market-id": 35154055115700002,
+              "name": "ANY OTHER HOME WIN",
+              "prices": [
+                {
+                  "available-amount": 4.04,
+                  "currency": "GBP",
+                  "decimal-odds": 100.0,
+                  "exchange-type": "back-lay",
+                  "odds": 100.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055121101002,
+              "last-price-update-time": "2026-12-18T20:21:00.695Z",
+              "market-id": 35154055115700002,
+              "name": "ANY OTHER AWAY WIN",
+              "prices": [
+                {
+                  "available-amount": 8.16,
+                  "currency": "GBP",
+                  "decimal-odds": 50.0,
+                  "exchange-type": "back-lay",
+                  "odds": 50.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055121301002,
+              "last-price-update-time": "2026-12-18T20:20:52.178Z",
+              "market-id": 35154055115700002,
+              "name": "ANY OTHER DRAW",
+              "prices": [
+                {
+                  "available-amount": 4.04,
+                  "currency": "GBP",
+                  "decimal-odds": 100.0,
+                  "exchange-type": "back-lay",
+                  "odds": 100.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075173900002,
+          "id": 35154055116300002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "other",
+          "name": "Draw No Bet",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176600002,
+              "id": 35154055121501002,
+              "last-price-update-time": "2026-12-18T20:20:52.178Z",
+              "market-id": 35154055116300002,
+              "name": "Stoke City U21",
+              "prices": [
+                {
+                  "available-amount": 4.08,
+                  "currency": "GBP",
+                  "decimal-odds": 50.0,
+                  "exchange-type": "back-lay",
+                  "odds": 50.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176900002,
+              "id": 35154055121701002,
+              "last-price-update-time": "2026-12-18T20:15:24.246Z",
+              "market-id": 35154055116300002,
+              "name": "Blackburn Rovers U21",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075173900002,
+          "id": 35154055117300002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "other",
+          "name": "Double Chance",
+          "number-of-winners": 2,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055123401002,
+              "last-price-update-time": "2026-12-18T20:22:21.334Z",
+              "market-id": 35154055117300002,
+              "name": "Stoke City U21 or Draw",
+              "prices": [
+                {
+                  "available-amount": 4.04,
+                  "currency": "GBP",
+                  "decimal-odds": 100.0,
+                  "exchange-type": "back-lay",
+                  "odds": 100.0,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                }
+              ],
+              "status": "open",
+              "volume": 0.12623
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055123700002,
+              "last-price-update-time": "2026-12-18T20:20:31.728Z",
+              "market-id": 35154055117300002,
+              "name": "Stoke City U21 or Blackburn Rovers U21",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "id": 35154055123901002,
+              "last-price-update-time": "2026-12-18T20:15:24.246Z",
+              "market-id": 35154055117300002,
+              "name": "Draw or Blackburn Rovers U21",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "multirunner",
+          "volume": 0.12623
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075173900002,
+          "handicap": 8.5,
+          "id": 35166367686300002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "total",
+          "name": "Total",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "handicap": 8.5,
+              "id": 35166367686700002,
+              "market-id": 35166367686300002,
+              "name": "OVER 8.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "handicap": 8.5,
+              "id": 35166367687000002,
+              "market-id": 35166367686300002,
+              "name": "UNDER 8.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "back-overround": 104.42262,
+          "event-id": 35149075173900002,
+          "handicap": 5.5,
+          "id": 35166367690100002,
+          "in-running-flag": true,
+          "lay-overround": 95.29779,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176600002,
+              "handicap": 5.5,
+              "id": 35166367690600002,
+              "last-price-update-time": "2026-12-18T20:28:13.163Z",
+              "market-id": 35166367690100002,
+              "name": "Stoke City U21 +5.5",
+              "prices": [
+                {
+                  "available-amount": 1234.59003,
+                  "currency": "GBP",
+                  "decimal-odds": 1.1,
+                  "exchange-type": "back-lay",
+                  "odds": 1.1,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 125.794,
+                  "currency": "GBP",
+                  "decimal-odds": 1.16,
+                  "exchange-type": "back-lay",
+                  "odds": 1.16,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176900002,
+              "handicap": -5.5,
+              "id": 35166367690801002,
+              "last-price-update-time": "2026-12-18T20:28:13.163Z",
+              "market-id": 35166367690100002,
+              "name": "Blackburn Rovers U21 -5.5",
+              "prices": [
+                {
+                  "available-amount": 9.86,
+                  "currency": "GBP",
+                  "decimal-odds": 7.4,
+                  "exchange-type": "back-lay",
+                  "odds": 7.4,
+                  "odds-type": "DECIMAL",
+                  "side": "back"
+                },
+                {
+                  "available-amount": 123.459,
+                  "currency": "GBP",
+                  "decimal-odds": 11.0,
+                  "exchange-type": "back-lay",
+                  "odds": 11.0,
+                  "odds-type": "DECIMAL",
+                  "side": "lay"
+                }
+              ],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075173900002,
+          "handicap": 7.5,
+          "id": 35166778175700002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176600002,
+              "handicap": 7.5,
+              "id": 35166778176200002,
+              "market-id": 35166778175700002,
+              "name": "Stoke City U21 +7.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176900002,
+              "handicap": -7.5,
+              "id": 35166778176500002,
+              "market-id": 35166778175700002,
+              "name": "Blackburn Rovers U21 -7.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        },
+        {
+          "allow-live-betting": true,
+          "event-id": 35149075173900002,
+          "handicap": 6.5,
+          "id": 35166778175900002,
+          "in-running-flag": true,
+          "live": true,
+          "market-type": "handicap",
+          "name": "Handicap",
+          "number-of-winners": 1,
+          "product": "EXCHANGE",
+          "runners": [
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176600002,
+              "handicap": 6.5,
+              "id": 35166778176701002,
+              "market-id": 35166778175900002,
+              "name": "Stoke City U21 +6.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            },
+            {
+              "event-id": 35149075173900002,
+              "event-participant-id": 35149075176900002,
+              "handicap": -6.5,
+              "id": 35166778176901002,
+              "market-id": 35166778175900002,
+              "name": "Blackburn Rovers U21 -6.5",
+              "prices": [],
+              "status": "open",
+              "volume": 0.0
+            }
+          ],
+          "start": "2026-12-18T19:00:00.000Z",
+          "status": "open",
+          "type": "binary",
+          "volume": 0.0
+        }
+      ],
+      "meta-tags": [
+        {
+          "id": 15,
+          "name": "Soccer",
+          "type": "SPORT",
+          "url-name": "soccer"
+        },
+        {
+          "id": 400746807120010,
+          "name": "England",
+          "type": "COUNTRY",
+          "url-name": "england"
+        },
+        {
+          "id": 410468520880009,
+          "name": "Live Betting",
+          "type": "OTHER",
+          "url-name": "live-betting"
+        },
+        {
+          "id": 29230389553400076,
+          "name": "England Premier League 2",
+          "type": "COMPETITION",
+          "url-name": "england-premier-league-2"
+        },
+        {
+          "id": 33828672482300065,
+          "name": "December 18th 2026",
+          "type": "DATE",
+          "url-name": "december-18th-2026"
+        }
+      ],
+      "name": "Stoke City U21 vs Blackburn Rovers U21",
+      "round": "Regular Season",
+      "season": "2026/2027 England Premier League 2",
+      "sport-id": 15,
+      "start": "2026-12-18T19:00:00.000Z",
+      "status": "open",
+      "trendable": false,
+      "volume": 161.3912
+    }
+  ],
+  "offset": 0,
+  "per-page": 100,
+  "total": 4
+}

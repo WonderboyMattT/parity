@@ -1,0 +1,1813 @@
+[
+  {
+    "competition": {
+      "id": "7129730",
+      "name": "English Sky Bet Championship"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-19T12:30:00.000Z",
+      "marketType": "OVER_UNDER_25_CARDS",
+      "persistenceEnabled": false,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<!--Football - Cards Over/Under --><br>How many cards will be shown during this match?<br>One Yellow = 1 Card, One Yellow and One Red = 2 Cards, Two Yellows leading to a Red Card = 2 Cards, One Red = 1 Card. Maximum 2 cards per player. Cards will only count which are shown to players after they take to the pitch for the first time and before they leave the pitch for the final time.<br> All bets apply to Full Time according to the match officials, plus any stoppage time. Extra-time/penalty shoot-outs are not included.<br><br></b>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs<br><br>\n",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-19T12:30:00.000Z",
+      "turnInPlayEnabled": false,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36430844",
+      "name": "Birmingham v West Ham",
+      "openDate": "2026-12-19T12:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.267003353",
+    "marketName": "Cards Over/Under 2.5",
+    "marketStartTime": "2026-12-19T12:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "Under 2.5 Cards",
+        "selectionId": 8549141,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Over 2.5 Cards",
+        "selectionId": 8549142,
+        "sortPriority": 2
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "7129730",
+      "name": "English Sky Bet Championship"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-19T12:30:00.000Z",
+      "marketType": "OVER_UNDER_45_CARDS",
+      "persistenceEnabled": false,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<!--Football - Cards Over/Under --><br>How many cards will be shown during this match?<br>One Yellow = 1 Card, One Yellow and One Red = 2 Cards, Two Yellows leading to a Red Card = 2 Cards, One Red = 1 Card. Maximum 2 cards per player. Cards will only count which are shown to players after they take to the pitch for the first time and before they leave the pitch for the final time.<br> All bets apply to Full Time according to the match officials, plus any stoppage time. Extra-time/penalty shoot-outs are not included.<br> This market will be managed in-line with other in-play Football markets. During this match, unmatched bets will not be cancelled when cards are awarded or when corners are taken.<br><br></b>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs<br><br>\n",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-19T12:30:00.000Z",
+      "turnInPlayEnabled": false,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36430844",
+      "name": "Birmingham v West Ham",
+      "openDate": "2026-12-19T12:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.267003355",
+    "marketName": "Cards Over/Under 4.5",
+    "marketStartTime": "2026-12-19T12:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "Under 4.5 Cards",
+        "selectionId": 6384544,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Over 4.5 Cards",
+        "selectionId": 6384543,
+        "sortPriority": 2
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "7129730",
+      "name": "English Sky Bet Championship"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-19T12:30:00.000Z",
+      "marketType": "OVER_UNDER_35_CARDS",
+      "persistenceEnabled": false,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<!--Football - Cards Over/Under --><br>How many cards will be shown during this match?<br>One Yellow = 1 Card, One Yellow and One Red = 2 Cards, Two Yellows leading to a Red Card = 2 Cards, One Red = 1 Card. Maximum 2 cards per player. Cards will only count which are shown to players after they take to the pitch for the first time and before they leave the pitch for the final time.<br> All bets apply to Full Time according to the match officials, plus any stoppage time. Extra-time/penalty shoot-outs are not included.<br> This market will be managed in-line with other in-play Football markets. During this match, unmatched bets will not be cancelled when cards are awarded or when corners are taken.<br><br></b>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs<br><br>\n",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-19T12:30:00.000Z",
+      "turnInPlayEnabled": false,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36430844",
+      "name": "Birmingham v West Ham",
+      "openDate": "2026-12-19T12:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.267003354",
+    "marketName": "Cards Over/Under 3.5",
+    "marketStartTime": "2026-12-19T12:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "Under 3.5 Cards",
+        "selectionId": 8568123,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Over 3.5 Cards",
+        "selectionId": 8568125,
+        "sortPriority": 2
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "7129730",
+      "name": "English Sky Bet Championship"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-19T12:30:00.000Z",
+      "marketType": "OVER_UNDER_55_CARDS",
+      "persistenceEnabled": false,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<!--Football - Cards Over/Under --><br>How many cards will be shown during this match?<br>One Yellow = 1 Card, One Yellow and One Red = 2 Cards, Two Yellows leading to a Red Card = 2 Cards, One Red = 1 Card. Maximum 2 cards per player. Cards will only count which are shown to players after they take to the pitch for the first time and before they leave the pitch for the final time.<br> All bets apply to Full Time according to the match officials, plus any stoppage time. Extra-time/penalty shoot-outs are not included.<br> This market will be managed in-line with other in-play Football markets. During this match, unmatched bets will not be cancelled when cards are awarded or when corners are taken.<br><br></b>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs<br><br>\n",
+      "rulesHasDate": false,
+      "suspendTime": "2026-12-19T12:30:00.000Z",
+      "turnInPlayEnabled": false,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36430844",
+      "name": "Birmingham v West Ham",
+      "openDate": "2026-12-19T12:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.267003356",
+    "marketName": "Cards Over/Under 5.5",
+    "marketStartTime": "2026-12-19T12:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "Under 5.5 Cards",
+        "selectionId": 39693283,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Over 5.5 Cards",
+        "selectionId": 39693284,
+        "sortPriority": 2
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "7129730",
+      "name": "English Sky Bet Championship"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE",
+        "DYNAMIC"
+      ],
+      "bettingType": "ASIAN_HANDICAP_DOUBLE_LINE",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "lineRangeInfo": {
+        "interval": 0.25,
+        "marketUnit": "Goals",
+        "maxUnitValue": 4.0,
+        "minUnitValue": -4.0
+      },
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-19T12:30:00.000Z",
+      "marketType": "ASIAN_HANDICAP",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "FINEST"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<!--Football - Asian Handicap --><br>Who will win this match with the relevant handicaps applied?<br><br> For further information on Asian Handicap betting please click on this link <a href=\"https://support.betfair.com/app/answers/detail/a_id/6418\">Asian Handicap Betting Explained</a> <br> All bets apply to Full Time according to the match officials, plus any stoppage time. Extra-time/penalty shoot-outs are not included.<br><br></b>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs<br><br>\n",
+      "rulesHasDate": true,
+      "suspendTime": "2026-12-19T12:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36430843",
+      "name": "Millwall v Charlton",
+      "openDate": "2026-12-19T12:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266804664",
+    "marketName": "Asian Handicap",
+    "marketStartTime": "2026-12-19T12:30:00.000Z",
+    "runners": [
+      {
+        "handicap": -4.0,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 4.0,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 2
+      },
+      {
+        "handicap": -3.75,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 3
+      },
+      {
+        "handicap": 3.75,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 4
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 5
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 6
+      },
+      {
+        "handicap": -3.25,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 7
+      },
+      {
+        "handicap": 3.25,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 8
+      },
+      {
+        "handicap": -3.0,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 9
+      },
+      {
+        "handicap": 3.0,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 10
+      },
+      {
+        "handicap": -2.75,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 11
+      },
+      {
+        "handicap": 2.75,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 12
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 13
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 14
+      },
+      {
+        "handicap": -2.25,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 15
+      },
+      {
+        "handicap": 2.25,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 16
+      },
+      {
+        "handicap": -2.0,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 17
+      },
+      {
+        "handicap": 2.0,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 18
+      },
+      {
+        "handicap": -1.75,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 19
+      },
+      {
+        "handicap": 1.75,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 20
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 21
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 22
+      },
+      {
+        "handicap": -1.25,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 23
+      },
+      {
+        "handicap": 1.25,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 24
+      },
+      {
+        "handicap": -1.0,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 25
+      },
+      {
+        "handicap": 1.0,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 26
+      },
+      {
+        "handicap": -0.75,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 27
+      },
+      {
+        "handicap": 0.75,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 28
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 29
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 30
+      },
+      {
+        "handicap": -0.25,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 31
+      },
+      {
+        "handicap": 0.25,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 32
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 33
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 34
+      },
+      {
+        "handicap": 0.25,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 35
+      },
+      {
+        "handicap": -0.25,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 36
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 37
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 38
+      },
+      {
+        "handicap": 0.75,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 39
+      },
+      {
+        "handicap": -0.75,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 40
+      },
+      {
+        "handicap": 1.0,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 41
+      },
+      {
+        "handicap": -1.0,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 42
+      },
+      {
+        "handicap": 1.25,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 43
+      },
+      {
+        "handicap": -1.25,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 44
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 45
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 46
+      },
+      {
+        "handicap": 1.75,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 47
+      },
+      {
+        "handicap": -1.75,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 48
+      },
+      {
+        "handicap": 2.0,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 49
+      },
+      {
+        "handicap": -2.0,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 50
+      },
+      {
+        "handicap": 2.25,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 51
+      },
+      {
+        "handicap": -2.25,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 52
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 53
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 54
+      },
+      {
+        "handicap": 2.75,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 55
+      },
+      {
+        "handicap": -2.75,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 56
+      },
+      {
+        "handicap": 3.0,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 57
+      },
+      {
+        "handicap": -3.0,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 58
+      },
+      {
+        "handicap": 3.25,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 59
+      },
+      {
+        "handicap": -3.25,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 60
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 61
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 62
+      },
+      {
+        "handicap": 3.75,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 63
+      },
+      {
+        "handicap": -3.75,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 64
+      },
+      {
+        "handicap": 4.0,
+        "runnerName": "Millwall",
+        "selectionId": 56036,
+        "sortPriority": 65
+      },
+      {
+        "handicap": -4.0,
+        "runnerName": "Charlton",
+        "selectionId": 48349,
+        "sortPriority": 66
+      }
+    ],
+    "totalMatched": 719.53
+  },
+  {
+    "competition": {
+      "id": "7129730",
+      "name": "English Sky Bet Championship"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE",
+        "DYNAMIC"
+      ],
+      "bettingType": "ASIAN_HANDICAP_DOUBLE_LINE",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "lineRangeInfo": {
+        "interval": 0.25,
+        "marketUnit": "Goals",
+        "maxUnitValue": 4.0,
+        "minUnitValue": -4.0
+      },
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-19T12:30:00.000Z",
+      "marketType": "ASIAN_HANDICAP",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "FINEST"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<!--Football - Asian Handicap --><br>Who will win this match with the relevant handicaps applied?<br><br> For further information on Asian Handicap betting please click on this link <a href=\"https://support.betfair.com/app/answers/detail/a_id/6418\">Asian Handicap Betting Explained</a> <br> All bets apply to Full Time according to the match officials, plus any stoppage time. Extra-time/penalty shoot-outs are not included.<br><br></b>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs<br><br>\n",
+      "rulesHasDate": true,
+      "suspendTime": "2026-12-19T12:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36430447",
+      "name": "Watford v Bolton",
+      "openDate": "2026-12-19T12:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266804051",
+    "marketName": "Asian Handicap",
+    "marketStartTime": "2026-12-19T12:30:00.000Z",
+    "runners": [
+      {
+        "handicap": -4.0,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 4.0,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 2
+      },
+      {
+        "handicap": -3.75,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 3
+      },
+      {
+        "handicap": 3.75,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 4
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 5
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 6
+      },
+      {
+        "handicap": -3.25,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 7
+      },
+      {
+        "handicap": 3.25,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 8
+      },
+      {
+        "handicap": -3.0,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 9
+      },
+      {
+        "handicap": 3.0,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 10
+      },
+      {
+        "handicap": -2.75,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 11
+      },
+      {
+        "handicap": 2.75,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 12
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 13
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 14
+      },
+      {
+        "handicap": -2.25,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 15
+      },
+      {
+        "handicap": 2.25,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 16
+      },
+      {
+        "handicap": -2.0,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 17
+      },
+      {
+        "handicap": 2.0,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 18
+      },
+      {
+        "handicap": -1.75,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 19
+      },
+      {
+        "handicap": 1.75,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 20
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 21
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 22
+      },
+      {
+        "handicap": -1.25,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 23
+      },
+      {
+        "handicap": 1.25,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 24
+      },
+      {
+        "handicap": -1.0,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 25
+      },
+      {
+        "handicap": 1.0,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 26
+      },
+      {
+        "handicap": -0.75,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 27
+      },
+      {
+        "handicap": 0.75,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 28
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 29
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 30
+      },
+      {
+        "handicap": -0.25,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 31
+      },
+      {
+        "handicap": 0.25,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 32
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 33
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 34
+      },
+      {
+        "handicap": 0.25,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 35
+      },
+      {
+        "handicap": -0.25,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 36
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 37
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 38
+      },
+      {
+        "handicap": 0.75,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 39
+      },
+      {
+        "handicap": -0.75,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 40
+      },
+      {
+        "handicap": 1.0,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 41
+      },
+      {
+        "handicap": -1.0,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 42
+      },
+      {
+        "handicap": 1.25,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 43
+      },
+      {
+        "handicap": -1.25,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 44
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 45
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 46
+      },
+      {
+        "handicap": 1.75,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 47
+      },
+      {
+        "handicap": -1.75,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 48
+      },
+      {
+        "handicap": 2.0,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 49
+      },
+      {
+        "handicap": -2.0,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 50
+      },
+      {
+        "handicap": 2.25,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 51
+      },
+      {
+        "handicap": -2.25,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 52
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 53
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 54
+      },
+      {
+        "handicap": 2.75,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 55
+      },
+      {
+        "handicap": -2.75,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 56
+      },
+      {
+        "handicap": 3.0,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 57
+      },
+      {
+        "handicap": -3.0,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 58
+      },
+      {
+        "handicap": 3.25,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 59
+      },
+      {
+        "handicap": -3.25,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 60
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 61
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 62
+      },
+      {
+        "handicap": 3.75,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 63
+      },
+      {
+        "handicap": -3.75,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 64
+      },
+      {
+        "handicap": 4.0,
+        "runnerName": "Watford",
+        "selectionId": 56301,
+        "sortPriority": 65
+      },
+      {
+        "handicap": -4.0,
+        "runnerName": "Bolton",
+        "selectionId": 48322,
+        "sortPriority": 66
+      }
+    ],
+    "totalMatched": 939.7
+  },
+  {
+    "competition": {
+      "id": "7129730",
+      "name": "English Sky Bet Championship"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE"
+      ],
+      "bettingType": "ODDS",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-19T12:30:00.000Z",
+      "marketType": "SHOWN_A_CARD",
+      "persistenceEnabled": false,
+      "priceLadderDescription": {
+        "type": "CLASSIC"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<!--Football - Shown a card --><br>Will the named player be shown a card?<br>The player does not need to play the full match, with bets standing if the player plays any part in the match. Betfair will endeavour to partially settle winners in this market however, determined selections may remain in the market and it is the responsibility of customers to manage their position following awarded cards in this market. Betfair will void all bets on players not playing. In any dispute over whether or not a card was shown, the result will be determined by Betfair (acting reasonably) using information from independent sources. Winning selections will be any runner shown a Yellow or Red Card before Full Time according to the match officials, plus any stoppage time. Extra-time/penalty shoot-outs are not included. Subsequent appeals or rulings will not be considered. Each player constitutes a separate and independent market and commission is charged accordingly. Cards will only count which are shown to players after they take the pitch for the first time and before they leave the pitch for the final time. Others on request.<br> All bets apply to Full Time according to the match officials, plus any stoppage time. Extra-time/penalty shoot-outs are not included.<br><br></b>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs<br><br>\n",
+      "rulesHasDate": true,
+      "suspendTime": "2026-12-19T12:30:00.000Z",
+      "turnInPlayEnabled": false,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36430844",
+      "name": "Birmingham v West Ham",
+      "openDate": "2026-12-19T12:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.267003345",
+    "marketName": "Player Shown a Card",
+    "marketStartTime": "2026-12-19T12:30:00.000Z",
+    "runners": [
+      {
+        "handicap": 0.0,
+        "runnerName": "August Priske",
+        "selectionId": 59198898,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Joel Piroe",
+        "selectionId": 25746265,
+        "sortPriority": 2
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Valentin Castellanos",
+        "selectionId": 20082626,
+        "sortPriority": 3
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Pablo",
+        "selectionId": 70344314,
+        "sortPriority": 4
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Jay Stansfield",
+        "selectionId": 27537667,
+        "sortPriority": 5
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Joshua Ajala",
+        "selectionId": 95126029,
+        "sortPriority": 6
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Marvin Ducksch",
+        "selectionId": 7644433,
+        "sortPriority": 7
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Luis Vazquez",
+        "selectionId": 40176199,
+        "sortPriority": 8
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Mohamadou Kante",
+        "selectionId": 72978570,
+        "sortPriority": 9
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Liam Millar",
+        "selectionId": 22725239,
+        "sortPriority": 10
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Carlos Vicente",
+        "selectionId": 59316156,
+        "sortPriority": 11
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Demarai Gray",
+        "selectionId": 11765507,
+        "sortPriority": 12
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Tomas Soucek",
+        "selectionId": 13200984,
+        "sortPriority": 13
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Manor Solomon",
+        "selectionId": 20579607,
+        "sortPriority": 14
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Max Bird",
+        "selectionId": 16619102,
+        "sortPriority": 15
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Edvin Austbo",
+        "selectionId": 45377583,
+        "sortPriority": 16
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Patrick Roberts",
+        "selectionId": 8399936,
+        "sortPriority": 17
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Konstantinos Mavropanos",
+        "selectionId": 16732091,
+        "sortPriority": 18
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Divine Mukasa",
+        "selectionId": 87178441,
+        "sortPriority": 19
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Lewis Orford",
+        "selectionId": 49997994,
+        "sortPriority": 20
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Paik Seung-Ho",
+        "selectionId": 22307335,
+        "sortPriority": 21
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Taylor Gardner-Hickman",
+        "selectionId": 39440812,
+        "sortPriority": 22
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Arne Engels",
+        "selectionId": 38593541,
+        "sortPriority": 23
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Jhon Solis",
+        "selectionId": 42093999,
+        "sortPriority": 24
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Tomoki Iwata",
+        "selectionId": 24629502,
+        "sortPriority": 25
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Phil Neumann",
+        "selectionId": 12575010,
+        "sortPriority": 26
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Maximilian Kilman",
+        "selectionId": 27455818,
+        "sortPriority": 27
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Dael Fry",
+        "selectionId": 10111400,
+        "sortPriority": 28
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Soungoutou Magassa",
+        "selectionId": 47150430,
+        "sortPriority": 29
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Alex Cochrane",
+        "selectionId": 26201104,
+        "sortPriority": 30
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Kristoffer Lund",
+        "selectionId": 40633499,
+        "sortPriority": 31
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Bright Osayi-Samuel",
+        "selectionId": 10135412,
+        "sortPriority": 32
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Christoph Klarer",
+        "selectionId": 27966885,
+        "sortPriority": 33
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Morato",
+        "selectionId": 87247569,
+        "sortPriority": 34
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Lee Buchanan",
+        "selectionId": 22560748,
+        "sortPriority": 35
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Ezra Mayers",
+        "selectionId": 77248941,
+        "sortPriority": 36
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Joel Veltman",
+        "selectionId": 6658489,
+        "sortPriority": 37
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Ollie Scarles",
+        "selectionId": 72019358,
+        "sortPriority": 38
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Airidas Golambeckis",
+        "selectionId": 86494147,
+        "sortPriority": 39
+      }
+    ],
+    "totalMatched": 0.0
+  },
+  {
+    "competition": {
+      "id": "7129730",
+      "name": "English Sky Bet Championship"
+    },
+    "description": {
+      "betDelayModels": [
+        "PASSIVE",
+        "DYNAMIC"
+      ],
+      "bettingType": "ASIAN_HANDICAP_DOUBLE_LINE",
+      "bspMarket": false,
+      "discountAllowed": false,
+      "lineRangeInfo": {
+        "interval": 0.25,
+        "marketUnit": "Goals",
+        "maxUnitValue": 4.0,
+        "minUnitValue": -4.0
+      },
+      "marketBaseRate": 6.0,
+      "marketTime": "2026-12-19T12:30:00.000Z",
+      "marketType": "ASIAN_HANDICAP",
+      "persistenceEnabled": true,
+      "priceLadderDescription": {
+        "type": "FINEST"
+      },
+      "regulator": "MALTA LOTTERIES AND GAMBLING AUTHORITY",
+      "rules": "<!--Football - Asian Handicap --><br>Who will win this match with the relevant handicaps applied?<br><br> For further information on Asian Handicap betting please click on this link <a href=\"https://support.betfair.com/app/answers/detail/a_id/6418\">Asian Handicap Betting Explained</a> <br> All bets apply to Full Time according to the match officials, plus any stoppage time. Extra-time/penalty shoot-outs are not included.<br><br></b>For further information please see <a href=http://content.betfair.com/aboutus/content.asp?sWhichKey=Rules%20and%20Regulations#undefined.do style=color:0163ad; text-decoration: underline; target=_blank>Rules & Regs<br><br>\n",
+      "rulesHasDate": true,
+      "suspendTime": "2026-12-19T12:30:00.000Z",
+      "turnInPlayEnabled": true,
+      "wallet": "UK wallet"
+    },
+    "event": {
+      "countryCode": "GB",
+      "id": "36430844",
+      "name": "Birmingham v West Ham",
+      "openDate": "2026-12-19T12:30:00.000Z",
+      "timezone": "GMT"
+    },
+    "marketId": "1.266804554",
+    "marketName": "Asian Handicap",
+    "marketStartTime": "2026-12-19T12:30:00.000Z",
+    "runners": [
+      {
+        "handicap": -4.0,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 1
+      },
+      {
+        "handicap": 4.0,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 2
+      },
+      {
+        "handicap": -3.75,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 3
+      },
+      {
+        "handicap": 3.75,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 4
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 5
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 6
+      },
+      {
+        "handicap": -3.25,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 7
+      },
+      {
+        "handicap": 3.25,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 8
+      },
+      {
+        "handicap": -3.0,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 9
+      },
+      {
+        "handicap": 3.0,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 10
+      },
+      {
+        "handicap": -2.75,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 11
+      },
+      {
+        "handicap": 2.75,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 12
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 13
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 14
+      },
+      {
+        "handicap": -2.25,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 15
+      },
+      {
+        "handicap": 2.25,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 16
+      },
+      {
+        "handicap": -2.0,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 17
+      },
+      {
+        "handicap": 2.0,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 18
+      },
+      {
+        "handicap": -1.75,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 19
+      },
+      {
+        "handicap": 1.75,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 20
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 21
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 22
+      },
+      {
+        "handicap": -1.25,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 23
+      },
+      {
+        "handicap": 1.25,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 24
+      },
+      {
+        "handicap": -1.0,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 25
+      },
+      {
+        "handicap": 1.0,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 26
+      },
+      {
+        "handicap": -0.75,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 27
+      },
+      {
+        "handicap": 0.75,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 28
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 29
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 30
+      },
+      {
+        "handicap": -0.25,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 31
+      },
+      {
+        "handicap": 0.25,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 32
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 33
+      },
+      {
+        "handicap": 0.0,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 34
+      },
+      {
+        "handicap": 0.25,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 35
+      },
+      {
+        "handicap": -0.25,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 36
+      },
+      {
+        "handicap": 0.5,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 37
+      },
+      {
+        "handicap": -0.5,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 38
+      },
+      {
+        "handicap": 0.75,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 39
+      },
+      {
+        "handicap": -0.75,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 40
+      },
+      {
+        "handicap": 1.0,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 41
+      },
+      {
+        "handicap": -1.0,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 42
+      },
+      {
+        "handicap": 1.25,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 43
+      },
+      {
+        "handicap": -1.25,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 44
+      },
+      {
+        "handicap": 1.5,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 45
+      },
+      {
+        "handicap": -1.5,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 46
+      },
+      {
+        "handicap": 1.75,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 47
+      },
+      {
+        "handicap": -1.75,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 48
+      },
+      {
+        "handicap": 2.0,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 49
+      },
+      {
+        "handicap": -2.0,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 50
+      },
+      {
+        "handicap": 2.25,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 51
+      },
+      {
+        "handicap": -2.25,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 52
+      },
+      {
+        "handicap": 2.5,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 53
+      },
+      {
+        "handicap": -2.5,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 54
+      },
+      {
+        "handicap": 2.75,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 55
+      },
+      {
+        "handicap": -2.75,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 56
+      },
+      {
+        "handicap": 3.0,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 57
+      },
+      {
+        "handicap": -3.0,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 58
+      },
+      {
+        "handicap": 3.25,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 59
+      },
+      {
+        "handicap": -3.25,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 60
+      },
+      {
+        "handicap": 3.5,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 61
+      },
+      {
+        "handicap": -3.5,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 62
+      },
+      {
+        "handicap": 3.75,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 63
+      },
+      {
+        "handicap": -3.75,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 64
+      },
+      {
+        "handicap": 4.0,
+        "runnerName": "Birmingham",
+        "selectionId": 48759,
+        "sortPriority": 65
+      },
+      {
+        "handicap": -4.0,
+        "runnerName": "West Ham",
+        "selectionId": 48756,
+        "sortPriority": 66
+      }
+    ],
+    "totalMatched": 7031.08
+  }
+]
