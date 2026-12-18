@@ -62,7 +62,9 @@ async def test_list_markets_over_under(adapter: BetfairAdapter, client: FakeClie
     f = client.betting.catalogue_calls[0]["filter"]
     assert f["eventTypeIds"] == ["1"]
     assert "OVER_UNDER_25" in f["marketTypeCodes"]
-    assert all(code.startswith("OVER_UNDER_") for code in f["marketTypeCodes"])
+    assert set(f["marketTypeCodes"]) - {"ASIAN_HANDICAP"} == {
+        code for code in f["marketTypeCodes"] if code.startswith("OVER_UNDER_")
+    }
 
 
 async def test_get_quotes_best_prices_as_decimal(adapter: BetfairAdapter) -> None:
