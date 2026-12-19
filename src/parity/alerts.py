@@ -32,6 +32,9 @@ def format_alert(o: Opportunity) -> str:
     worth = ""
     if o.depth is not None and o.depth.outlay > 0:
         worth = f"\nworth £{o.depth.profit:.2f} profit on £{o.depth.outlay:.0f} staked"
+    # TODO: drop this once the live Betfair key is in use
+    if any(leg.venue == "betfair" for leg in o.legs):
+        worth += "\n(Betfair price is from the delayed key: check it before trusting this)"
     return (
         f"{o.profit_pct:+.2f}%  {o.event.home} v {o.event.away}"
         f" {market_label(o.market_type, o.line)}\n"
