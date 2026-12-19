@@ -224,3 +224,29 @@ def test_labels() -> None:
     assert selection_label("away", "SPREAD", D("5.5"), "Chargers", "49ers") == "49ers -5.5"
     assert selection_label("home", "MONEYLINE", None, "Chargers", "49ers") == "Chargers"
     assert selection_label("over", "TOTAL", D("48.5"), "Chargers", "49ers") == "over"
+
+
+async def test_smarkets_contracts_fetched_once_per_market() -> None:
+    calls: list[str] = []
+
+    def handle(request: httpx.Request) -> httpx.Response:
+        path = request.url.path
+        calls.append(path)
+        if path == "/v3/events/":
+            page = load("smarkets", "basketball_events.json")
+            page["pagination"] = {}
+            return httpx.Response(200, json=page)
+        for kind in ("markets", "contracts", "quotes"):
+            if path.endswith(f"/{kind}/"):
+                return httpx.Response(200, json=load("smarkets", f"basketball_{kind}.json"))
+        return httpx.Response(404)
+
+    http = httpx.AsyncClient(
+        base_url="https://api.smarkets.com/v3/", transport=httpx.MockTransport(handle)
+    )
+    a = SmarketsAdapter(http, lookahead=FOREVER, pause=0, sports=("basketball",))
+    first = await a.list_markets()
+    contract_calls = sum(p.endswith("/contracts/") for p in calls)
+    second = await a.list_markets()
+    assert sum(p.endswith("/contracts/") for p in calls) == contract_calls
+    assert {m.venue_market_id for m in first} == {m.venue_market_id for m in second}

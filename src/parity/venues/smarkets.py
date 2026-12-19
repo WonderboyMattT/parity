@@ -49,7 +49,9 @@ BATCH_SIZE = 20
 EVENTS_PAGE_LIMIT = 100
 MAX_ATTEMPTS = 6
 MAX_BACKOFF = 60.0
-PAUSE_BETWEEN_REQUESTS = 1.0  # seconds; Smarkets rate-limits bursts
+# seconds between requests. Smarkets rate-limits bursts; on a 429 we back off anyway.
+# Override with SMARKETS_PAUSE in .env.
+PAUSE_BETWEEN_REQUESTS = 0.3
 SCALE = Decimal(10000)
 CENT = Decimal("0.01")
 SELECTIONS = {"OVER": "over", "UNDER": "under", "HOME": "home", "AWAY": "away"}
@@ -106,7 +108,13 @@ class SmarketsAdapter(VenueAdapter):
         lookahead: timedelta = timedelta(days=3),
         pause: float = PAUSE_BETWEEN_REQUESTS,
         sports: tuple[str, ...] = ("football",),
+        batch: int = BATCH_SIZE,
     ) -> None:
+        self._batch = batch
+        # market id -> selections seen, and the handicap written in the home contract's name
+        self._sides: dict[str, set[str]] = {}
+        self._home_hcap: dict[str, Decimal | None] = {}
+        self._fetched: set[str] = set()  # markets whose contracts we already asked for
         self._http = http
         self._sports = tuple(x for x in sports if x in SPORTS) or ("football",)
         self._pause = pause
@@ -116,11 +124,16 @@ class SmarketsAdapter(VenueAdapter):
         self._contracts: dict[str, tuple[str, str]] = {}
 
     @classmethod
-    def create(cls, sports: tuple[str, ...] = ("football",)) -> "SmarketsAdapter":
+    def create(
+        cls,
+        sports: tuple[str, ...] = ("football",),
+        pause: float = PAUSE_BETWEEN_REQUESTS,
+        batch: int = BATCH_SIZE,
+    ) -> "SmarketsAdapter":
         http = httpx.AsyncClient(
             base_url=BASE_URL, timeout=20, headers={"User-Agent": "parity/0.1"}
         )
-        return cls(http, sports=sports)
+        return cls(http, sports=sports, pause=pause, batch=batch)
 
     async def _get(self, path: str, params: dict[str, Any] | None = None) -> Any:
         """GET with backoff on 429 (honours Retry-After) and network errors, then a short pause."""
@@ -176,7 +189,7 @@ class SmarketsAdapter(VenueAdapter):
             return []
 
         markets: list[dict[str, Any]] = []
-        for chunk in _chunks(list(events)):
+        for chunk in _chunks(list(events), self._batch):
             page = await self._get(f"events/{','.join(chunk)}/markets/")
             markets.extend(
                 m
@@ -186,10 +199,12 @@ class SmarketsAdapter(VenueAdapter):
         if not markets:
             return []
 
-        sides: dict[str, set[str]] = {}  # market id -> {"over", "under"} or {"home", "away"}
-        home_hcap: dict[str, Decimal | None] = {}  # market id -> handicap in the home name
-        for chunk in _chunks([m["id"] for m in markets]):
+        # contracts never change for a market, so only new markets need fetching
+        sides, home_hcap = self._sides, self._home_hcap
+        new = [m["id"] for m in markets if m["id"] not in self._fetched]
+        for chunk in _chunks(new, self._batch):
             page = await self._get(f"markets/{','.join(chunk)}/contracts/")
+            self._fetched.update(chunk)  # only once the request has succeeded
             for c in page["contracts"]:
                 selection = SELECTIONS.get(c.get("contract_type", {}).get("name", ""))
                 if selection is None:
@@ -240,7 +255,7 @@ class SmarketsAdapter(VenueAdapter):
         wanted = set(venue_market_ids)
         quotes: list[Quote] = []
         self.skipped_batches = 0
-        for chunk in _chunks(venue_market_ids):
+        for chunk in _chunks(venue_market_ids, self._batch):
             try:
                 book = await self._get(f"markets/{','.join(chunk)}/quotes/")
             except httpx.HTTPStatusError as exc:

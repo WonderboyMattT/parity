@@ -71,7 +71,7 @@ async def main(interval: int, hot_interval: int = DEFAULT_HOT_INTERVAL) -> None:
                     await keep_alive()
             result = await scanner.run_once(hot_only=hot_only)
             if not hot_only:
-                last_full = started
+                last_full = datetime.now()  # from when it finished: full scans can be slow
             if hot_only and not result.paired_markets:
                 await asyncio.sleep(hot_interval)  # nothing kicking off soon
                 continue

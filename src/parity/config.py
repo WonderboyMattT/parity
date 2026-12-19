@@ -20,6 +20,9 @@ class Settings(BaseSettings):
 
     smarkets_api_key: str = ""
 
+    smarkets_pause: float = 0.3  # seconds between Smarkets requests
+    smarkets_batch: int = 20  # markets per Smarkets request
+
     matchbook_username: str = ""
     matchbook_password: str = ""
     # 0.02 = 2%. Set MATCHBOOK_COMMISSION=0 in .env while Matchbook Zero applies to you.
