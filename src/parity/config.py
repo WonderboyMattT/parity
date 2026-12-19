@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     smarkets_api_key: str = ""
 
     smarkets_pause: float = 0.3  # seconds between Smarkets requests
-    smarkets_batch: int = 20  # markets per Smarkets request
+    smarkets_batch: int = 50  # markets per Smarkets request
 
     matchbook_username: str = ""
     matchbook_password: str = ""

@@ -45,7 +45,7 @@ SPORTS: dict[str, tuple[str, dict[str, str]]] = {
         {"OVER_UNDER": "TOTAL", "WINNER_DNB": "MONEYLINE", "HANDICAP": "SPREAD"},
     ),
 }
-BATCH_SIZE = 20
+BATCH_SIZE = 50  # markets per request; Smarkets accepts 50 (tested Dec 2026)
 EVENTS_PAGE_LIMIT = 100
 MAX_ATTEMPTS = 6
 MAX_BACKOFF = 60.0
