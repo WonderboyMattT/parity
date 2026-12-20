@@ -107,7 +107,8 @@ def value_summary(db: sqlite3.Connection, bankroll: float = 0) -> None:
 def paper_summary(db: sqlite3.Connection) -> None:
     """How many arbs were still there when the same bets were priced again seconds later."""
     rows = db.execute(
-        "SELECT venues, CAST(pct_found AS REAL), CAST(pct_after AS REAL) FROM paper"
+        "SELECT venues, CAST(pct_found AS REAL), CAST(pct_after AS REAL),"
+        " COALESCE(delay, 5) FROM paper"
     ).fetchall()
     print("\npaper trading (each arb priced again a few seconds after it was found):")
     if not rows:
@@ -117,15 +118,16 @@ def paper_summary(db: sqlite3.Connection) -> None:
         ("no Betfair leg", lambda v: "betfair" not in v),
         ("with a Betfair leg (delayed prices)", lambda v: "betfair" in v),
     ):
-        group = [(found, after) for venues, found, after in rows if keep(venues)]
-        if not group:
-            continue
-        alive = [a for _, a in group if a is not None and a > 0]
-        gone = sum(1 for _, a in group if a is None)
-        print(
-            f"  {label}: {len(group)} arbs, {len(alive)} still profitable"
-            f" ({len(alive) / len(group):.0%}), {gone} with a price gone"
-        )
+        for delay in sorted({d for *_, d in rows}):
+            group = [(f, a) for venues, f, a, d in rows if keep(venues) and d == delay]
+            if not group:
+                continue
+            alive = [a for _, a in group if a is not None and a > 0]
+            gone = sum(1 for _, a in group if a is None)
+            print(
+                f"  {label}, after {delay:.0f}s: {len(group)} arbs, {len(alive)} still"
+                f" profitable ({len(alive) / len(group):.0%}), {gone} with a price gone"
+            )
 
 
 def _time(value: str) -> datetime:

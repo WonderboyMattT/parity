@@ -72,17 +72,24 @@ class Store:
         for name in ("depth_outlay", "depth_profit", "market_type"):
             if name not in cols:
                 self._db.execute(f"ALTER TABLE opportunities ADD COLUMN {name} TEXT")
+        paper_cols = {r[1] for r in self._db.execute("PRAGMA table_info(paper)")}
+        if "delay" not in paper_cols:
+            self._db.execute("ALTER TABLE paper ADD COLUMN delay REAL")
         self._db.commit()
 
     def record_paper(
-        self, found: Opportunity, found_at: datetime, after: Opportunity | None
+        self,
+        found: Opportunity,
+        found_at: datetime,
+        after: Opportunity | None,
+        delay: float = 5.0,
     ) -> None:
         """Log one paper trade: the arb as found, and the same bets priced again."""
         with self._db:
             self._db.execute(
                 "INSERT INTO paper (found_at, checked_at, home, away, starts_at, market_type,"
-                " line, kind, venues, pct_found, pct_after, profit_found, profit_after)"
-                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                " line, kind, venues, pct_found, pct_after, profit_found, profit_after, delay)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (
                     found_at.isoformat(),
                     datetime.now(UTC).isoformat(),
@@ -97,6 +104,7 @@ class Store:
                     None if after is None else f"{after.profit_pct:.4f}",
                     None if found.depth is None else f"{found.depth.profit:.4f}",
                     None if after is None or after.depth is None else f"{after.depth.profit:.4f}",
+                    delay,
                 ),
             )
 

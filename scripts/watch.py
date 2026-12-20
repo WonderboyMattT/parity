@@ -24,20 +24,24 @@ from parity.store import Store
 
 DEFAULT_INTERVAL = 120
 DEFAULT_HOT_INTERVAL = 30
-PAPER_DELAY = 5.0  # seconds: roughly how long placing both bets would take
+# seconds after a scan to price each arb again: how long do gaps last?
+PAPER_DELAYS = (2.0, 5.0, 15.0)
 
 
 async def paper_trade(scanner: Scanner, store: Store, o: Opportunity, found_at: datetime) -> None:
-    """Price the same bets again after PAPER_DELAY and log whether the arb survived."""
-    await asyncio.sleep(PAPER_DELAY)
-    try:
-        after = await scanner.recheck(o)
-    except Exception as exc:
-        print(f"  paper trade check failed: {short_error(exc)}")
-        return
-    store.record_paper(o, found_at, after)
-    verdict = "gone" if after is None else f"{after.profit_pct:+.2f}%"
-    print(f"  paper: {o.profit_pct:+.2f}% -> {verdict} after {PAPER_DELAY:.0f}s  {describe(o)}")
+    """Price the same bets again at each delay and log whether the arb survived."""
+    waited = 0.0
+    for delay in PAPER_DELAYS:
+        await asyncio.sleep(delay - waited)
+        waited = delay
+        try:
+            after = await scanner.recheck(o)
+        except Exception as exc:
+            print(f"  paper trade check failed: {short_error(exc)}")
+            return
+        store.record_paper(o, found_at, after, delay)
+        verdict = "gone" if after is None else f"{after.profit_pct:+.2f}%"
+        print(f"  paper: {o.profit_pct:+.2f}% -> {verdict} after {delay:.0f}s  {describe(o)}")
 
 
 def short_error(exc: Exception) -> str:
