@@ -46,7 +46,11 @@ def detail(db: sqlite3.Connection, name: str, limit: int = 40) -> None:
 
 
 def value_summary(db: sqlite3.Connection, bankroll: float = 0) -> None:
-    """What the plausible arbs were worth: each game/line/kind counted once, at its best £."""
+    """What the plausible arbs were worth: each game/market/line counted once, at its best £.
+
+    back_back and back_lay on the same line share a leg's liquidity, so only the better
+    of the two counts.
+    """
     rows = db.execute(
         """
         SELECT ts, home, away, starts_at, line, kind,
@@ -58,6 +62,7 @@ def value_summary(db: sqlite3.Connection, bankroll: float = 0) -> None:
         (float(MAX_PLAUSIBLE_PCT),),
     ).fetchall()
     best: dict[tuple[str, ...], Arb] = {}
+    betfair_leg: dict[tuple[str, ...], bool] = {}
     for ts, home, away, starts_at, line, kind, pct, legs, d_outlay, d_profit, mtype in rows:
         if d_outlay is not None and d_profit is not None:
             # walked down the order books at scan time
@@ -66,16 +71,18 @@ def value_summary(db: sqlite3.Connection, bankroll: float = 0) -> None:
             parsed = json.loads(legs)
             tied_up = float(outlay(kind, parsed, max_stake(kind, parsed)))
             pounds = tied_up * pct / 100
-        key = (home, away, starts_at, mtype, str(line), kind)
+        key = (home, away, starts_at, mtype, str(line))
         arb = Arb(_time(ts), _time(starts_at), pounds, tied_up)
         if key not in best or pounds > best[key].pounds:
             best[key] = arb
+            betfair_leg[key] = any(leg["venue"] == "betfair" for leg in json.loads(legs))
     cap = f", with a £{bankroll:.0f} bankroll" if bankroll else ""
-    print(f"\nplausible arbs (0-5%), each game/line/type once at its best size{cap}:")
+    print(f"\nplausible arbs (0-5%), each game/market/line once at its best size{cap}:")
     if not best:
         print("  none yet")
         return
     taken, peak = simulate(list(best.values()), bankroll)
+    delayed = {id(best[k]) for k, bf in betfair_leg.items() if bf}
     days: dict[str, list[Taken]] = {}
     for t in taken:
         days.setdefault(f"{t.arb.seen:%Y-%m-%d}", []).append(t)
@@ -85,9 +92,11 @@ def value_summary(db: sqlite3.Connection, bankroll: float = 0) -> None:
         staked = sum(t.staked for t in found)
         biggest = max(t.staked for t in found)
         ret = total / staked * 100 if staked else 0.0
+        clean = sum(t.pounds for t in found if id(t.arb) not in delayed)
         print(
             f"  {day}: {len(found)} arbs, about £{total:.2f} profit on £{staked:.0f} staked"
             f" ({ret:.2f}% return; biggest single arb needed £{biggest:.0f})"
+            f"\n      £{clean:.2f} of it with no Betfair leg (Betfair prices are delayed)"
         )
     print(f"  most money tied up at once (until games settled): £{peak:.0f}")
     if bankroll:
