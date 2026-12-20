@@ -5,10 +5,12 @@ Postgres/TimescaleDB (docker-compose.yml) is the target once we run this 24/7.
 
 import json
 import sqlite3
+from datetime import UTC, datetime
 from decimal import Decimal
 from pathlib import Path
 from typing import Any
 
+from parity.core.scanner import Opportunity
 from parity.runner import ScanResult
 
 DEFAULT_PATH = Path("data/parity.db")
@@ -36,6 +38,23 @@ CREATE TABLE IF NOT EXISTS opportunities (
     legs TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS opp_profit ON opportunities(profit_pct);
+-- paper trading: each arb priced again a few seconds after it was found
+CREATE TABLE IF NOT EXISTS paper (
+    id INTEGER PRIMARY KEY,
+    found_at TEXT NOT NULL,
+    checked_at TEXT NOT NULL,
+    home TEXT NOT NULL,
+    away TEXT NOT NULL,
+    starts_at TEXT NOT NULL,
+    market_type TEXT NOT NULL,
+    line TEXT,
+    kind TEXT NOT NULL,
+    venues TEXT NOT NULL,
+    pct_found TEXT NOT NULL,
+    pct_after TEXT,
+    profit_found TEXT,
+    profit_after TEXT
+);
 """
 
 
@@ -54,6 +73,32 @@ class Store:
             if name not in cols:
                 self._db.execute(f"ALTER TABLE opportunities ADD COLUMN {name} TEXT")
         self._db.commit()
+
+    def record_paper(
+        self, found: Opportunity, found_at: datetime, after: Opportunity | None
+    ) -> None:
+        """Log one paper trade: the arb as found, and the same bets priced again."""
+        with self._db:
+            self._db.execute(
+                "INSERT INTO paper (found_at, checked_at, home, away, starts_at, market_type,"
+                " line, kind, venues, pct_found, pct_after, profit_found, profit_after)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                (
+                    found_at.isoformat(),
+                    datetime.now(UTC).isoformat(),
+                    found.event.home,
+                    found.event.away,
+                    found.event.starts_at.isoformat(),
+                    found.market_type,
+                    None if found.line is None else str(found.line),
+                    found.kind,
+                    ",".join(leg.venue for leg in found.legs),
+                    f"{found.profit_pct:.4f}",
+                    None if after is None else f"{after.profit_pct:.4f}",
+                    None if found.depth is None else f"{found.depth.profit:.4f}",
+                    None if after is None or after.depth is None else f"{after.depth.profit:.4f}",
+                ),
+            )
 
     def record(self, result: ScanResult, min_profit_pct: Decimal = Decimal("-3")) -> int:
         best = result.best

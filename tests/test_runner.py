@@ -235,3 +235,23 @@ async def test_hot_only_scans_just_games_near_kick_off() -> None:
     await s.run_once()
     near = await s.run_once(hot_only=True)
     assert near.paired_markets == 1 and near.arbs
+
+
+async def test_recheck_prices_the_same_bets_again(tmp_path: Path) -> None:
+    a = FakeVenue("betfair", "b1", over="2.05", under="1.7")
+    b = FakeVenue("smarkets", "s1", over="1.8", under="2.05")
+    s = scanner([a, b])
+    arb = (await s.run_once()).arbs[0]
+
+    same = await s.recheck(arb)
+    assert same is not None and same.profit_pct == arb.profit_pct
+
+    a.prices = ("1.8", "1.9")  # the gap closes
+    b.prices = ("1.8", "1.9")
+    closed = await s.recheck(arb)
+    assert closed is not None and closed.profit_pct < 0
+
+    store = Store(tmp_path / "p.db")
+    store.record_paper(arb, T, closed)
+    row = store._db.execute("SELECT venues, pct_after FROM paper").fetchone()
+    assert row[0] == ",".join(leg.venue for leg in arb.legs) and float(row[1]) < 0

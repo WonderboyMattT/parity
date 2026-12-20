@@ -104,6 +104,30 @@ def value_summary(db: sqlite3.Connection, bankroll: float = 0) -> None:
         print(f"  profit missed because the bankroll was busy or too small: £{missed:.2f}")
 
 
+def paper_summary(db: sqlite3.Connection) -> None:
+    """How many arbs were still there when the same bets were priced again seconds later."""
+    rows = db.execute(
+        "SELECT venues, CAST(pct_found AS REAL), CAST(pct_after AS REAL) FROM paper"
+    ).fetchall()
+    print("\npaper trading (each arb priced again a few seconds after it was found):")
+    if not rows:
+        print("  nothing yet")
+        return
+    for label, keep in (
+        ("no Betfair leg", lambda v: "betfair" not in v),
+        ("with a Betfair leg (delayed prices)", lambda v: "betfair" in v),
+    ):
+        group = [(found, after) for venues, found, after in rows if keep(venues)]
+        if not group:
+            continue
+        alive = [a for _, a in group if a is not None and a > 0]
+        gone = sum(1 for _, a in group if a is None)
+        print(
+            f"  {label}: {len(group)} arbs, {len(alive)} still profitable"
+            f" ({len(alive) / len(group):.0%}), {gone} with a price gone"
+        )
+
+
 def _time(value: str) -> datetime:
     return datetime.fromisoformat(value.replace("Z", "+00:00"))
 
@@ -137,6 +161,7 @@ def main() -> None:
             f" (an arb in {seen} scans){flag}"
         )
     value_summary(db, float(Settings().bankroll))
+    paper_summary(db)
 
 
 if __name__ == "__main__":

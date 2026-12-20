@@ -163,6 +163,30 @@ class Scanner:
                 kept.append((a, b))
         return kept
 
+    async def recheck(self, o: Opportunity) -> Opportunity | None:
+        """Fresh prices for one opportunity's markets: the same bets, priced again now.
+
+        Paper trading: if this is still positive a few seconds after the scan, both legs
+        could probably have been placed. None if a market or price has gone.
+        """
+        wanted = {(leg.venue, leg.venue_market_id) for leg in o.legs}
+        markets = [m for m in self.markets if (m.venue, m.venue_market_id) in wanted]
+        if len(markets) != len(wanted):
+            return None
+
+        async def prices(venue: Venue) -> list[Quote]:
+            ids = sorted({mid for v, mid in wanted if v == venue.name})
+            return await venue.get_quotes(ids) if ids else []
+
+        results = await asyncio.gather(*(prices(v) for v in self.venues))
+        quotes = [q for batch in results for q in batch]
+        signature = {(x.venue, x.venue_market_id, x.selection, x.side) for x in o.legs}
+        for found in scan(markets, quotes, known=self.book):
+            legs = {(x.venue, x.venue_market_id, x.selection, x.side) for x in found.legs}
+            if found.kind == o.kind and legs == signature:
+                return found
+        return None
+
     async def run_once(self, hot_only: bool = False) -> ScanResult:
         """One scan. hot_only: just the games kicking off within settings.hot_window."""
         now = datetime.now(UTC)

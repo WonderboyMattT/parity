@@ -18,10 +18,26 @@ from scan import build_scanner, describe
 
 from parity.alerts import Alerter
 from parity.config import Settings
+from parity.core.scanner import Opportunity
+from parity.runner import Scanner
 from parity.store import Store
 
 DEFAULT_INTERVAL = 120
 DEFAULT_HOT_INTERVAL = 30
+PAPER_DELAY = 5.0  # seconds: roughly how long placing both bets would take
+
+
+async def paper_trade(scanner: Scanner, store: Store, o: Opportunity, found_at: datetime) -> None:
+    """Price the same bets again after PAPER_DELAY and log whether the arb survived."""
+    await asyncio.sleep(PAPER_DELAY)
+    try:
+        after = await scanner.recheck(o)
+    except Exception as exc:
+        print(f"  paper trade check failed: {short_error(exc)}")
+        return
+    store.record_paper(o, found_at, after)
+    verdict = "gone" if after is None else f"{after.profit_pct:+.2f}%"
+    print(f"  paper: {o.profit_pct:+.2f}% -> {verdict} after {PAPER_DELAY:.0f}s  {describe(o)}")
 
 
 def short_error(exc: Exception) -> str:
@@ -59,6 +75,7 @@ async def main(interval: int, hot_interval: int = DEFAULT_HOT_INTERVAL) -> None:
         " logging to data/parity.db (Ctrl+C to stop)"
     )
     last_full = datetime.min
+    pending: set[asyncio.Task[None]] = set()  # paper-trade checks in flight
     if alerter.url:
         print(f"phone alerts on for arbs >= {alerter.min_profit_pct}%")
     while True:
@@ -93,6 +110,9 @@ async def main(interval: int, hot_interval: int = DEFAULT_HOT_INTERVAL) -> None:
                 print(f"  AI matched {result.ai.matched} new games")
             for o in result.arbs:
                 print(f"  ARB {describe(o)}")
+                task = asyncio.create_task(paper_trade(scanner, store, o, result.ts))
+                pending.add(task)
+                task.add_done_callback(pending.discard)
             for o in result.suspect:
                 print(f"  SUSPECT (likely stale price) {describe(o)}")
             to_alert = alerter.select(result.arbs, datetime.now(UTC))
