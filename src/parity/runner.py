@@ -16,6 +16,7 @@ from parity.core.matching import KICKOFF_TOLERANCE
 from parity.core.models import Quote, VenueMarket
 from parity.core.names import NameBook
 from parity.core.scanner import Opportunity, pair_markets, scan
+from parity.core.stale import flag_stale
 
 
 class Venue(Protocol):
@@ -258,6 +259,7 @@ class Scanner:
             max_odds=s.max_odds,
             known=self.book,
         )
+        found = flag_stale(found, pairs, quotes)
         return ScanResult(
             ts=ts or prep.now,
             market_counts=prep.counts,

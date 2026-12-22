@@ -58,9 +58,14 @@ def value_summary(db: sqlite3.Connection, bankroll: float = 0) -> None:
                COALESCE(market_type, '')
         FROM opportunities
         WHERE CAST(profit_pct AS REAL) > 0 AND CAST(profit_pct AS REAL) <= ?
+          AND COALESCE(stale, '') = ''
         """,
         (float(MAX_PLAUSIBLE_PCT),),
     ).fetchall()
+    flagged = db.execute(
+        "SELECT COUNT(DISTINCT home || away || starts_at || COALESCE(market_type, '') || line)"
+        " FROM opportunities WHERE CAST(profit_pct AS REAL) > 0 AND COALESCE(stale, '') != ''"
+    ).fetchone()[0]
     best: dict[tuple[str, ...], Arb] = {}
     betfair_leg: dict[tuple[str, ...], bool] = {}
     for ts, home, away, starts_at, line, kind, pct, legs, d_outlay, d_profit, mtype in rows:
@@ -78,6 +83,8 @@ def value_summary(db: sqlite3.Connection, bankroll: float = 0) -> None:
             betfair_leg[key] = any(leg["venue"] == "betfair" for leg in json.loads(legs))
     cap = f", with a £{bankroll:.0f} bankroll" if bankroll else ""
     print(f"\nplausible arbs (0-5%), each game/market/line once at its best size{cap}:")
+    if flagged:
+        print(f"  ({flagged} lines left out: Betfair out of line with Smarkets and Matchbook)")
     if not best:
         print("  none yet")
         return
@@ -108,18 +115,19 @@ def paper_summary(db: sqlite3.Connection) -> None:
     """How many arbs were still there when the same bets were priced again seconds later."""
     rows = db.execute(
         "SELECT venues, CAST(pct_found AS REAL), CAST(pct_after AS REAL),"
-        " COALESCE(delay, 5) FROM paper"
+        " COALESCE(delay, 5), COALESCE(stale, '') FROM paper"
     ).fetchall()
     print("\npaper trading (each arb priced again a few seconds after it was found):")
     if not rows:
         print("  nothing yet")
         return
     for label, keep in (
-        ("no Betfair leg", lambda v: "betfair" not in v),
-        ("with a Betfair leg (delayed prices)", lambda v: "betfair" in v),
+        ("no Betfair leg", lambda v, s: "betfair" not in v),
+        ("Betfair leg, not flagged", lambda v, s: "betfair" in v and not s),
+        ("Betfair leg, flagged likely stale", lambda v, s: "betfair" in v and bool(s)),
     ):
-        for delay in sorted({d for *_, d in rows}):
-            group = [(f, a) for venues, f, a, d in rows if keep(venues) and d == delay]
+        for delay in sorted({r[3] for r in rows}):
+            group = [(f, a) for venues, f, a, d, s in rows if keep(venues, s) and d == delay]
             if not group:
                 continue
             alive = [a for _, a in group if a is not None and a > 0]

@@ -69,12 +69,14 @@ class Store:
     def _migrate(self) -> None:
         """Add columns introduced after a database was first created."""
         cols = {r[1] for r in self._db.execute("PRAGMA table_info(opportunities)")}
-        for name in ("depth_outlay", "depth_profit", "market_type"):
+        for name in ("depth_outlay", "depth_profit", "market_type", "stale"):
             if name not in cols:
                 self._db.execute(f"ALTER TABLE opportunities ADD COLUMN {name} TEXT")
         paper_cols = {r[1] for r in self._db.execute("PRAGMA table_info(paper)")}
         if "delay" not in paper_cols:
             self._db.execute("ALTER TABLE paper ADD COLUMN delay REAL")
+        if "stale" not in paper_cols:
+            self._db.execute("ALTER TABLE paper ADD COLUMN stale TEXT")
         self._db.commit()
 
     def record_paper(
@@ -88,8 +90,8 @@ class Store:
         with self._db:
             self._db.execute(
                 "INSERT INTO paper (found_at, checked_at, home, away, starts_at, market_type,"
-                " line, kind, venues, pct_found, pct_after, profit_found, profit_after, delay)"
-                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                " line, kind, venues, pct_found, pct_after, profit_found, profit_after, delay,"
+                " stale) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (
                     found_at.isoformat(),
                     datetime.now(UTC).isoformat(),
@@ -105,6 +107,7 @@ class Store:
                     None if found.depth is None else f"{found.depth.profit:.4f}",
                     None if after is None or after.depth is None else f"{after.depth.profit:.4f}",
                     delay,
+                    found.stale,
                 ),
             )
 
@@ -151,14 +154,15 @@ class Store:
                     None if o.depth is None else f"{o.depth.outlay:.2f}",
                     None if o.depth is None else f"{o.depth.profit:.4f}",
                     o.market_type,
+                    o.stale,
                 )
                 for o in result.opportunities
                 if o.profit_pct >= min_profit_pct
             ]
             self._db.executemany(
                 "INSERT INTO opportunities (scan_id, ts, home, away, starts_at, line, kind,"
-                " profit_pct, legs, depth_outlay, depth_profit, market_type)"
-                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                " profit_pct, legs, depth_outlay, depth_profit, market_type,"
+                " stale) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 rows,
             )
         return scan_id

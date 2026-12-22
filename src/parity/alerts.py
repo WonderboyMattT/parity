@@ -59,7 +59,7 @@ class Alerter:
             return []
         picked = []
         for o in opportunities:
-            if o.profit_pct < self.min_profit_pct:
+            if o.profit_pct < self.min_profit_pct or o.stale:
                 continue
             key = _key(o)
             last = self._last_sent.get(key)

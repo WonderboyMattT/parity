@@ -32,6 +32,7 @@ class Opportunity:
     profit_pct: Decimal
     depth: Depth | None = None  # real size, walking down the order books (arbs only)
     market_type: str = "OVER_UNDER"
+    stale: str = ""  # why the Betfair leg looks like a stale price; empty if it doesn't
 
 
 def pair_markets(

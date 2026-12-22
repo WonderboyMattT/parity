@@ -40,7 +40,8 @@ def describe(o: Opportunity) -> str:
     worth = ""
     if o.depth is not None and o.depth.outlay > 0:
         worth = f"  [worth £{o.depth.profit:.2f} on £{o.depth.outlay:.0f} across the books]"
-    return f"{o.profit_pct:+.2f}%  {when} {game}: {legs}{worth}"
+    flag = f"  LIKELY STALE ({o.stale})" if o.stale else ""
+    return f"{o.profit_pct:+.2f}%  {when} {game}: {legs}{worth}{flag}"
 
 
 def name_mismatches(scanner: Scanner) -> list[str]:
