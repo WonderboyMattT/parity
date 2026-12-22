@@ -8,18 +8,75 @@ import json
 import sqlite3
 import sys
 from datetime import datetime
+from decimal import Decimal
 
 from parity.bankroll import Arb, Taken, simulate
 from parity.config import Settings
+from parity.core.arb import back_back_margin, back_lay_margin
 from parity.core.labels import market_label, selection_label
 from parity.core.sizing import max_stake, outlay
 from parity.runner import MAX_PLAUSIBLE_PCT
 from parity.store import DEFAULT_PATH, Store
+from parity.venues.smarkets import SmarketsAdapter
 
 TOP = 15
 TARGET_PER_MONTH = 300.0  # Matt's minimum for this to be worthwhile
 MATCHBOOK_PER_MONTH = 100.0  # data cost: about 1 million Matchbook requests
 SCORE_DELAY = 5.0  # a gap counts only if still profitable this many seconds later
+
+
+WHAT_IF_BETFAIR = Decimal("0.02")
+
+
+def commission_what_if(db: sqlite3.Connection, settings: Settings) -> None:
+    """Betfair arbs recomputed at a lower Betfair commission, from the logged odds.
+
+    Near misses down to -3% are logged, so lines that only become arbs at the lower
+    rate are counted too. Prices are still from the delayed key.
+    """
+    now = settings.betfair_commission
+    rates = {
+        "betfair": WHAT_IF_BETFAIR,
+        "smarkets": SmarketsAdapter.commission,
+        "matchbook": settings.matchbook_commission,
+    }
+    rows = db.execute(
+        "SELECT home, away, starts_at, COALESCE(market_type, ''), line, kind,"
+        " CAST(profit_pct AS REAL), legs FROM opportunities"
+        " WHERE legs LIKE '%\"betfair\"%' AND COALESCE(stale, '') = ''"
+    ).fetchall()
+    before: dict[tuple[str, ...], float] = {}
+    after: dict[tuple[str, ...], float] = {}
+    for home, away, starts, mtype, line, kind, pct, legs in rows:
+        parsed = json.loads(legs)
+        try:
+            odds = [(Decimal(x["odds"]), rates[x["venue"]]) for x in parsed]
+        except (KeyError, ArithmeticError):
+            continue
+        if kind == "back_back":
+            new = back_back_margin(odds)
+        else:
+            (bo, bc), (lo, lc) = odds
+            new = back_lay_margin(bo, bc, lo, lc)
+        key = (home, away, starts, mtype, str(line))
+        before[key] = max(before.get(key, -99.0), pct)
+        after[key] = max(after.get(key, -99.0), float(new))
+    ok = float(MAX_PLAUSIBLE_PCT)
+    arbs_now = [k for k, v in before.items() if 0 < v <= ok]
+    arbs_then = [k for k, v in after.items() if 0 < v <= ok]
+    print(
+        f"\nwhat if Betfair commission were {WHAT_IF_BETFAIR:.0%} instead of {now:.0%}"
+        " (same logged odds; Betfair prices still delayed):"
+    )
+    if not before:
+        print("  no Betfair lines logged yet")
+        return
+    gain = [after[k] - before[k] for k in arbs_then]
+    avg = sum(gain) / len(gain) if gain else 0.0
+    print(
+        f"  {len(arbs_now)} lines were arbs at {now:.0%}; {len(arbs_then)} would be at"
+        f" {WHAT_IF_BETFAIR:.0%}, about {avg:.2f} points better each"
+    )
 
 
 def scorecard(db: sqlite3.Connection) -> None:
@@ -230,6 +287,7 @@ def main() -> None:
         )
     value_summary(db, float(Settings().bankroll))
     paper_summary(db)
+    commission_what_if(db, Settings())
 
 
 if __name__ == "__main__":

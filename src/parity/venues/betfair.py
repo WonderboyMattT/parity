@@ -153,7 +153,9 @@ class BetfairAdapter(VenueAdapter):
         client.betting.read_timeout = READ_TIMEOUT
         client.login_interactive()
         sports = tuple(x for x in settings.sport_list() if x in SPORTS)
-        return cls(client, sports=sports or ("football",))
+        adapter = cls(client, sports=sports or ("football",))
+        adapter.commission = settings.betfair_commission
+        return adapter
 
     async def _call(self, fn: Any, **kwargs: Any) -> Any:
         """Run a blocking betfairlightweight call in a thread, retrying on API errors."""

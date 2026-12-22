@@ -23,6 +23,10 @@ class Settings(BaseSettings):
     smarkets_pause: float = 0.3  # seconds between Smarkets requests
     smarkets_batch: int = 50  # markets per Smarkets request
 
+    # 0.06 = 6%, the Market Base Rate on Matt's Rules tab. Set BETFAIR_COMMISSION=0.02 in
+    # .env if he moves to a 2% plan.
+    betfair_commission: Decimal = Decimal("0.06")
+
     matchbook_username: str = ""
     matchbook_password: str = ""
     # 0.02 = 2%. Set MATCHBOOK_COMMISSION=0 in .env while Matchbook Zero applies to you.
