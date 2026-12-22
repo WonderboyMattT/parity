@@ -1,7 +1,7 @@
 # Parity
 
 Detects sports betting arbitrage across UK exchanges (Betfair, Smarkets, Matchbook, Betdaq).
-**Detection only: no order placement.** Do not add code that places bets without Matt's explicit sign-off.
+Detection, plus order placement in `src/parity/trading/` (paper first; live only from Matt's machine, y/N per arb). Don't place real bets from a session, and don't widen live trading without Matt's sign-off.
 
 ## Commands
 - `uv sync` install deps
@@ -19,6 +19,7 @@ Detects sports betting arbitrage across UK exchanges (Betfair, Smarkets, Matchbo
 - `config/competitions.txt`: which Betfair competitions to scan (see scripts/competitions.py)
 - `src/parity/runner.py` one scan cycle (cached market lists, fresh prices); `store.py` SQLite log
 - `src/parity/venues/` one read-only adapter per venue, all implement `VenueAdapter`
+- `src/parity/trading/` bet placement: plan, rails, paper/live venues, executor, log; `scripts/trade.py`. See [docs/trading.md](docs/trading.md)
 
 ## Rules
 - Binary markets only for now: over/under goals lines. No 1X2 / match odds.

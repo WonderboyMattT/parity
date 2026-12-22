@@ -251,6 +251,13 @@ class SmarketsAdapter(VenueAdapter):
             )
         return out
 
+    def contract_id(self, market_id: str, selection: str) -> str | None:
+        """Smarkets contract for one side of a market we have listed (for order placement)."""
+        for contract, known in self._contracts.items():
+            if known == (market_id, selection):
+                return contract
+        return None
+
     async def get_quotes(self, venue_market_ids: list[str]) -> list[Quote]:
         wanted = set(venue_market_ids)
         quotes: list[Quote] = []

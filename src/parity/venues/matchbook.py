@@ -272,6 +272,13 @@ class MatchbookAdapter(VenueAdapter):
             return "SPREAD", line, sides
         return None
 
+    def runner_id(self, market_id: str, selection: str) -> str | None:
+        """Matchbook runner for one side of a market we have listed (for order placement)."""
+        for runner, sel in self._sides.get(market_id, {}).items():
+            if sel == selection:
+                return runner
+        return None
+
     async def get_quotes(self, venue_market_ids: list[str]) -> list[Quote]:
         wanted = {m for m in venue_market_ids if m in self._event_of}
         event_ids = sorted({self._event_of[m] for m in wanted})

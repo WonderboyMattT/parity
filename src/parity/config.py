@@ -44,6 +44,21 @@ class Settings(BaseSettings):
     # Money available for arbs, for report.py's what-if (0 = unlimited)
     bankroll: Decimal = Decimal("0")
 
+    # Bet placement (src/parity/trading). off / paper / live. Live runs only on Matt's machine.
+    trading_mode: str = "off"
+    trading_strategy: str = "together"  # together / sequential
+    trading_venues: str = "smarkets,matchbook"
+    max_arb_gbp: Decimal = Decimal("5")  # outlay per arb
+    max_day_gbp: Decimal = Decimal("20")  # outlay per UTC day
+    min_stake_gbp: Decimal = Decimal("1")  # smallest leg worth sending
+    trade_min_profit_pct: Decimal = Decimal("0.5")
+    # Smarkets login for orders (prices need none). Enable API trading on the account first.
+    smarkets_username: str = ""
+    smarkets_password: str = ""
+
+    def trading_venue_set(self) -> frozenset[str]:
+        return frozenset(x.strip() for x in self.trading_venues.split(",") if x.strip())
+
     def sport_list(self) -> tuple[str, ...]:
         """SPORTS from .env as a tuple, e.g. ("football", "basketball")."""
         return tuple(x.strip() for x in self.sports.split(",") if x.strip())
