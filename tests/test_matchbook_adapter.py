@@ -47,8 +47,11 @@ def make(fake: FakeMatchbook) -> MatchbookAdapter:
 async def test_list_markets_only_full_time_totals() -> None:
     adapter = make(FakeMatchbook())
     markets = await adapter.list_markets()
-    # 1 line for Al Bukayriyah, 8 for Huddersfield; no outright, 1X2 or 1st-half totals
-    assert len(markets) == 9
+    # 1 line for Al Bukayriyah, 8 for Huddersfield, plus each game's match odds;
+    # no outright or 1st-half totals
+    assert len(markets) == 11
+    assert sum(m.market_type == "MATCH_ODDS" for m in markets) == 2
+    markets = [m for m in markets if m.market_type != "MATCH_ODDS"]
     assert all(m.market_type == "OVER_UNDER" for m in markets)
     assert all(m.venue == "matchbook" for m in markets)
     hudd = [m for m in markets if m.event.home == "Huddersfield Town U21"]
@@ -117,7 +120,7 @@ async def test_get_quotes_unknown_ids_make_no_request() -> None:
 async def test_logs_in_again_when_session_expires() -> None:
     fake = FakeMatchbook(expire_first=True)
     markets = await make(fake).list_markets()
-    assert len(markets) == 9
+    assert len(markets) == 11
     assert fake.logins == 2
 
 

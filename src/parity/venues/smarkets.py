@@ -23,7 +23,14 @@ BASE_URL = "https://api.smarkets.com/v3/"
 # sport -> (Smarkets event type, {Smarkets market type: our market type}).
 # Our market type encodes settlement, so only markets that settle alike get paired.
 SPORTS: dict[str, tuple[str, dict[str, str]]] = {
-    "football": ("football_match", {"OVER_UNDER": "OVER_UNDER", "ASIAN_HANDICAP": "SPREAD"}),
+    "football": (
+        "football_match",
+        {
+            "OVER_UNDER": "OVER_UNDER",
+            "ASIAN_HANDICAP": "SPREAD",
+            "WINNER_3_WAY": "MATCH_ODDS",
+        },
+    ),
     # basketball markets are "including overtime"
     "basketball": (
         "basketball_match",
@@ -54,7 +61,8 @@ MAX_BACKOFF = 60.0
 PAUSE_BETWEEN_REQUESTS = 0.3
 SCALE = Decimal(10000)
 CENT = Decimal("0.01")
-SELECTIONS = {"OVER": "over", "UNDER": "under", "HOME": "home", "AWAY": "away"}
+SELECTIONS = {"OVER": "over", "UNDER": "under", "HOME": "home", "AWAY": "away", "DRAW": "draw"}
+NO_LINE = {"MONEYLINE", "MATCH_ODDS"}
 TEAM_TYPES = {"MONEYLINE", "SPREAD", "SPREAD_REG"}
 
 
@@ -220,10 +228,12 @@ class SmarketsAdapter(VenueAdapter):
             market_type = types[m["market_type"]["name"]]
             # spreads: param is the home team's handicap ("49ers -5.5 / Chargers +5.5" at
             # 49ers at Chargers has param 5.5); moneyline has no line
-            line = None if market_type == "MONEYLINE" else _line(m)
-            if market_type != "MONEYLINE" and line is None:
+            line = None if market_type in NO_LINE else _line(m)
+            if market_type not in NO_LINE and line is None:
                 continue
             wanted = {"home", "away"} if market_type in TEAM_TYPES else {"over", "under"}
+            if market_type == "MATCH_ODDS":
+                wanted = {"home", "draw", "away"}
             if sides.get(m["id"]) != wanted:
                 continue
             named = home_hcap.get(m["id"])

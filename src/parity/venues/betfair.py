@@ -26,7 +26,7 @@ SOCCER_EVENT_TYPE_ID = "1"
 OVER_UNDER_CODES = [f"OVER_UNDER_{n}5" for n in range(0, 9)]  # 0.5 .. 8.5
 # sport -> (Betfair event type id, market type codes)
 SPORTS: dict[str, tuple[str, list[str]]] = {
-    "football": (SOCCER_EVENT_TYPE_ID, [*OVER_UNDER_CODES, "ASIAN_HANDICAP"]),
+    "football": (SOCCER_EVENT_TYPE_ID, [*OVER_UNDER_CODES, "ASIAN_HANDICAP", "MATCH_ODDS"]),
     "basketball": ("7522", ["COMBINED_TOTAL", "MATCH_ODDS", "HANDICAP"]),
     "ice_hockey": ("7524", ["COMBINED_TOTAL", "MONEY_LINE", "HANDICAP"]),
     "american_football": ("6423", ["COMBINED_TOTAL", "MATCH_ODDS", "HANDICAP"]),
@@ -87,6 +87,8 @@ TEAM_KINDS = {"MONEYLINE", "SPREAD", "SPREAD_REG"}
 def market_kind(sport: str, market_name: str) -> str | None:
     """Our market type from Betfair's market name, or None for markets we don't scan."""
     name = market_name.lower()
+    if sport == "football" and name == "match odds":
+        return "MATCH_ODDS"  # home / draw / away, 90 minutes
     if sport == "football" and name == "asian handicap":
         return "SPREAD"  # full time; quarter lines (e.g. -0.75) split the stake in two
     if sport == "football" or "total" in name:
@@ -227,11 +229,13 @@ class BetfairAdapter(VenueAdapter):
                 continue
             key = (runner["selectionId"], handicap)
             runner_name = runner["runnerName"]
-            if kind in ("MONEYLINE", "SPREAD", "SPREAD_REG"):
+            if kind in ("MONEYLINE", "SPREAD", "SPREAD_REG", "MATCH_ODDS"):
                 side = "home" if runner_name == home else "away" if runner_name == away else None
+                if kind == "MATCH_ODDS" and runner_name == "The Draw":
+                    side = "draw"
                 if side is None:
                     continue
-                if kind == "MONEYLINE":
+                if kind in ("MONEYLINE", "MATCH_ODDS"):
                     lines.setdefault(None, {})[side] = key
                 else:  # line is the home team's handicap
                     lines.setdefault(handicap if side == "home" else -handicap, {})[side] = key
@@ -252,6 +256,8 @@ class BetfairAdapter(VenueAdapter):
                 continue
             lines.setdefault(line, {})[side] = key
         wanted = {"home", "away"} if kind in TEAM_KINDS else {"over", "under"}
+        if kind == "MATCH_ODDS":
+            wanted = {"home", "draw", "away"}
         lines = {k: v for k, v in lines.items() if set(v) == wanted}
         football_total = sport == "football" and kind == "OVER_UNDER"
         if not lines or (football_total and len(lines) != 1):
@@ -268,7 +274,7 @@ class BetfairAdapter(VenueAdapter):
         sel_map = self._selections.setdefault(base, {})
         out = []
         for line, sides in sorted(lines.items(), key=lambda kv: kv[0] or 0):
-            one_line = football_total or kind == "MONEYLINE"
+            one_line = football_total or kind in ("MONEYLINE", "MATCH_ODDS")
             market_id = base if one_line else f"{base}{LINE_SEP}{line}"
             for side, key in sides.items():
                 sel_map[key] = (market_id, side)

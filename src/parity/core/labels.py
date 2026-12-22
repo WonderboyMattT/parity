@@ -17,6 +17,8 @@ def market_label(market_type: str, line: Decimal | str | None) -> str:
         return f"O/U {line}{reg}"
     if market_type == "MONEYLINE":
         return "Moneyline"
+    if market_type == "MATCH_ODDS":
+        return "Match odds"
     if market_type in SPREADS:
         return f"Spread {_signed(line)}{reg}"
     return f"{market_type} {line}"
@@ -26,6 +28,8 @@ def selection_label(
     selection: str, market_type: str, line: Decimal | str | None, home: str, away: str
 ) -> str:
     """ "over", "Chargers", "Chargers +5.5"."""
+    if selection == "draw":
+        return "the draw"
     if selection not in ("home", "away"):
         return selection
     team = home if selection == "home" else away

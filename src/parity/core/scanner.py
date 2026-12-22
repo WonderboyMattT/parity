@@ -11,6 +11,8 @@ from parity.core.matching import KnownNames, same_event
 from parity.core.models import Event, Quote, VenueMarket
 
 OTHER_SIDE = {"over": "under", "under": "over", "home": "away", "away": "home"}
+# three-way markets: only back and lay of the same outcome (two bets), never back/back
+THREE_WAY = {"MATCH_ODDS": ("home", "draw", "away")}
 
 
 @dataclass(frozen=True)
@@ -89,10 +91,11 @@ def _evaluate(
         return book.get((m.venue, m.venue_market_id, sel))
 
     first = first_selection(a.market_type)
-    for sel in (first, OTHER_SIDE[first]):
+    three_way = THREE_WAY.get(a.market_type)
+    for sel in three_way or (first, OTHER_SIDE[first]):
         # back `sel` on one venue, back the other side on the other venue
         # (only from the first selection, or each combination would appear twice)
-        for x, y in ((a, b), (b, a)) if sel == first else ():
+        for x, y in ((a, b), (b, a)) if sel == first and not three_way else ():
             qx, qy = q(x, sel), q(y, OTHER_SIDE[sel])
             if qx and qy and qx.back_price and qy.back_price:
                 margin = back_back_margin(

@@ -256,6 +256,18 @@ class MatchbookAdapter(VenueAdapter):
             if set(sides.values()) != {"home", "away"}:
                 return None
             return "MONEYLINE", None, sides
+        if mtype == "one_x_two" and name == "Match Odds" and sport == "football":
+            sides = {}
+            for r in runners:
+                n = r.get("name")
+                side = "home" if n == home else "away" if n == away else None
+                if n == "Draw":
+                    side = "draw"
+                if side:
+                    sides[str(r["id"])] = side
+            if set(sides.values()) != {"home", "draw", "away"}:
+                return None
+            return "MATCH_ODDS", None, sides
         if mtype == "handicap" and name == "Handicap":
             # two-way (Asian) handicap, football included.
             # runners: "Los Angeles Chargers +1.0" (handicap 1); line = home team's handicap
