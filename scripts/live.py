@@ -29,6 +29,9 @@ PLAN_EVERY = 60.0  # seconds between rebuilding the list of games to price
 RECORD_EVERY = 30.0  # seconds between scan rows in the database (new arbs go in at once)
 STATUS_EVERY = 300.0  # seconds between status lines
 MAX_AGE = timedelta(seconds=90)  # older prices are left out of comparisons
+# an arb with a leg older than this is priced again before it counts: an old price on
+# one venue against a fresh one on another is the usual false arb
+CONFIRM_OLDER_THAN = 10.0
 
 
 def arb_key(o: Opportunity) -> tuple[object, ...]:
@@ -36,13 +39,17 @@ def arb_key(o: Opportunity) -> tuple[object, ...]:
     return (o.event.home, o.event.away, o.event.starts_at, o.market_type, o.line, venues)
 
 
-def leg_ages(o: Opportunity, board: PriceBoard, now: datetime) -> str:
-    ages = []
+def ages(o: Opportunity, board: PriceBoard, now: datetime) -> dict[str, float]:
+    out = {}
     for leg in o.legs:
         q = board.get((leg.venue, leg.venue_market_id, leg.selection))
         if q is not None:
-            ages.append(f"{leg.venue} {(now - q.ts).total_seconds():.0f}s")
-    return ", ".join(ages)
+            out[leg.venue] = (now - q.ts).total_seconds()
+    return out
+
+
+def leg_ages(o: Opportunity, board: PriceBoard, now: datetime) -> str:
+    return ", ".join(f"{v} {s:.0f}s" for v, s in ages(o, board, now).items())
 
 
 async def keep_plan(scanner, plan: Plan) -> None:  # type: ignore[no-untyped-def]
@@ -79,6 +86,29 @@ async def main() -> None:
 
     pending: set[asyncio.Task[None]] = set()
     live: set[tuple[object, ...]] = set()  # arbs on the board at the last check
+    dropped = 0  # arbs from an old price that were gone when priced again
+
+    async def report(o: Opportunity, found_at: datetime, note: str) -> None:
+        print(f"{datetime.now():%H:%M:%S}  ARB {describe(o)}  [{note}]")
+        task = asyncio.create_task(paper_trade(scanner, store, o, found_at))
+        pending.add(task)
+        task.add_done_callback(pending.discard)
+        to_alert = alerter.select([o], datetime.now(UTC))
+        if to_alert and await alerter.send(to_alert, http):
+            print("  warning: could not send phone alert")
+
+    async def confirm(o: Opportunity, note: str) -> None:
+        nonlocal dropped
+        try:
+            fresh = await scanner.recheck(o)
+        except Exception as exc:
+            print(f"  confirm check failed: {short_error(exc)}")
+            return
+        if fresh is None or fresh.profit_pct <= 0:
+            dropped += 1
+            return
+        await report(fresh, datetime.now(UTC), f"{note}; confirmed with fresh prices")
+
     last_record = last_status = 0.0
     loop = asyncio.get_running_loop()
     while True:
@@ -99,13 +129,13 @@ async def main() -> None:
             store.record(result)
             last_record = t
         for o in new:
-            print(f"{datetime.now():%H:%M:%S}  ARB {describe(o)}  [{leg_ages(o, board, now)}]")
-            task = asyncio.create_task(paper_trade(scanner, store, o, now))
+            note = leg_ages(o, board, now)
+            if max(ages(o, board, now).values(), default=0) > CONFIRM_OLDER_THAN:
+                task = asyncio.create_task(confirm(o, note))
+            else:
+                task = asyncio.create_task(report(o, now, note))
             pending.add(task)
             task.add_done_callback(pending.discard)
-        to_alert = alerter.select(new, now)
-        if to_alert and await alerter.send(to_alert, http):
-            print("  warning: could not send phone alert")
         if t - last_status >= STATUS_EVERY:
             last_status = t
             parts = []
@@ -113,12 +143,20 @@ async def main() -> None:
                 hot = len(plan.hot.get(name, []))
                 lap = f"full list {st.seconds:.0f}s" if st.rounds else "first pass running"
                 err = f", {st.errors} errors (last: {st.last_error})" if st.errors else ""
-                parts.append(f"{name} {lap}, {hot} near kick-off{err}")
+                gap = f", slowest near kick-off refresh {st.worst_hot_gap:.0f}s" if hot else ""
+                st.worst_hot_gap = 0.0
+                venue = next(v for v in scanner.venues if v.name == name)
+                waits = getattr(venue, "rate_limited", 0)
+                if waits:
+                    gap += f", told to slow down {waits} times"
+                    venue.rate_limited = 0  # type: ignore[attr-defined]
+                parts.append(f"{name} {lap}, {hot} near kick-off{gap}{err}")
             best = result.best
             best_txt = f"best {best.profit_pct:+.2f}%" if best else "no prices yet"
+            old = f", {dropped} from old prices gone when rechecked" if dropped else ""
             print(
                 f"{datetime.now():%H:%M:%S}  {result.paired_games} games, {best_txt}, "
-                f"{len(result.arbs)} arbs | " + "; ".join(parts)
+                f"{len(result.arbs)} arbs{old} | " + "; ".join(parts)
             )
         for task in tasks:
             if task.done() and task.exception():

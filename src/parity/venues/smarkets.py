@@ -121,6 +121,7 @@ class SmarketsAdapter(VenueAdapter):
         self._batch = batch
         # market id -> selections seen, and the handicap written in the home contract's name
         self._sides: dict[str, set[str]] = {}
+        self.rate_limited = 0
         self._home_hcap: dict[str, Decimal | None] = {}
         self._fetched: set[str] = set()  # markets whose contracts we already asked for
         self._http = http
@@ -155,6 +156,7 @@ class SmarketsAdapter(VenueAdapter):
                 continue
             if response.status_code != 429 or attempt == MAX_ATTEMPTS - 1:
                 break
+            self.rate_limited += 1  # told to slow down: shows in live.py's status line
             retry_after = response.headers.get("Retry-After", "")
             delay = (
                 float(retry_after) if retry_after.isdigit() else min(MAX_BACKOFF, 2.0 * 2**attempt)

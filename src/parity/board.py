@@ -83,6 +83,7 @@ class WorkerStats:
     seconds: float = 0.0  # time spent in the last full pass
     errors: int = 0
     last_error: str = ""
+    worst_hot_gap: float = 0.0  # longest wait between near-kick-off refreshes (reset by caller)
 
 
 async def venue_worker(
@@ -106,7 +107,10 @@ async def venue_worker(
         try:
             if hot and now - last_hot >= pace.hot_every:
                 board.update(venue.name, hot, await venue.get_quotes(hot))
-                last_hot = time.monotonic()
+                done = time.monotonic()
+                if last_hot != float("-inf"):
+                    stats.worst_hot_gap = max(stats.worst_hot_gap, done - last_hot)
+                last_hot = done
             if rest and time.monotonic() - last_full >= pace.full_every:
                 if cursor >= len(rest):
                     cursor = 0
