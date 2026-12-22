@@ -26,6 +26,7 @@ class FakeBetting:
 
     def list_market_book(self, market_ids: list[str], **kwargs: Any) -> Any:
         self.book_calls.append(market_ids)
+        self.book_kwargs = kwargs
         books = load("list_market_book.json")
         return [b for b in books if b["marketId"] in market_ids]
 
@@ -203,3 +204,13 @@ async def test_get_quotes_includes_order_book_depth(adapter: BetfairAdapter) -> 
     under = next(q for q in await adapter.get_quotes(["1.230000101"]) if q.selection == "under")
     assert under.back_depth == [(D("2.1"), D("1500.25")), (D("2.08"), D("300.0"))]
     assert under.lay_depth == [(D("2.12"), D("900.0"))]
+
+
+async def test_prices_include_virtual_bets() -> None:
+    """The website shows cross-matched (virtual) prices; the API only does if asked."""
+    client = FakeClient()
+    adapter = BetfairAdapter(client)
+    markets = await adapter.list_markets()
+    await adapter.get_quotes([m.venue_market_id for m in markets])
+    projection = client.betting.book_kwargs["price_projection"]
+    assert projection["virtualise"] is True

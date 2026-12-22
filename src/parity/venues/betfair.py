@@ -299,7 +299,9 @@ class BetfairAdapter(VenueAdapter):
             books = await self._call(
                 self._client.betting.list_market_book,
                 market_ids=batch,
-                price_projection={"priceData": ["EX_BEST_OFFERS"]},
+                # virtualise: include cross-matched (virtual) bets, as the website shows;
+                # off by default in the API, which understates prices and size
+                price_projection={"priceData": ["EX_BEST_OFFERS"], "virtualise": True},
             )
             ts = datetime.now(UTC)
             for book in books:
