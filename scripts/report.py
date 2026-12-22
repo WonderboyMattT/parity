@@ -17,6 +17,62 @@ from parity.runner import MAX_PLAUSIBLE_PCT
 from parity.store import DEFAULT_PATH, Store
 
 TOP = 15
+TARGET_PER_MONTH = 300.0  # Matt's minimum for this to be worthwhile
+MATCHBOOK_PER_MONTH = 100.0  # data cost: about 1 million Matchbook requests
+SCORE_DELAY = 5.0  # a gap counts only if still profitable this many seconds later
+
+
+def scorecard(db: sqlite3.Connection) -> None:
+    """Progress against the monthly target, from gaps that survived the recheck.
+
+    Each game/market/line counts once, at its best rechecked profit. Arbs with a Betfair
+    leg are shown apart: Betfair prices are delayed until the live key.
+    """
+    rows = db.execute(
+        "SELECT found_at, home, away, starts_at, COALESCE(market_type, ''), line, venues,"
+        " CAST(pct_after AS REAL), CAST(profit_after AS REAL), COALESCE(stale, '')"
+        " FROM paper WHERE delay = ? AND CAST(pct_after AS REAL) > 0"
+        " AND profit_after IS NOT NULL",
+        (SCORE_DELAY,),
+    ).fetchall()
+    days = {r[0][:10] for r in db.execute("SELECT ts FROM scans").fetchall()}
+    need = TARGET_PER_MONTH + MATCHBOOK_PER_MONTH
+    print(
+        f"scorecard: target £{TARGET_PER_MONTH:.0f}/month after £{MATCHBOOK_PER_MONTH:.0f}"
+        f" Matchbook data, from gaps still there after {SCORE_DELAY:.0f}s"
+    )
+    print(f"  based on {len(days)} days of scanning")
+    groups: dict[str, dict[tuple[str, ...], tuple[float, float]]] = {
+        "Smarkets v Matchbook": {},
+        "with a Betfair leg (delayed prices)": {},
+    }
+    for _found, home, away, starts, mtype, line, venues, pct, profit, stale in rows:
+        if stale:
+            continue
+        label = (
+            "with a Betfair leg (delayed prices)"
+            if "betfair" in venues
+            else ("Smarkets v Matchbook")
+        )
+        key = (home, away, starts, mtype, str(line))
+        staked = profit / (pct / 100) if pct else 0.0
+        best = groups[label].get(key)
+        if best is None or profit > best[0]:
+            groups[label][key] = (profit, staked)
+    for label, gaps in groups.items():
+        profit = sum(p for p, _ in gaps.values())
+        staked = sum(s for _, s in gaps.values())
+        per_day = profit / len(days) if days else 0.0
+        monthly = per_day * 30 - MATCHBOOK_PER_MONTH
+        line_ = (
+            f"  {label}: {len(gaps)} gaps, £{profit:.2f} (£{per_day:.2f}/day),"
+            f" monthly pace £{monthly:+.0f}"
+        )
+        if staked and profit:
+            ret = profit / staked
+            stake_day = need / 30 / ret
+            line_ += f"; returns {ret:.2%}, so £{stake_day:,.0f} staked a day to hit target"
+        print(line_)
 
 
 def detail(db: sqlite3.Connection, name: str, limit: int = 40) -> None:
@@ -148,6 +204,8 @@ def main() -> None:
     if len(sys.argv) > 1:
         detail(db, " ".join(sys.argv[1:]))
         return
+    scorecard(db)
+    print()
     scans, first, last, arbs = db.execute(
         "SELECT COUNT(*), MIN(ts), MAX(ts), COALESCE(SUM(arbs), 0) FROM scans"
     ).fetchone()
