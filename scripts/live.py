@@ -1,0 +1,132 @@
+"""Price board version of watch.py: each venue prices nonstop at its own pace.
+
+Run: uv run python scripts/live.py
+
+Betfair and Smarkets reprice games near kick-off every few seconds and work through
+everything else in between; Matchbook goes slower because it bills requests. Every
+2 seconds the checker pairs up the freshest prices, so a slow venue only slows itself.
+Same database, alerts and paper trading as watch.py. Stop with Ctrl+C.
+Read-only: never places bets.
+"""
+
+import asyncio
+from datetime import UTC, datetime, timedelta
+from decimal import Decimal
+
+import httpx
+from scan import build_scanner, describe
+from watch import paper_trade, short_error
+
+from parity.alerts import Alerter
+from parity.board import DEFAULT_PACE, PACES, Plan, PriceBoard, WorkerStats, venue_worker
+from parity.config import Settings
+from parity.core.scanner import Opportunity
+from parity.runner import ScanResult
+from parity.store import Store
+
+CHECK_EVERY = 2.0  # seconds between comparisons of the board
+PLAN_EVERY = 60.0  # seconds between rebuilding the list of games to price
+RECORD_EVERY = 30.0  # seconds between scan rows in the database (new arbs go in at once)
+STATUS_EVERY = 300.0  # seconds between status lines
+MAX_AGE = timedelta(seconds=90)  # older prices are left out of comparisons
+
+
+def arb_key(o: Opportunity) -> tuple[object, ...]:
+    venues = tuple(sorted(f"{leg.venue}:{leg.selection}:{leg.side}" for leg in o.legs))
+    return (o.event.home, o.event.away, o.event.starts_at, o.market_type, o.line, venues)
+
+
+def leg_ages(o: Opportunity, board: PriceBoard, now: datetime) -> str:
+    ages = []
+    for leg in o.legs:
+        q = board.get((leg.venue, leg.venue_market_id, leg.selection))
+        if q is not None:
+            ages.append(f"{leg.venue} {(now - q.ts).total_seconds():.0f}s")
+    return ", ".join(ages)
+
+
+async def keep_plan(scanner, plan: Plan) -> None:  # type: ignore[no-untyped-def]
+    while True:
+        try:
+            for venue in scanner.venues:
+                keep_alive = getattr(venue, "keep_alive", None)
+                if keep_alive is not None:
+                    await keep_alive()
+            plan.set(scanner, await scanner.prepare())
+            if scanner.ai_error:
+                print(f"  AI name matching skipped: {scanner.ai_error}")
+        except Exception as exc:
+            print(f"{datetime.now():%H:%M:%S}  game list refresh failed: {short_error(exc)}")
+        await asyncio.sleep(PLAN_EVERY)
+
+
+async def main() -> None:
+    settings = Settings()
+    scanner = build_scanner(settings)
+    store = Store()
+    alerter = Alerter(settings.alert_webhook_url, Decimal(str(settings.min_profit_pct)))
+    http = httpx.AsyncClient(timeout=10)
+    board, plan = PriceBoard(), Plan()
+    stats = {v.name: WorkerStats() for v in scanner.venues}
+    print("live price board; logging to data/parity.db (Ctrl+C to stop)")
+    if alerter.url:
+        print(f"phone alerts on for arbs >= {alerter.min_profit_pct}%")
+
+    tasks = [asyncio.create_task(keep_plan(scanner, plan))]
+    for v in scanner.venues:
+        pace = PACES.get(v.name, DEFAULT_PACE)
+        tasks.append(asyncio.create_task(venue_worker(v, plan, board, stats[v.name], pace)))
+
+    pending: set[asyncio.Task[None]] = set()
+    live: set[tuple[object, ...]] = set()  # arbs on the board at the last check
+    last_record = last_status = 0.0
+    loop = asyncio.get_running_loop()
+    while True:
+        await asyncio.sleep(CHECK_EVERY)
+        if plan.prep is None:
+            continue
+        now = datetime.now(UTC)
+        try:
+            result: ScanResult = scanner.finish(plan.prep, board.fresh(MAX_AGE, now), ts=now)
+        except Exception as exc:
+            print(f"{datetime.now():%H:%M:%S}  check failed: {short_error(exc)}")
+            continue
+        keys = {arb_key(o): o for o in result.arbs}
+        new = [o for k, o in keys.items() if k not in live]
+        live = set(keys)
+        t = loop.time()
+        if new or t - last_record >= RECORD_EVERY:
+            store.record(result)
+            last_record = t
+        for o in new:
+            print(f"{datetime.now():%H:%M:%S}  ARB {describe(o)}  [{leg_ages(o, board, now)}]")
+            task = asyncio.create_task(paper_trade(scanner, store, o, now))
+            pending.add(task)
+            task.add_done_callback(pending.discard)
+        to_alert = alerter.select(new, now)
+        if to_alert and await alerter.send(to_alert, http):
+            print("  warning: could not send phone alert")
+        if t - last_status >= STATUS_EVERY:
+            last_status = t
+            parts = []
+            for name, st in stats.items():
+                hot = len(plan.hot.get(name, []))
+                lap = f"full list {st.seconds:.0f}s" if st.rounds else "first pass running"
+                err = f", {st.errors} errors (last: {st.last_error})" if st.errors else ""
+                parts.append(f"{name} {lap}, {hot} near kick-off{err}")
+            best = result.best
+            best_txt = f"best {best.profit_pct:+.2f}%" if best else "no prices yet"
+            print(
+                f"{datetime.now():%H:%M:%S}  {result.paired_games} games, {best_txt}, "
+                f"{len(result.arbs)} arbs | " + "; ".join(parts)
+            )
+        for task in tasks:
+            if task.done() and task.exception():
+                raise task.exception()  # type: ignore[misc]
+
+
+if __name__ == "__main__":
+    try:
+        asyncio.run(main())
+    except KeyboardInterrupt:
+        print("stopped")

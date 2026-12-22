@@ -76,6 +76,15 @@ class ScanResult:
         return plausible[0] if plausible else None
 
 
+@dataclass
+class Prepared:
+    now: datetime
+    markets: list[VenueMarket]
+    pairs: list[tuple[VenueMarket, VenueMarket]]
+    counts: dict[str, int]
+    refreshed: bool
+
+
 class Scanner:
     def __init__(
         self,
@@ -187,8 +196,8 @@ class Scanner:
                 return found
         return None
 
-    async def run_once(self, hot_only: bool = False) -> ScanResult:
-        """One scan. hot_only: just the games kicking off within settings.hot_window."""
+    async def prepare(self, hot_only: bool = False) -> Prepared:
+        """Markets and pairs to price now (refreshing the market list when it is due)."""
         now = datetime.now(UTC)
         due = now - self.markets_fetched_at >= self.settings.refresh_markets_every
         refreshed = due and (not hot_only or not self.markets)
@@ -198,42 +207,48 @@ class Scanner:
         counts: dict[str, int] = {}
         for m in markets:
             counts[m.venue] = counts.get(m.venue, 0) + 1
-
         pairs = pair_markets(markets, self.book)
-        anchor = next((v for v in self.venues if v.name == self.settings.anchor), None)
-        if self._anchored and anchor is not None:
+        if self._anchor is not None:
             # volumes from the previous scan; they change slowly, so all venues can be priced
             # at once instead of waiting for the anchor first
-            pairs = self._anchor_pairs(pairs, getattr(anchor, "matched", {}))
+            pairs = self._anchor_pairs(pairs, getattr(self._anchor, "matched", {}))
         if hot_only:
             soon = now + self.settings.hot_window
             pairs = [(a, b) for a, b in pairs if a.event.starts_at <= soon]
+        return Prepared(now, markets, pairs, counts, refreshed)
 
-        seconds: dict[str, float] = {}
+    @property
+    def _anchor(self) -> Venue | None:
+        if not self._anchored:
+            return None
+        return next((v for v in self.venues if v.name == self.settings.anchor), None)
 
-        async def prices(venue: Venue) -> list[Quote]:
-            ids = sorted({m.venue_market_id for p in pairs for m in p if m.venue == venue.name})
-            started = time.monotonic()
-            quotes = await venue.get_quotes(ids) if ids else []
-            seconds[venue.name] = time.monotonic() - started
-            return quotes
+    def ids_for(self, venue: str, pairs: list[tuple[VenueMarket, VenueMarket]]) -> list[str]:
+        """Market ids to price on one venue, games kicking off soonest first."""
+        markets = {m.venue_market_id: m for p in pairs for m in p if m.venue == venue}
+        return sorted(markets, key=lambda i: (markets[i].event.starts_at, i))
 
-        # all venues at the same time: faster, and the legs' prices are closer in time
-        results = await asyncio.gather(*(prices(v) for v in self.venues))
-        quotes = [q for batch in results for q in batch]
+    def finish(
+        self,
+        prep: Prepared,
+        quotes: list[Quote],
+        hot_only: bool = False,
+        seconds: dict[str, float] | None = None,
+        ts: datetime | None = None,
+    ) -> ScanResult:
+        """Find opportunities in prep's pairs with these quotes."""
+        pairs, markets = prep.pairs, prep.markets
         skipped: dict[str, int] = {}
         for venue in self.venues:
             if getattr(venue, "skipped_batches", 0):
                 skipped[venue.name] = venue.skipped_batches  # type: ignore[attr-defined]
-
-        if self._anchored and anchor is not None:
-            pairs = self._anchor_pairs(pairs, getattr(anchor, "matched", {}))  # fresh volumes
+        if self._anchor is not None:
+            pairs = self._anchor_pairs(pairs, getattr(self._anchor, "matched", {}))  # fresh
             markets = list({id(m): m for p in pairs for m in p}.values())
         games = {(a.event.home, a.event.away, a.event.starts_at) for a, _ in pairs}
         by_rules = {
             (a.event.home, a.event.away, a.event.starts_at) for a, _ in pair_markets(markets)
         }
-
         s = self.settings
         found = scan(
             markets,
@@ -244,14 +259,31 @@ class Scanner:
             known=self.book,
         )
         return ScanResult(
-            ts=now,
-            market_counts=counts,
+            ts=ts or prep.now,
+            market_counts=prep.counts,
             paired_markets=len(pairs),
             paired_games=len(games),
             learned_games=len(games - by_rules),
             opportunities=found,
-            ai=self._ai if refreshed else None,
+            ai=self._ai if prep.refreshed else None,
             skipped_batches=skipped,
             hot_only=hot_only,
-            seconds=seconds,
+            seconds=seconds or {},
         )
+
+    async def run_once(self, hot_only: bool = False) -> ScanResult:
+        """One scan. hot_only: just the games kicking off within settings.hot_window."""
+        prep = await self.prepare(hot_only)
+        seconds: dict[str, float] = {}
+
+        async def prices(venue: Venue) -> list[Quote]:
+            ids = self.ids_for(venue.name, prep.pairs)
+            started = time.monotonic()
+            quotes = await venue.get_quotes(ids) if ids else []
+            seconds[venue.name] = time.monotonic() - started
+            return quotes
+
+        # all venues at the same time: faster, and the legs' prices are closer in time
+        results = await asyncio.gather(*(prices(v) for v in self.venues))
+        quotes = [q for batch in results for q in batch]
+        return self.finish(prep, quotes, hot_only, seconds)
