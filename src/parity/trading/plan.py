@@ -3,7 +3,7 @@
 Profit is recomputed from the rounded stakes, outcome by outcome, after commission.
 """
 
-from collections.abc import Mapping
+from collections.abc import Callable, Mapping
 from dataclasses import dataclass
 from decimal import ROUND_DOWN, Decimal
 
@@ -13,6 +13,8 @@ from parity.trading.orders import OrderRequest
 
 CENT = Decimal("0.01")
 ONE = Decimal(1)
+# (venue, quoted odds, side) -> the worst odds the order may fill at
+Limit = Callable[[str, Decimal, str], Decimal]
 BASE = {"over": "over", "under": "over", "home": "home", "away": "home"}
 
 
@@ -59,6 +61,13 @@ def outcome_pnl(
     return {k: v.quantize(CENT) for k, v in totals.items()}
 
 
+def _at_limit(leg: Leg, limit: Limit | None) -> Leg:
+    if limit is None:
+        return leg
+    odds = limit(leg.venue, leg.odds, leg.side)
+    return Leg(leg.venue, leg.venue_market_id, leg.selection, leg.side, odds, leg.size)
+
+
 def _order(leg: Leg, stake: Decimal) -> OrderRequest:
     return OrderRequest(leg.venue, leg.venue_market_id, leg.selection, leg.side, leg.odds, stake)
 
@@ -68,14 +77,16 @@ def plan_orders(
     budget: Decimal,
     commission: Mapping[str, Decimal],
     min_stake: Decimal = Decimal("0.01"),
+    limit: Limit | None = None,
 ) -> Plan | None:
     """Stakes for each leg using at most `budget` of outlay; None if not worth placing.
 
     Also capped by the top-of-book size on each leg and by the depth walk, if known.
+    `limit` turns quoted odds into the worst each order may fill at; stakes and profit use those.
     """
     if o.depth is not None and o.depth.outlay > 0:
         budget = min(budget, o.depth.outlay)
-    a, b = o.legs
+    a, b = (_at_limit(leg, limit) for leg in o.legs)
     ca, cb = commission.get(a.venue, Decimal(0)), commission.get(b.venue, Decimal(0))
     if o.kind == "back_back":
         ea, eb = effective_back_odds(a.odds, ca), effective_back_odds(b.odds, cb)

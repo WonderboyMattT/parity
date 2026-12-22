@@ -31,6 +31,7 @@ from parity.venues.smarkets import SmarketsAdapter
 
 SCALE = Decimal(10000)
 CENT = Decimal("0.01")
+TICK_EPSILON = Decimal("1e-9")
 
 
 def _ms(start: float) -> float:
@@ -60,11 +61,22 @@ def smarkets_price(odds: Decimal, side: str) -> int:
 
     Odds 3.51 could have come from 2849 or 2850, so back (buy, pay at most) gets floor + 1 and
     lay (sell, receive at least) gets ceil - 1. The exchange still fills at the best price.
+    Odds that already sit on a tick (as worst_odds returns) get no extra slack.
     """
     exact = SCALE / odds
+    tick = exact.to_integral_value()
+    if abs(exact - tick) < TICK_EPSILON:
+        return int(tick)
     if side == "back":
         return int(exact.to_integral_value(ROUND_FLOOR)) + 1
     return int(exact.to_integral_value(ROUND_CEILING)) - 1
+
+
+def worst_odds(venue: str, odds: Decimal, side: str) -> Decimal:
+    """The worst odds an order at these quoted odds may fill at: what plans must assume."""
+    if venue == "smarkets":
+        return SCALE / smarkets_price(odds, side)
+    return odds
 
 
 def smarkets_quantity(stake: Decimal, price: int) -> int:

@@ -39,8 +39,8 @@ def order_venues(settings: Settings, scanner: Scanner, mode: str) -> dict[str, O
     out: dict[str, OrderVenue] = {}
     for name in settings.trading_venue_set():
         book = books.get(name)
-        if book is None:
-            raise SystemExit(f"{name} is in TRADING_VENUES but not in VENUES")
+        if book is None:  # with_trading_venues() adds them, so only if VENUES was bypassed
+            raise SystemExit(f"{name} is in TRADING_VENUES but not being scanned")
         if mode == "paper":
             out[name] = PaperVenue(book)
         elif name == "smarkets":
@@ -64,6 +64,14 @@ def order_venues(settings: Settings, scanner: Scanner, mode: str) -> dict[str, O
         else:
             raise SystemExit(f"no live order placement for {name} yet")
     return out
+
+
+def with_trading_venues(settings: Settings) -> list[str]:
+    """Add any TRADING_VENUES missing from VENUES so they get scanned; returns those added."""
+    scanned = [v.strip().lower() for v in settings.venues.split(",") if v.strip()]
+    added = sorted(settings.trading_venue_set() - set(scanned))
+    settings.venues = ",".join(scanned + added)
+    return added
 
 
 def show_plan(plan: Plan) -> str:
@@ -105,6 +113,9 @@ async def main(interval: int, strategy: str | None) -> None:
     strategy = strategy or settings.trading_strategy
     if strategy not in STRATEGIES:
         raise SystemExit(f"strategy must be one of {STRATEGIES}")
+    added = with_trading_venues(settings)
+    if added:
+        print(f"also scanning {', '.join(added)} (in TRADING_VENUES, not in VENUES)")
     scanner = build_scanner(settings)
     rails = Rails(
         mode=mode,

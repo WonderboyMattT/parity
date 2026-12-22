@@ -4,8 +4,8 @@ Separate from scanning: the venue adapters stay read-only, and order code lives 
 Stages: **paper**, then **small live stakes with a yes per arb**. Live runs only on Matt's machine.
 
 ## Run it
-1. `.env`: `TRADING_MODE=paper` (default `off` refuses to start). Keep `VENUES` including
-   smarkets and matchbook.
+1. `.env`: `TRADING_MODE=paper` (default `off` refuses to start). Any `TRADING_VENUES` missing
+   from `VENUES` are added to the scan automatically.
 2. `uv run python scripts/trade.py` (or `trade.py 20 sequential`).
 3. Results: tables `executions`, `orders`, `skips` in `data/parity.db`.
 
@@ -33,7 +33,9 @@ Exposed positions are not chased or hedged automatically yet.
 
 ## Venue notes
 - Smarkets: native `immediate_or_cancel`. Price in basis points with one tick of slack
-  (the read adapter rounds odds to 2dp). Quantity is payout in 1/10000 GBP.
+  (the read adapter rounds odds to 2dp). Plans, the y/N prompt and the min-profit rail use
+  that worst tick (`live.worst_odds`), so the profit shown is the floor. Quantity is payout
+  in 1/10000 GBP.
 - Matchbook: no native fill-or-kill used; the offer is submitted and its remainder cancelled
   at once, then the final state is read from the cancel response.
 - Both request formats come from public clients, not a live test yet: `order_speed.py` is that test.

@@ -10,6 +10,7 @@ from decimal import Decimal
 from parity.core.scanner import Opportunity
 from parity.runner import Scanner
 from parity.trading.executor import Execution, execute
+from parity.trading.live import worst_odds
 from parity.trading.log import TradeLog
 from parity.trading.orders import OrderVenue
 from parity.trading.plan import Plan, plan_orders
@@ -59,7 +60,7 @@ class Trader:
             return None
         spent = self.log.spent_today(self.rails.mode)
         budget = self.rails.budget(spent)
-        plan = plan_orders(fresh, budget, self.commission(), self.min_stake)
+        plan = plan_orders(fresh, budget, self.commission(), self.min_stake, worst_odds)
         if plan is None:
             self._skip(o, f"no profitable stakes within £{budget} budget")
             return None

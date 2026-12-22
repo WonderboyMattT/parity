@@ -180,7 +180,8 @@ async def test_trader_paper_end_to_end(tmp_path) -> None:  # type: ignore[no-unt
     trader = Trader(FakeScanner(), rails, vs, log)  # type: ignore[arg-type]
     ex = await trader.handle(o)
     assert ex is not None and ex.status == "hedged"
-    assert log.spent_today("paper") == D("10.00")
+    # Smarkets leg planned at its worst tick (2.0999...), so penny rounding lands on 9.99
+    assert log.spent_today("paper") == ex.plan.outlay == D("9.99")
     assert await trader.handle(o) is None  # cooldown: same arb not hit twice
     assert [v for v, n, _, _ in log.latency()] == ["matchbook", "smarkets"]
 

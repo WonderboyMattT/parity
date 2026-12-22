@@ -119,3 +119,13 @@ def test_outcome_pnl_one_leg_only_shows_exposure() -> None:
     orders = [OrderRequest("smarkets", "s1", "over", "back", D("2.0"), D("5"))]
     pnl = outcome_pnl(orders, NO_COMMISSION)
     assert pnl == {"over wins": D("5.00"), "over loses": D("-5.00")}
+
+
+def test_limit_odds_feed_the_profit() -> None:
+    def worse(venue: str, odds: D, side: str) -> D:
+        return odds - D("0.05") if side == "back" else odds + D("0.05")
+
+    plan = plan_orders(back_back("2.1", "2.1"), D("10"), NO_COMMISSION, limit=worse)
+    assert plan is not None
+    assert [o.odds for o in plan.orders] == [D("2.05"), D("2.05")]
+    assert plan.profit == D("0.25")  # 5 x 2.05 - 10, not the 0.50 the quotes showed

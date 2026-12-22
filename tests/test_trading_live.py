@@ -11,6 +11,7 @@ from parity.trading.live import (
     smarkets_body,
     smarkets_price,
     smarkets_quantity,
+    worst_odds,
 )
 from parity.trading.orders import OrderRequest
 
@@ -19,8 +20,19 @@ def test_smarkets_price_gives_one_tick_of_slack() -> None:
     # 3.51 is what the read adapter shows for 2849 and 2850 alike
     assert smarkets_price(D("3.51"), "back") == 2850
     assert smarkets_price(D("3.50"), "lay") == 2857
-    assert smarkets_price(D("2.00"), "back") == 5001
-    assert smarkets_price(D("2.00"), "lay") == 4999
+
+
+def test_smarkets_exact_tick_gets_no_slack() -> None:
+    assert smarkets_price(D("2.00"), "back") == 5000
+    assert smarkets_price(D(10000) / D(2850), "back") == 2850  # already a tick: idempotent
+
+
+def test_worst_odds_is_what_the_limit_allows() -> None:
+    # back 3.51 may fill at 2850 bps = 3.5088 odds
+    assert worst_odds("smarkets", D("3.51"), "back") == D(10000) / D(2850)
+    assert worst_odds("smarkets", D("3.50"), "lay") == D(10000) / D(2857)
+    assert smarkets_price(worst_odds("smarkets", D("3.51"), "back"), "back") == 2850
+    assert worst_odds("matchbook", D("3.51"), "back") == D("3.51")
 
 
 def test_smarkets_quantity_is_payout_units() -> None:

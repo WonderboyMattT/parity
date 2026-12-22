@@ -15,7 +15,7 @@ import sys
 from decimal import Decimal
 
 from scan import build_scanner
-from trade import order_venues
+from trade import order_venues, with_trading_venues
 
 from parity.config import Settings
 from parity.trading.orders import OrderRequest
@@ -27,6 +27,7 @@ async def main(rounds: int) -> None:
     settings = Settings()
     if settings.trading_mode.strip().lower() != "live":
         raise SystemExit("set TRADING_MODE=live in .env first (these are real orders)")
+    with_trading_venues(settings)
     scanner = build_scanner(settings)
     await scanner.refresh_markets()
     venues = order_venues(settings, scanner, "live")
