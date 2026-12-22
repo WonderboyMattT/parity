@@ -66,7 +66,7 @@ def scorecard(db: sqlite3.Connection) -> None:
         monthly = per_day * 30 - MATCHBOOK_PER_MONTH
         line_ = (
             f"  {label}: {len(gaps)} gaps, £{profit:.2f} (£{per_day:.2f}/day),"
-            f" monthly pace £{monthly:+.0f}"
+            f" monthly pace {'-' if monthly < 0 else '+'}£{abs(monthly):.0f}"
         )
         if staked and profit:
             ret = profit / staked
