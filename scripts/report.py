@@ -92,13 +92,20 @@ def scorecard(db: sqlite3.Connection) -> None:
         " AND profit_after IS NOT NULL",
         (SCORE_DELAY,),
     ).fetchall()
-    days = {r[0][:10] for r in db.execute("SELECT ts FROM scans").fetchall()}
+    # only days since rechecks began: gaps can't have been counted before then
+    first = db.execute("SELECT MIN(found_at) FROM paper WHERE delay = ?", (SCORE_DELAY,))
+    since = first.fetchone()[0]
+    days = (
+        {r[0][:10] for r in db.execute("SELECT ts FROM scans WHERE ts >= ?", (since,))}
+        if since
+        else set()
+    )
     need = TARGET_PER_MONTH + MATCHBOOK_PER_MONTH
     print(
         f"scorecard: target £{TARGET_PER_MONTH:.0f}/month after £{MATCHBOOK_PER_MONTH:.0f}"
         f" Matchbook data, from gaps still there after {SCORE_DELAY:.0f}s"
     )
-    print(f"  based on {len(days)} days of scanning")
+    print(f"  based on {len(days)} days of scanning with rechecks (since {(since or '-')[:10]})")
     groups: dict[str, dict[tuple[str, ...], tuple[float, float]]] = {
         "Smarkets v Matchbook": {},
         "with a Betfair leg (delayed prices)": {},
