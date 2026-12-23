@@ -51,10 +51,12 @@ class Pace:
     slice_size: int = 200  # markets per request round before near-kick-off games again
 
 
-# Matchbook bills every request, so it goes slower; Smarkets is slow by itself.
+# Matchbook bills every request, so it goes slower. Smarkets rate-limits: going round
+# nonstop got "slow down" replies ~18 times every 5 minutes, which stalled near-kick-off
+# refreshes for 45-65s, so it now rests between full passes.
 PACES = {
     "betfair": Pace(hot_every=5, full_every=30),
-    "smarkets": Pace(hot_every=5, full_every=0),
+    "smarkets": Pace(hot_every=10, full_every=90, slice_size=100),
     "matchbook": Pace(hot_every=15, full_every=120),
 }
 DEFAULT_PACE = Pace(hot_every=10, full_every=60)

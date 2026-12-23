@@ -32,6 +32,10 @@ MAX_AGE = timedelta(seconds=90)  # older prices are left out of comparisons
 # an arb with a leg older than this is priced again before it counts: an old price on
 # one venue against a fresh one on another is the usual false arb
 CONFIRM_OLDER_THAN = 10.0
+# the same arb flickering on and off is reported again only after this long, or if its
+# profit has moved by more than REPORT_MOVE points
+REPORT_AGAIN_AFTER = 1800.0
+REPORT_MOVE = Decimal("0.25")
 
 
 def arb_key(o: Opportunity) -> tuple[object, ...]:
@@ -87,6 +91,7 @@ async def main() -> None:
     pending: set[asyncio.Task[None]] = set()
     live: set[tuple[object, ...]] = set()  # arbs on the board at the last check
     dropped = 0  # arbs from an old price that were gone when priced again
+    reported: dict[tuple[object, ...], tuple[float, Decimal]] = {}  # key -> (when, pct)
 
     async def report(o: Opportunity, found_at: datetime, note: str) -> None:
         print(f"{datetime.now():%H:%M:%S}  ARB {describe(o)}  [{note}]")
@@ -122,9 +127,21 @@ async def main() -> None:
             print(f"{datetime.now():%H:%M:%S}  check failed: {short_error(exc)}")
             continue
         keys = {arb_key(o): o for o in result.arbs}
-        new = [o for k, o in keys.items() if k not in live]
-        live = set(keys)
         t = loop.time()
+        new = []
+        for k, o in keys.items():
+            if k in live:
+                continue
+            last = reported.get(k)
+            if (
+                last
+                and t - last[0] < REPORT_AGAIN_AFTER
+                and abs(o.profit_pct - last[1]) <= REPORT_MOVE
+            ):
+                continue  # the same arb back after a flicker: already reported
+            reported[k] = (t, o.profit_pct)
+            new.append(o)
+        live = set(keys)
         if new or t - last_record >= RECORD_EVERY:
             store.record(result)
             last_record = t
@@ -145,6 +162,7 @@ async def main() -> None:
                 err = f", {st.errors} errors (last: {st.last_error})" if st.errors else ""
                 gap = f", slowest near kick-off refresh {st.worst_hot_gap:.0f}s" if hot else ""
                 st.worst_hot_gap = 0.0
+                st.errors, st.last_error = 0, ""  # each status line covers its own 5 minutes
                 venue = next(v for v in scanner.venues if v.name == name)
                 waits = getattr(venue, "rate_limited", 0)
                 if waits:
