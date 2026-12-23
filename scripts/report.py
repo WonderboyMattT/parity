@@ -40,18 +40,23 @@ def commission_what_if(db: sqlite3.Connection, settings: Settings) -> None:
         "smarkets": SmarketsAdapter.commission,
         "matchbook": settings.matchbook_commission,
     }
+    # The same line is logged on every scan, usually at the same odds: collapse those
+    # repeats in SQL rather than parsing every row in Python (which was slow).
     rows = db.execute(
         "SELECT home, away, starts_at, COALESCE(market_type, ''), line, kind,"
-        " CAST(profit_pct AS REAL), legs FROM opportunities"
+        " MAX(CAST(profit_pct AS REAL)),"
+        " json_extract(legs, '$[0].venue'), json_extract(legs, '$[0].odds'),"
+        " json_extract(legs, '$[1].venue'), json_extract(legs, '$[1].odds')"
+        " FROM opportunities"
         " WHERE legs LIKE '%\"betfair\"%' AND COALESCE(stale, '') = ''"
+        " GROUP BY 1, 2, 3, 4, 5, 6, 8, 9, 10, 11"
     ).fetchall()
     before: dict[tuple[str, ...], float] = {}
     after: dict[tuple[str, ...], float] = {}
-    for home, away, starts, mtype, line, kind, pct, legs in rows:
-        parsed = json.loads(legs)
+    for home, away, starts, mtype, line, kind, pct, v1, o1, v2, o2 in rows:
         try:
-            odds = [(Decimal(x["odds"]), rates[x["venue"]]) for x in parsed]
-        except (KeyError, ArithmeticError):
+            odds = [(Decimal(o1), rates[v1]), (Decimal(o2), rates[v2])]
+        except (KeyError, ArithmeticError, TypeError):
             continue
         if kind == "back_back":
             new = back_back_margin(odds)
