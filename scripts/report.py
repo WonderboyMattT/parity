@@ -122,15 +122,20 @@ def betfair_checks(db: sqlite3.Connection) -> None:
 def scorecard(db: sqlite3.Connection) -> None:
     """Progress against the monthly target, from gaps that survived the recheck.
 
-    Each game/market/line counts once, at its best rechecked profit. Arbs with a Betfair
+    Each game/market/line counts once. A gap is valued at the lower of its profit when
+    found and when rechecked: a gap that *grows* on recheck usually means one price froze
+    (Betfair's delayed key) while the other venue moved, not a bigger opportunity. Rechecks
+    above the 5% plausibility cap are left out for the same reason. Arbs with a Betfair
     leg are shown apart: Betfair prices are delayed until the live key.
     """
     rows = db.execute(
         "SELECT found_at, home, away, starts_at, COALESCE(market_type, ''), line, venues,"
-        " CAST(pct_after AS REAL), CAST(profit_after AS REAL), COALESCE(stale, '')"
+        " MIN(CAST(pct_after AS REAL), CAST(pct_found AS REAL)),"
+        " MIN(CAST(profit_after AS REAL), COALESCE(CAST(profit_found AS REAL), 1e9)),"
+        " COALESCE(stale, '')"
         " FROM paper WHERE delay = ? AND CAST(pct_after AS REAL) > 0"
-        " AND profit_after IS NOT NULL",
-        (SCORE_DELAY,),
+        " AND CAST(pct_after AS REAL) <= ? AND profit_after IS NOT NULL",
+        (SCORE_DELAY, float(MAX_PLAUSIBLE_PCT)),
     ).fetchall()
     # only days since rechecks began: gaps can't have been counted before then
     first = db.execute("SELECT MIN(found_at) FROM paper WHERE delay = ?", (SCORE_DELAY,))
