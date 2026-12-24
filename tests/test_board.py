@@ -4,7 +4,7 @@ from decimal import Decimal as D
 
 from test_runner import FakeVenue, scanner
 
-from parity.board import Pace, Plan, PriceBoard, WorkerStats, venue_worker
+from parity.board import Pace, Plan, PriceBoard, Tier, WorkerStats, venue_worker
 from parity.core.models import Quote
 
 
@@ -43,7 +43,7 @@ async def test_workers_fill_board_and_checker_finds_arb() -> None:
     plan, board = Plan(), PriceBoard()
     plan.set(s, await s.prepare())
     assert plan.ids == {"betfair": ["b1"], "smarkets": ["s1"]}
-    pace = Pace(hot_every=0, full_every=0)
+    pace = Pace((Tier(timedelta(minutes=30), 0, 100),), full_every=0)
     tasks = [
         asyncio.create_task(venue_worker(v, plan, board, WorkerStats(), pace, idle=0.01))
         for v in (a, b)
@@ -69,7 +69,7 @@ async def test_slow_venue_does_not_hold_up_fast_one() -> None:
     s = scanner([a, b])
     plan, board = Plan(), PriceBoard()
     plan.set(s, await s.prepare())
-    pace = Pace(hot_every=0, full_every=0)
+    pace = Pace((Tier(timedelta(minutes=30), 0, 100),), full_every=0)
     tasks = [
         asyncio.create_task(venue_worker(v, plan, board, WorkerStats(), pace, idle=0.01))
         for v in (a, b)
@@ -92,7 +92,42 @@ async def test_worker_survives_errors() -> None:
     a.get_quotes = broken  # type: ignore[method-assign]
     plan, board, stats = Plan(), PriceBoard(), WorkerStats()
     plan.set(s, await s.prepare())
-    task = asyncio.create_task(venue_worker(a, plan, board, stats, Pace(0, 0), idle=0.01))
+    task = asyncio.create_task(
+        venue_worker(
+            a,
+            plan,
+            board,
+            stats,
+            Pace((Tier(timedelta(minutes=30), 0, 100),), full_every=0),
+            idle=0.01,
+        )
+    )
     await asyncio.sleep(0.05)
     task.cancel()
     assert stats.errors == 1 and "network blip" in stats.last_error
+
+
+async def test_tiers_put_soonest_games_first_and_respect_caps() -> None:
+    from parity.core.models import VenueMarket
+
+    a = FakeVenue("betfair", "b1", over="1.9", under="1.9")
+    b = FakeVenue("smarkets", "s1", over="1.9", under="1.9")
+    s = scanner([a, b])
+    prep = await s.prepare()
+    soon = datetime.now(UTC) + timedelta(minutes=10)
+    prep.pairs = [
+        tuple(
+            VenueMarket(
+                **{**m.model_dump(), "event": m.event.model_copy(update={"starts_at": soon})}
+            )
+            for m in p
+        )  # type: ignore[misc]
+        for p in prep.pairs
+    ]
+    plan = Plan()
+    near = Pace((Tier(timedelta(minutes=30), 1, 100), Tier(timedelta(hours=2), 5, 100)), 60)
+    plan.set(s, prep, {"betfair": near, "smarkets": near})
+    assert plan.tiers["betfair"] == [["b1"], []]
+    capped = Pace((Tier(timedelta(minutes=30), 1, 0), Tier(timedelta(hours=2), 5, 100)), 60)
+    plan.set(s, prep, {"betfair": capped, "smarkets": capped})
+    assert plan.tiers["betfair"] == [[], ["b1"]]  # over the cap: drops to the next tier

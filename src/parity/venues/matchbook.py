@@ -105,6 +105,7 @@ class MatchbookAdapter(VenueAdapter):
         pause: float = PAUSE_BETWEEN_REQUESTS,
         sports: tuple[str, ...] = ("football",),
     ) -> None:
+        self.requests = 0
         self._http = http
         self._sports = tuple(x for x in sports if x in SPORTS) or ("football",)
         self._username = username
@@ -153,6 +154,7 @@ class MatchbookAdapter(VenueAdapter):
             if self._token is None:
                 await self._login()
             try:
+                self.requests += 1  # Matchbook bills per request: live.py shows the rate
                 response = await self._http.get(
                     path, params=params, headers={"session-token": self._token or ""}
                 )

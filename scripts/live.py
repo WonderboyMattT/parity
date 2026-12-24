@@ -200,7 +200,14 @@ async def main() -> None:
             parts = []
             for name, st in stats.items():
                 hot = len(plan.hot.get(name, []))
-                lap = f"full list {st.seconds:.0f}s" if st.rounds else "first pass running"
+                tiers = plan.tiers.get(name, [])
+                pace = PACES.get(name, DEFAULT_PACE)
+                fast = ", ".join(
+                    f"{len(ids)} within {tier.within.total_seconds() / 60:.0f} min"
+                    f" every {tier.every:.0f}s"
+                    for tier, ids in zip(pace.tiers, tiers, strict=False)
+                )
+                lap = f"rest every {st.seconds:.0f}s" if st.rounds else "first pass running"
                 err = f", {st.errors} errors (last: {st.last_error})" if st.errors else ""
                 gap = f", slowest near kick-off refresh {st.worst_hot_gap:.0f}s" if hot else ""
                 st.worst_hot_gap = 0.0
@@ -210,7 +217,12 @@ async def main() -> None:
                 if waits:
                     gap += f", told to slow down {waits} times"
                     venue.rate_limited = 0  # type: ignore[attr-defined]
-                parts.append(f"{name} {lap}, {hot} near kick-off{gap}{err}")
+                requests = getattr(venue, "requests", None)
+                if requests is not None:
+                    month = requests * (30 * 24 * 3600 / STATUS_EVERY)
+                    gap += f", {requests} requests (about {month / 1e6:.2f}M a month at this rate)"
+                    venue.requests = 0  # type: ignore[attr-defined]
+                parts.append(f"{name}: {fast}; {lap}{gap}{err}")
             best = result.best
             best_txt = f"best {best.profit_pct:+.2f}%" if best else "no prices yet"
             old = f", {dropped} from old prices gone when rechecked" if dropped else ""

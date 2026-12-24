@@ -40,26 +40,38 @@ class PriceBoard:
 
 
 @dataclass(frozen=True)
-class Pace:
-    """How often a venue's worker prices games near kick-off, and everything else.
+class Tier:
+    """Markets kicking off within `within` are repriced every `every` seconds.
 
-    full_every 0 means go round the full list continuously.
+    cap: at most this many markets (soonest first) get this rate; the rest drop to the
+    next tier, so a busy evening can't push a venue over its request limits.
     """
 
-    hot_every: float
+    within: timedelta
+    every: float
+    cap: int
+
+
+@dataclass(frozen=True)
+class Pace:
+    """Fast tiers for games about to start; everything else in slices, one full pass at
+    most every full_every seconds (0 = continuously)."""
+
+    tiers: tuple[Tier, ...]
     full_every: float
-    slice_size: int = 200  # markets per request round before near-kick-off games again
+    slice_size: int = 200  # markets per request round in the slow pass
 
 
-# Matchbook bills every request, so it goes slower. Smarkets rate-limits: going round
-# nonstop got "slow down" replies ~18 times every 5 minutes, which stalled near-kick-off
-# refreshes for 45-65s, so it now rests between full passes.
+M30, H2 = timedelta(minutes=30), timedelta(hours=2)
+# Quiet through the day, busy near kick-off. Smarkets rate-limits (5 s near kick-off
+# alongside nonstop full passes drew ~18 "slow down" replies every 5 minutes) and
+# Matchbook bills requests, so far-off games get one pass every 5 minutes there.
 PACES = {
-    "betfair": Pace(hot_every=5, full_every=30),
-    "smarkets": Pace(hot_every=10, full_every=90, slice_size=100),
-    "matchbook": Pace(hot_every=15, full_every=120),
+    "betfair": Pace((Tier(M30, 3, 120), Tier(H2, 10, 400)), full_every=60),
+    "smarkets": Pace((Tier(M30, 5, 100), Tier(H2, 20, 300)), full_every=300, slice_size=100),
+    "matchbook": Pace((Tier(M30, 6, 150), Tier(H2, 30, 600)), full_every=300),
 }
-DEFAULT_PACE = Pace(hot_every=10, full_every=60)
+DEFAULT_PACE = Pace((Tier(M30, 10, 100), Tier(H2, 30, 400)), full_every=120)
 
 
 @dataclass
@@ -68,15 +80,30 @@ class Plan:
 
     prep: Prepared | None = None
     ids: dict[str, list[str]] = field(default_factory=dict)  # venue -> all ids
-    hot: dict[str, list[str]] = field(default_factory=dict)  # venue -> near kick-off ids
+    tiers: dict[str, list[list[str]]] = field(default_factory=dict)  # venue -> ids per tier
 
-    def set(self, scanner: Scanner, prep: Prepared) -> None:
-        soon = prep.now + scanner.settings.hot_window
-        hot_pairs = [(a, b) for a, b in prep.pairs if a.event.starts_at <= soon]
+    @property
+    def hot(self) -> dict[str, list[str]]:
+        """The fastest tier's markets, per venue."""
+        return {v: t[0] if t else [] for v, t in self.tiers.items()}
+
+    def set(self, scanner: Scanner, prep: Prepared, paces: dict[str, Pace] | None = None) -> None:
+        paces = PACES if paces is None else paces
+        starts = {(m.venue, m.venue_market_id): m.event.starts_at for p in prep.pairs for m in p}
         self.prep = prep
         for v in scanner.venues:
-            self.ids[v.name] = scanner.ids_for(v.name, prep.pairs)
-            self.hot[v.name] = scanner.ids_for(v.name, hot_pairs)
+            ids = scanner.ids_for(v.name, prep.pairs)  # soonest kick-off first
+            self.ids[v.name] = ids
+            pace = paces.get(v.name, DEFAULT_PACE)
+            rest = list(ids)
+            tiers = []
+            for tier in pace.tiers:
+                soon = [i for i in rest if starts[(v.name, i)] <= prep.now + tier.within]
+                taken = soon[: tier.cap]
+                tiers.append(taken)
+                chosen = set(taken)
+                rest = [i for i in rest if i not in chosen]
+            self.tiers[v.name] = tiers
 
 
 @dataclass
@@ -96,35 +123,40 @@ async def venue_worker(
     pace: Pace,
     idle: float = 0.5,
 ) -> None:
-    """Price one venue forever: near-kick-off games every hot_every seconds, the rest in
-    slices, going round the full list at most every full_every seconds."""
-    last_hot = last_full = float("-inf")
+    """Price one venue forever: each tier at its own rate, nearest kick-offs first, and
+    everything else in slices, one full pass at most every full_every seconds."""
+    last = [float("-inf")] * len(pace.tiers)
+    last_full = float("-inf")
     cursor = 0
     pass_started = time.monotonic()
     while True:
-        now = time.monotonic()
-        hot = plan.hot.get(venue.name, [])
-        hot_set = set(hot)
-        rest = [i for i in plan.ids.get(venue.name, []) if i not in hot_set]
+        tiers = plan.tiers.get(venue.name, [])
+        fast = {i for t in tiers for i in t}
+        rest = [i for i in plan.ids.get(venue.name, []) if i not in fast]
         try:
-            if hot and now - last_hot >= pace.hot_every:
-                board.update(venue.name, hot, await venue.get_quotes(hot))
+            for n, tier in enumerate(pace.tiers):
+                ids = tiers[n] if n < len(tiers) else []
+                if not ids or time.monotonic() - last[n] < tier.every:
+                    continue
+                board.update(venue.name, ids, await venue.get_quotes(ids))
                 done = time.monotonic()
-                if last_hot != float("-inf"):
-                    stats.worst_hot_gap = max(stats.worst_hot_gap, done - last_hot)
-                last_hot = done
-            if rest and time.monotonic() - last_full >= pace.full_every:
-                if cursor >= len(rest):
-                    cursor = 0
-                chunk = rest[cursor : cursor + pace.slice_size]
-                board.update(venue.name, chunk, await venue.get_quotes(chunk))
-                cursor += len(chunk)
-                if cursor >= len(rest):  # finished a pass over everything
-                    stats.rounds += 1
-                    stats.seconds = time.monotonic() - pass_started
-                    pass_started = time.monotonic()
-                    last_full = time.monotonic()
-                    cursor = 0
+                if n == 0 and last[n] != float("-inf"):
+                    stats.worst_hot_gap = max(stats.worst_hot_gap, done - last[n])
+                last[n] = done
+                break  # back to the top: the fastest tier comes first again
+            else:
+                if rest and time.monotonic() - last_full >= pace.full_every:
+                    if cursor >= len(rest):
+                        cursor = 0
+                    chunk = rest[cursor : cursor + pace.slice_size]
+                    board.update(venue.name, chunk, await venue.get_quotes(chunk))
+                    cursor += len(chunk)
+                    if cursor >= len(rest):  # finished a pass over everything
+                        stats.rounds += 1
+                        stats.seconds = time.monotonic() - pass_started
+                        pass_started = time.monotonic()
+                        last_full = time.monotonic()
+                        cursor = 0
         except Exception as exc:  # keep going through network blips
             stats.errors += 1
             stats.last_error = f"{type(exc).__name__}: {str(exc)[:120]}"
