@@ -55,6 +55,23 @@ CREATE TABLE IF NOT EXISTS paper (
     profit_found TEXT,
     profit_after TEXT
 );
+CREATE TABLE IF NOT EXISTS betfair_checks (
+    id INTEGER PRIMARY KEY,
+    found_at TEXT NOT NULL,
+    home TEXT NOT NULL,
+    away TEXT NOT NULL,
+    starts_at TEXT NOT NULL,
+    market_type TEXT NOT NULL,
+    line TEXT,
+    kind TEXT NOT NULL,
+    venues TEXT NOT NULL,
+    pct_found TEXT NOT NULL,
+    outlay_found TEXT,
+    stale TEXT,
+    verdict TEXT NOT NULL,
+    pct_real TEXT,
+    decidable INTEGER NOT NULL
+);
 """
 
 
@@ -78,6 +95,33 @@ class Store:
         if "stale" not in paper_cols:
             self._db.execute("ALTER TABLE paper ADD COLUMN stale TEXT")
         self._db.commit()
+
+    def record_betfair_check(
+        self, found: Opportunity, found_at: datetime, verdict: str, pct: Any, decidable: int
+    ) -> None:
+        """Log what the delayed key later showed about a gap with a Betfair leg."""
+        with self._db:
+            self._db.execute(
+                "INSERT INTO betfair_checks (found_at, home, away, starts_at, market_type,"
+                " line, kind, venues, pct_found, outlay_found, stale, verdict, pct_real,"
+                " decidable) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                (
+                    found_at.isoformat(),
+                    found.event.home,
+                    found.event.away,
+                    found.event.starts_at.isoformat(),
+                    found.market_type,
+                    None if found.line is None else str(found.line),
+                    found.kind,
+                    ",".join(leg.venue for leg in found.legs),
+                    f"{found.profit_pct:.4f}",
+                    None if found.depth is None else f"{found.depth.outlay:.2f}",
+                    found.stale,
+                    verdict,
+                    None if pct is None else f"{pct:.4f}",
+                    decidable,
+                ),
+            )
 
     def record_paper(
         self,

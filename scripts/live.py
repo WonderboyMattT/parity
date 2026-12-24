@@ -21,6 +21,7 @@ from parity.alerts import Alerter
 from parity.board import DEFAULT_PACE, PACES, Plan, PriceBoard, WorkerStats, venue_worker
 from parity.config import Settings
 from parity.core.scanner import Opportunity
+from parity.delaycheck import SAMPLE_EVERY, TRACK_FOR, Sample, judge
 from parity.runner import ScanResult
 from parity.store import Store
 
@@ -102,6 +103,39 @@ async def main() -> None:
         if to_alert and await alerter.send(to_alert, http):
             print("  warning: could not send phone alert")
 
+    tracking: set[tuple[object, ...]] = set()
+    by_id = {(m.venue, m.venue_market_id): m for m in scanner.markets}
+
+    async def check_betfair(o: Opportunity, found_at: datetime) -> None:
+        """Watch the board for 7 minutes, then judge the gap from later delayed prices."""
+        bf = next(leg for leg in o.legs if leg.venue == "betfair")
+        other = next(leg for leg in o.legs if leg.venue != "betfair")
+        samples: list[Sample] = []
+        end = loop.time() + TRACK_FOR.total_seconds()
+        while loop.time() < end:
+            qb = board.get((bf.venue, bf.venue_market_id, bf.selection))
+            qo = board.get((other.venue, other.venue_market_id, other.selection))
+            samples.append(
+                Sample(
+                    None if qb is None else qb.ts,
+                    None if qb is None else (qb.back_price if bf.side == "back" else qb.lay_price),
+                    None if qo is None else qo.ts,
+                    None
+                    if qo is None
+                    else (qo.back_price if other.side == "back" else qo.lay_price),
+                )
+            )
+            await asyncio.sleep(SAMPLE_EVERY)
+        markets = {(m.venue, m.venue_market_id): m for m in scanner.markets} or by_id
+        mb = markets.get((bf.venue, bf.venue_market_id))
+        mo = markets.get((other.venue, other.venue_market_id))
+        if mb is None or mo is None:
+            return
+        v = judge(found_at, samples, o.kind, o.legs[0] is bf, mb.commission, mo.commission)
+        store.record_betfair_check(o, found_at, v.verdict, v.pct, v.decidable)
+        extra = f" at {v.pct:+.2f}%" if v.pct is not None else ""
+        print(f"  Betfair check: {v.verdict}{extra}  {describe(o)}")
+
     async def confirm(o: Opportunity, note: str) -> None:
         nonlocal dropped
         try:
@@ -146,6 +180,14 @@ async def main() -> None:
             store.record(result)
             last_record = t
         for o in new:
+            k = arb_key(o)
+            two_venues = len(o.legs) == 2 and len({leg.venue for leg in o.legs}) == 2
+            if two_venues and "betfair" in {leg.venue for leg in o.legs} and k not in tracking:
+                tracking.add(k)
+                checker = asyncio.create_task(check_betfair(o, now))
+                pending.add(checker)
+                checker.add_done_callback(pending.discard)
+                checker.add_done_callback(lambda _t, k=k: tracking.discard(k))
             note = leg_ages(o, board, now)
             if max(ages(o, board, now).values(), default=0) > CONFIRM_OLDER_THAN:
                 task = asyncio.create_task(confirm(o, note))

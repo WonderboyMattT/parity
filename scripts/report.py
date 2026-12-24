@@ -84,6 +84,41 @@ def commission_what_if(db: sqlite3.Connection, settings: Settings) -> None:
     )
 
 
+def betfair_checks(db: sqlite3.Connection) -> None:
+    """Gaps with a Betfair leg, judged later from the delayed key (see parity.delaycheck)."""
+    rows = db.execute(
+        "SELECT home, away, starts_at, market_type, line, verdict, CAST(pct_real AS REAL),"
+        " CAST(outlay_found AS REAL), COALESCE(stale, '') FROM betfair_checks"
+    ).fetchall()
+    print("\nBetfair gaps checked against later delayed prices (live.py, no extra requests):")
+    if not rows:
+        print("  nothing yet: live.py checks each Betfair gap for 7 minutes after it appears")
+        return
+    lines: dict[tuple[str, ...], tuple[str, float, float, str]] = {}
+    rank = {"real": 2, "not seen": 1, "unclear": 0}
+    for home, away, starts, mtype, line, verdict, pct, staked, stale in rows:
+        key = (home, away, starts, mtype, str(line))
+        new = (verdict, pct or 0.0, staked or 0.0, stale)
+        old = lines.get(key)
+        if old is None or (rank[verdict], new[1]) > (rank[old[0]], old[1]):
+            lines[key] = new
+    for label, keep in (("not flagged", False), ("flagged likely stale", True)):
+        group = [v for v in lines.values() if bool(v[3]) == keep]
+        if not group:
+            continue
+        real = [v for v in group if v[0] == "real"]
+        worth = sum(v[1] / 100 * v[2] for v in real)
+        counts = {k: sum(1 for v in group if v[0] == k) for k in ("real", "not seen", "unclear")}
+        print(
+            f"  {label}: {len(group)} lines - {counts['real']} real, {counts['not seen']}"
+            f" not seen, {counts['unclear']} unclear; real ones worth about £{worth:.2f}"
+        )
+    print(
+        "  real = Betfair's own later prices show the gap was there at some moment after"
+        " the alert; not seen = never confirmed, though it may have flashed briefly"
+    )
+
+
 def scorecard(db: sqlite3.Connection) -> None:
     """Progress against the monthly target, from gaps that survived the recheck.
 
@@ -299,6 +334,7 @@ def main() -> None:
         )
     value_summary(db, float(Settings().bankroll))
     paper_summary(db)
+    betfair_checks(db)
     commission_what_if(db, Settings())
 
 
