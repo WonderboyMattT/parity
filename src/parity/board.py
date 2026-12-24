@@ -62,16 +62,18 @@ class Pace:
     slice_size: int = 200  # markets per request round in the slow pass
 
 
-M30, H2 = timedelta(minutes=30), timedelta(hours=2)
+# Football line-ups come out about an hour before kick-off and prices jump then, so the
+# fast band starts at 75 minutes out.
+FAST, H2 = timedelta(minutes=75), timedelta(hours=2)
 # Quiet through the day, busy near kick-off. Smarkets rate-limits (5 s near kick-off
 # alongside nonstop full passes drew ~18 "slow down" replies every 5 minutes) and
 # Matchbook bills requests, so far-off games get one pass every 5 minutes there.
 PACES = {
-    "betfair": Pace((Tier(M30, 3, 120), Tier(H2, 10, 400)), full_every=60),
-    "smarkets": Pace((Tier(M30, 5, 100), Tier(H2, 20, 300)), full_every=300, slice_size=100),
-    "matchbook": Pace((Tier(M30, 6, 150), Tier(H2, 30, 600)), full_every=300),
+    "betfair": Pace((Tier(FAST, 3, 120), Tier(H2, 10, 400)), full_every=60),
+    "smarkets": Pace((Tier(FAST, 5, 100), Tier(H2, 20, 300)), full_every=300, slice_size=100),
+    "matchbook": Pace((Tier(FAST, 6, 150), Tier(H2, 30, 600)), full_every=300),
 }
-DEFAULT_PACE = Pace((Tier(M30, 10, 100), Tier(H2, 30, 400)), full_every=120)
+DEFAULT_PACE = Pace((Tier(FAST, 10, 100), Tier(H2, 30, 400)), full_every=120)
 
 
 @dataclass
