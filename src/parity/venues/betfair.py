@@ -16,6 +16,7 @@ from datetime import UTC, datetime, timedelta
 from decimal import Decimal
 from typing import Any, Protocol
 
+from parity.commission import betfair_rate
 from parity.config import Settings
 from parity.core.models import Event, Quote, VenueMarket
 from parity.core.num import finite
@@ -123,7 +124,22 @@ def _levels(ladder: list[dict[str, Any]], n: int = 3) -> list[tuple[Decimal, Dec
 
 class BetfairAdapter(VenueAdapter):
     name = "betfair"
-    commission = Decimal("0.06")  # Matt's Market Base Rate (Rules tab), Dec 2026
+    _commission_override: Decimal | None = None
+
+    @property
+    def commission(self) -> Decimal:
+        """Today's rate (6% to 31 Dec 2026, 2% Basic from 1 Jan), unless overridden.
+
+        Read whenever markets are listed, so a running live.py moves to 2% at its first
+        market refresh after midnight (within 10 minutes).
+        """
+        if self._commission_override is not None:
+            return self._commission_override
+        return betfair_rate()
+
+    @commission.setter
+    def commission(self, value: Decimal | None) -> None:
+        self._commission_override = value
 
     def __init__(
         self,
@@ -154,7 +170,7 @@ class BetfairAdapter(VenueAdapter):
         client.login_interactive()
         sports = tuple(x for x in settings.sport_list() if x in SPORTS)
         adapter = cls(client, sports=sports or ("football",))
-        adapter.commission = settings.betfair_commission
+        adapter.commission = settings.betfair_commission  # None = follow the schedule
         return adapter
 
     async def _call(self, fn: Any, **kwargs: Any) -> Any:

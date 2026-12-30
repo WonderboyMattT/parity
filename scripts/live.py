@@ -19,6 +19,7 @@ from watch import paper_trade, short_error
 
 from parity.alerts import Alerter
 from parity.board import DEFAULT_PACE, PACES, Plan, PriceBoard, WorkerStats, venue_worker
+from parity.commission import betfair_rate
 from parity.config import Settings
 from parity.core.scanner import Opportunity
 from parity.costs import FREE_BELOW, WARN_AT, monthly_cost, projected_month
@@ -82,6 +83,13 @@ async def main() -> None:
     board, plan = PriceBoard(), Plan()
     stats = {v.name: WorkerStats() for v in scanner.venues}
     print("live price board; logging to data/parity.db (Ctrl+C to stop)")
+    if settings.betfair_commission is not None:
+        print(
+            f"note: BETFAIR_COMMISSION={settings.betfair_commission} in .env overrides the"
+            " built-in Betfair rate (6% to 31 Dec, 2% from 1 Jan). Delete that line to use it."
+        )
+    else:
+        print(f"Betfair commission today: {betfair_rate():.0%} (2% from 1 Jan, automatically)")
     if alerter.url:
         print(f"phone alerts on for arbs >= {alerter.min_profit_pct}%")
 

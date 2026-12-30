@@ -11,6 +11,7 @@ from datetime import UTC, datetime
 from decimal import Decimal
 
 from parity.bankroll import Arb, Taken, simulate
+from parity.commission import BEFORE, NEW_RATE
 from parity.config import Settings
 from parity.core.arb import back_back_margin, back_lay_margin
 from parity.core.labels import market_label, selection_label
@@ -26,7 +27,108 @@ TARGET_PER_MONTH = 300.0  # Matt's minimum for this to be worthwhile
 SCORE_DELAY = 5.0  # a gap counts only if still profitable this many seconds later
 
 
-WHAT_IF_BETFAIR = Decimal("0.02")
+WHAT_IF_BETFAIR = NEW_RATE  # Matt's Basic plan from 1 Jan 2027
+
+
+def rates_at(betfair: Decimal, settings: Settings) -> dict[str, Decimal]:
+    return {
+        "betfair": betfair,
+        "smarkets": SmarketsAdapter.commission,
+        "matchbook": settings.matchbook_commission,
+    }
+
+
+def margin_of(kind: str, legs: list[dict[str, str]], rates: dict[str, Decimal]) -> Decimal:
+    """Profit % of two logged legs (back leg first) at these commission rates."""
+    odds = [(Decimal(x["odds"]), rates[x["venue"]]) for x in legs]
+    if kind == "back_back":
+        return back_back_margin(odds)
+    (bo, bc), (lo, lc) = odds
+    return back_lay_margin(bo, bc, lo, lc)
+
+
+def scorecard_new_rate(
+    db: sqlite3.Connection, settings: Settings, days: int, data_cost: float
+) -> None:
+    """The Betfair line of the scorecard, redone at the 2% rate, same recheck rules.
+
+    Rechecks logged since this change carry their odds and are redone exactly. Older ones
+    only have the odds when found, so the commission change is worked out from those and
+    added to the rechecked profit (an estimate: fine while odds hold, as they did if the
+    gap survived). Lines never rechecked because they weren't arbs at 6% aren't counted.
+    """
+    old, new = rates_at(BEFORE, settings), rates_at(NEW_RATE, settings)
+    rows = db.execute(
+        "SELECT p.found_at, p.home, p.away, p.starts_at, p.market_type, p.line, p.kind,"
+        " CAST(p.pct_found AS REAL), CAST(p.pct_after AS REAL),"
+        " CAST(p.profit_found AS REAL), CAST(p.profit_after AS REAL),"
+        " p.legs_found, p.legs_after,"
+        " (SELECT o.legs FROM opportunities o WHERE o.home = p.home AND o.away = p.away"
+        "   AND o.starts_at = p.starts_at AND o.kind = p.kind"
+        "   AND COALESCE(o.line, '') = COALESCE(p.line, '') AND o.ts <= p.found_at"
+        "   AND COALESCE(o.market_type, '') = p.market_type ORDER BY o.ts DESC LIMIT 1)"
+        " FROM paper p WHERE p.delay = ? AND p.venues LIKE '%betfair%'"
+        " AND COALESCE(p.stale, '') = '' AND p.pct_after IS NOT NULL",
+        (SCORE_DELAY,),
+    ).fetchall()
+    best: dict[tuple[str, ...], tuple[float, float]] = {}
+    estimated = 0
+    for (
+        _f,
+        home,
+        away,
+        starts,
+        mtype,
+        line,
+        kind,
+        pct_f,
+        pct_a,
+        prof_f,
+        prof_a,
+        legs_f,
+        legs_a,
+        opp_legs,
+    ) in rows:
+        try:
+            if legs_f and legs_a:
+                found = margin_of(kind, json.loads(legs_f), new)
+                after = margin_of(kind, json.loads(legs_a), new)
+                pct = float(min(found, after))
+            elif opp_legs:
+                legs = json.loads(opp_legs)
+                shift = float(margin_of(kind, legs, new) - margin_of(kind, legs, old))
+                pct = min(pct_f, pct_a) + shift
+                estimated += 1
+            else:
+                continue
+        except (KeyError, ArithmeticError, ValueError, TypeError):
+            continue
+        if not 0 < pct <= float(MAX_PLAUSIBLE_PCT):
+            continue
+        # money staked, from the 6% figures (it barely moves with commission)
+        base_pct, base_profit = (pct_f, prof_f) if prof_f else (pct_a, prof_a)
+        if not base_pct or base_profit is None:
+            continue
+        staked = base_profit / (base_pct / 100)
+        profit = staked * pct / 100
+        key = (home, away, starts, mtype, str(line))
+        if key not in best or profit > best[key][0]:
+            best[key] = (profit, staked)
+    total = sum(p for p, _ in best.values())
+    staked = sum(s for _, s in best.values())
+    per_day = total / days if days else 0.0
+    monthly = per_day * 30 - data_cost
+    print(
+        f"  with a Betfair leg, at the {NEW_RATE:.0%} Basic rate from 1 Jan: {len(best)} gaps,"
+        f" £{total:.2f} (£{per_day:.2f}/day), monthly pace"
+        f" {'-' if monthly < 0 else '+'}£{abs(monthly):.0f}"
+        + (f"; returns {total / staked:.2%}" if staked else "")
+    )
+    note = f"{estimated} of the rechecks estimated from odds when found; " if estimated else ""
+    print(
+        f"    ({note}lines that only become arbs at {NEW_RATE:.0%} were never rechecked and"
+        " aren't counted; Betfair prices still delayed)"
+    )
 
 
 def commission_what_if(db: sqlite3.Connection, settings: Settings) -> None:
@@ -35,12 +137,8 @@ def commission_what_if(db: sqlite3.Connection, settings: Settings) -> None:
     Near misses down to -3% are logged, so lines that only become arbs at the lower
     rate are counted too. Prices are still from the delayed key.
     """
-    now = settings.betfair_commission
-    rates = {
-        "betfair": WHAT_IF_BETFAIR,
-        "smarkets": SmarketsAdapter.commission,
-        "matchbook": settings.matchbook_commission,
-    }
+    now = BEFORE  # the rate when these lines were logged
+    rates = rates_at(WHAT_IF_BETFAIR, settings)
     # The same line is logged on every scan, usually at the same odds: collapse those
     # repeats in SQL rather than parsing every row in Python (which was slow).
     rows = db.execute(
@@ -192,6 +290,7 @@ def scorecard(db: sqlite3.Connection) -> None:
             stake_day = need / 30 / ret
             line_ += f"; returns {ret:.2%}, so £{stake_day:,.0f} staked a day to hit target"
         print(line_)
+    scorecard_new_rate(db, Settings(), len(days), data_cost)
 
 
 def detail(db: sqlite3.Connection, name: str, limit: int = 40) -> None:

@@ -23,9 +23,9 @@ class Settings(BaseSettings):
     smarkets_pause: float = 0.3  # seconds between Smarkets requests
     smarkets_batch: int = 50  # markets per Smarkets request
 
-    # 0.06 = 6%, the Market Base Rate on Matt's Rules tab. Set BETFAIR_COMMISSION=0.02 in
-    # .env if he moves to a 2% plan.
-    betfair_commission: Decimal = Decimal("0.06")
+    # Normally unset: parity.commission switches 6% -> 2% on 1 Jan 2027 (UK time).
+    # Setting BETFAIR_COMMISSION in .env overrides that schedule.
+    betfair_commission: Decimal | None = None
 
     matchbook_username: str = ""
     matchbook_password: str = ""

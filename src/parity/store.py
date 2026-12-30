@@ -80,6 +80,15 @@ CREATE TABLE IF NOT EXISTS betfair_checks (
 """
 
 
+def _legs_json(o: Opportunity) -> str:
+    return json.dumps(
+        [
+            {"venue": x.venue, "side": x.side, "odds": str(x.odds), "selection": x.selection}
+            for x in o.legs
+        ]
+    )
+
+
 class Store:
     def __init__(self, path: Path = DEFAULT_PATH) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -99,6 +108,9 @@ class Store:
             self._db.execute("ALTER TABLE paper ADD COLUMN delay REAL")
         if "stale" not in paper_cols:
             self._db.execute("ALTER TABLE paper ADD COLUMN stale TEXT")
+        for name in ("legs_found", "legs_after"):  # odds, so commission can be redone later
+            if name not in paper_cols:
+                self._db.execute(f"ALTER TABLE paper ADD COLUMN {name} TEXT")
         self._db.commit()
 
     def record_requests(self, venue: str, count: int, ts: datetime | None = None) -> None:
@@ -156,7 +168,8 @@ class Store:
             self._db.execute(
                 "INSERT INTO paper (found_at, checked_at, home, away, starts_at, market_type,"
                 " line, kind, venues, pct_found, pct_after, profit_found, profit_after, delay,"
-                " stale) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                " stale, legs_found, legs_after)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (
                     found_at.isoformat(),
                     datetime.now(UTC).isoformat(),
@@ -173,6 +186,8 @@ class Store:
                     None if after is None or after.depth is None else f"{after.depth.profit:.4f}",
                     delay,
                     found.stale,
+                    _legs_json(found),
+                    None if after is None else _legs_json(after),
                 ),
             )
 
