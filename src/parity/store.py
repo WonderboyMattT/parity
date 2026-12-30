@@ -3,8 +3,11 @@
 Postgres/TimescaleDB (docker-compose.yml) is the target once we run this 24/7.
 """
 
+import functools
 import json
 import sqlite3
+import time
+from collections.abc import Callable
 from datetime import UTC, datetime
 from decimal import Decimal
 from pathlib import Path
@@ -80,6 +83,25 @@ CREATE TABLE IF NOT EXISTS betfair_checks (
 """
 
 
+def _retry_locked[T](fn: Callable[..., T]) -> Callable[..., T]:
+    """Retry a write for a few minutes if the database is busy, rather than crash."""
+
+    @functools.wraps(fn)
+    def wrapper(*args: Any, **kwargs: Any) -> T:
+        for attempt in range(10):
+            try:
+                return fn(*args, **kwargs)
+            except sqlite3.OperationalError as exc:
+                if "locked" not in str(exc) and "busy" not in str(exc):
+                    raise
+                if attempt == 9:
+                    raise
+                time.sleep(min(30.0, 2.0 * 2**attempt))
+        raise AssertionError("unreachable")
+
+    return wrapper
+
+
 def _legs_json(o: Opportunity) -> str:
     return json.dumps(
         [
@@ -92,7 +114,11 @@ def _legs_json(o: Opportunity) -> str:
 class Store:
     def __init__(self, path: Path = DEFAULT_PATH) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
-        self._db = sqlite3.connect(path)
+        # wait up to 30 s for another program's lock instead of failing after 5 s
+        self._db = sqlite3.connect(path, timeout=30)
+        # WAL: report.py reading (even a long query) no longer blocks live.py's writes.
+        # A one-off, safe switch; the data is untouched.
+        self._db.execute("PRAGMA journal_mode=WAL")
         self._db.row_factory = sqlite3.Row
         self._db.executescript(SCHEMA)
         self._migrate()
@@ -111,8 +137,14 @@ class Store:
         for name in ("legs_found", "legs_after"):  # odds, so commission can be redone later
             if name not in paper_cols:
                 self._db.execute(f"ALTER TABLE paper ADD COLUMN {name} TEXT")
+        # the report looks up each paper trade's logged odds by game: index it
+        self._db.execute(
+            "CREATE INDEX IF NOT EXISTS opportunities_game"
+            " ON opportunities (home, away, starts_at, kind)"
+        )
         self._db.commit()
 
+    @_retry_locked
     def record_requests(self, venue: str, count: int, ts: datetime | None = None) -> None:
         with self._db:
             self._db.execute(
@@ -129,6 +161,7 @@ class Store:
         ).fetchone()
         return int(row[0])
 
+    @_retry_locked
     def record_betfair_check(
         self, found: Opportunity, found_at: datetime, verdict: str, pct: Any, decidable: int
     ) -> None:
@@ -156,6 +189,7 @@ class Store:
                 ),
             )
 
+    @_retry_locked
     def record_paper(
         self,
         found: Opportunity,
@@ -191,6 +225,7 @@ class Store:
                 ),
             )
 
+    @_retry_locked
     def record(self, result: ScanResult, min_profit_pct: Decimal = Decimal("-3")) -> int:
         best = result.best
         with self._db:

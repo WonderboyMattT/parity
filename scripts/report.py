@@ -418,7 +418,7 @@ def _time(value: str) -> datetime:
 
 def main() -> None:
     Store(DEFAULT_PATH)  # creates or upgrades the database (adds newer columns)
-    db = sqlite3.connect(DEFAULT_PATH)
+    db = sqlite3.connect(DEFAULT_PATH, timeout=30)
     if len(sys.argv) > 1:
         detail(db, " ".join(sys.argv[1:]))
         return

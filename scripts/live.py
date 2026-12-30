@@ -74,7 +74,25 @@ async def keep_plan(scanner, plan: Plan) -> None:  # type: ignore[no-untyped-def
         await asyncio.sleep(PLAN_EVERY)
 
 
+def only_copy() -> object:
+    """Exit with a clear message if another live.py is already running."""
+    import fcntl
+    import sys
+    from pathlib import Path
+
+    path = Path("data/live.lock")
+    path.parent.mkdir(exist_ok=True)
+    handle = path.open("w")
+    try:
+        fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        print("another live.py is already running (in another window?): stop it first")
+        sys.exit(1)
+    return handle  # keep it open: the lock lasts as long as this program
+
+
 async def main() -> None:
+    lock = only_copy()  # noqa: F841
     settings = Settings()
     scanner = build_scanner(settings)
     store = Store()
