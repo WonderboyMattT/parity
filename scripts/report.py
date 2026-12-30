@@ -7,7 +7,7 @@ Run: uv run python scripts/report.py              (summary)
 import json
 import sqlite3
 import sys
-from datetime import datetime
+from datetime import UTC, datetime
 from decimal import Decimal
 
 from parity.bankroll import Arb, Taken, simulate
@@ -15,13 +15,14 @@ from parity.config import Settings
 from parity.core.arb import back_back_margin, back_lay_margin
 from parity.core.labels import market_label, selection_label
 from parity.core.sizing import max_stake, outlay
+from parity.costs import monthly_cost, projected_month
 from parity.runner import MAX_PLAUSIBLE_PCT
 from parity.store import DEFAULT_PATH, Store
 from parity.venues.smarkets import SmarketsAdapter
 
 TOP = 15
 TARGET_PER_MONTH = 300.0  # Matt's minimum for this to be worthwhile
-MATCHBOOK_PER_MONTH = 100.0  # data cost: about 1 million Matchbook requests
+
 SCORE_DELAY = 5.0  # a gap counts only if still profitable this many seconds later
 
 
@@ -145,10 +146,19 @@ def scorecard(db: sqlite3.Connection) -> None:
         if since
         else set()
     )
-    need = TARGET_PER_MONTH + MATCHBOOK_PER_MONTH
+    now = datetime.now(UTC)
+    gets = Store(DEFAULT_PATH).requests_this_month("matchbook", now)
+    month_gets = projected_month(gets, now)
+    data_cost = monthly_cost(month_gets)
+    need = TARGET_PER_MONTH + data_cost
     print(
-        f"scorecard: target £{TARGET_PER_MONTH:.0f}/month after £{MATCHBOOK_PER_MONTH:.0f}"
-        f" Matchbook data, from gaps still there after {SCORE_DELAY:.0f}s"
+        f"scorecard: target £{TARGET_PER_MONTH:.0f}/month after Matchbook data, from gaps"
+        f" still there after {SCORE_DELAY:.0f}s"
+    )
+    print(
+        f"  Matchbook data: {gets:,} GETs logged by live.py this month, heading for"
+        f" {month_gets / 1e6:.2f}M = £{data_cost:.0f} (free under 1M; £100 per full million"
+        " above that is our reading of Matchbook's pricing)"
     )
     print(f"  based on {len(days)} days of scanning with rechecks (since {(since or '-')[:10]})")
     groups: dict[str, dict[tuple[str, ...], tuple[float, float]]] = {
@@ -172,7 +182,7 @@ def scorecard(db: sqlite3.Connection) -> None:
         profit = sum(p for p, _ in gaps.values())
         staked = sum(s for _, s in gaps.values())
         per_day = profit / len(days) if days else 0.0
-        monthly = per_day * 30 - MATCHBOOK_PER_MONTH
+        monthly = per_day * 30 - data_cost
         line_ = (
             f"  {label}: {len(gaps)} gaps, £{profit:.2f} (£{per_day:.2f}/day),"
             f" monthly pace {'-' if monthly < 0 else '+'}£{abs(monthly):.0f}"

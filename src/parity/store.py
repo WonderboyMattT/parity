@@ -55,6 +55,11 @@ CREATE TABLE IF NOT EXISTS paper (
     profit_found TEXT,
     profit_after TEXT
 );
+CREATE TABLE IF NOT EXISTS api_requests (
+    ts TEXT NOT NULL,
+    venue TEXT NOT NULL,
+    count INTEGER NOT NULL
+);
 CREATE TABLE IF NOT EXISTS betfair_checks (
     id INTEGER PRIMARY KEY,
     found_at TEXT NOT NULL,
@@ -95,6 +100,22 @@ class Store:
         if "stale" not in paper_cols:
             self._db.execute("ALTER TABLE paper ADD COLUMN stale TEXT")
         self._db.commit()
+
+    def record_requests(self, venue: str, count: int, ts: datetime | None = None) -> None:
+        with self._db:
+            self._db.execute(
+                "INSERT INTO api_requests (ts, venue, count) VALUES (?, ?, ?)",
+                ((ts or datetime.now(UTC)).isoformat(), venue, count),
+            )
+
+    def requests_this_month(self, venue: str, now: datetime | None = None) -> int:
+        """Requests logged by live.py since the 1st of this calendar month (UTC)."""
+        start = (now or datetime.now(UTC)).replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+        row = self._db.execute(
+            "SELECT COALESCE(SUM(count), 0) FROM api_requests WHERE venue = ? AND ts >= ?",
+            (venue, start.isoformat()),
+        ).fetchone()
+        return int(row[0])
 
     def record_betfair_check(
         self, found: Opportunity, found_at: datetime, verdict: str, pct: Any, decidable: int

@@ -21,6 +21,7 @@ from parity.alerts import Alerter
 from parity.board import DEFAULT_PACE, PACES, Plan, PriceBoard, WorkerStats, venue_worker
 from parity.config import Settings
 from parity.core.scanner import Opportunity
+from parity.costs import FREE_BELOW, WARN_AT, monthly_cost, projected_month
 from parity.delaycheck import SAMPLE_EVERY, TRACK_FOR, Sample, judge
 from parity.runner import ScanResult
 from parity.store import Store
@@ -219,9 +220,17 @@ async def main() -> None:
                     venue.rate_limited = 0  # type: ignore[attr-defined]
                 requests = getattr(venue, "requests", None)
                 if requests is not None:
-                    month = requests * (30 * 24 * 3600 / STATUS_EVERY)
-                    gap += f", {requests} requests (about {month / 1e6:.2f}M a month at this rate)"
+                    store.record_requests(name, requests)
                     venue.requests = 0  # type: ignore[attr-defined]
+                    so_far = store.requests_this_month(name)
+                    month = projected_month(so_far, datetime.now(UTC))
+                    cost = monthly_cost(month)
+                    gap += (
+                        f", {requests} requests; {so_far:,} this month, heading for"
+                        f" {month / 1e6:.2f}M (£{cost:.0f}; free under 1M)"
+                    )
+                    if month >= FREE_BELOW * WARN_AT:
+                        gap += "  WARNING: heading for Matchbook's 1M free limit"
                 parts.append(f"{name}: {fast}; {lap}{gap}{err}")
             best = result.best
             best_txt = f"best {best.profit_pct:+.2f}%" if best else "no prices yet"
